@@ -65,7 +65,7 @@ window.ON_VIEW_ES = {
 'Your painting in {1}, at its real size': 'Tu cuadro en {1}, a su tamaño real',
 'Your painting. Drag it, or move it with the arrow keys.': 'Tu cuadro. Arrástralo, o muévelo con las flechas del teclado.',
 'Corner of the painting. Drag it to show the painting a little bigger or smaller.': 'Esquina del cuadro. Arrástrala para mostrar el cuadro un poco más grande o más pequeño.',
-'Done.': 'Listo.', 'Too big for this wall': 'Muy grande para esta pared', 'on your wall': 'en tu pared', 'in {1}': 'en {1}',
+'Done.': 'Listo.', 'Saved': 'Guardada', 'Too big for this wall': 'Muy grande para esta pared', 'on your wall': 'en tu pared', 'in {1}': 'en {1}',
 'Making the picture…': 'Haciendo la imagen…',
 'That picture could not be made. This device may be short of memory. Close other apps and try again.': 'No se pudo hacer esa imagen. Puede que a este dispositivo le falte memoria. Cierra otras apps e inténtalo de nuevo.',
 'The picture is ready.': 'La imagen está lista.', 'Saved “{1}”. Look in your Downloads.': 'Se guardó “{1}”. Búscala en tus Descargas.', 'Saved “{1}”. You will find it in the Files app, under Downloads.': 'Se guardó “{1}”. La encuentras en la app Archivos, en Descargas.',

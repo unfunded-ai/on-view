@@ -37,6 +37,7 @@ input,select{font:400 17px/1.25 var(--font);color:var(--ink)}
 
 .btn{width:100%;min-height:50px;border-radius:25px;font:600 17px/1.2 var(--font);background:var(--grey);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 20px;text-align:center}
 .btn.go{background:var(--go);color:#fff}
+.btn svg.ok{width:20px;height:20px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}   /* Saved, with a check, on the button that saved */
 .btn:disabled,.btn[aria-disabled="true"]{opacity:.45;cursor:default}
 .chip{min-height:44px;border-radius:22px;background:var(--grey);font:500 15px/1.1 var(--font);padding:0 16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
 .chip:disabled{opacity:.4;cursor:default}
@@ -344,7 +345,7 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 .room-pic .grab[hidden]{display:none}
 /* round 2 */
 .savebar.hold{visibility:hidden}   /* until the room is known */
-#savebar .small{text-align:left}   /* in line with the text above it, also on phones */
+@media (min-width:601px){#savebar .small{text-align:left}}   /* beside the button on a computer; centered under it on a phone, like Squared */
 .textbtn,.msg .textbtn{padding:12px 0;margin:-12px 0}
 .help-foot .textbtn{padding:12px 0;margin:0}
 @media (max-width:389px){.home::after{inset:-11px 0}}

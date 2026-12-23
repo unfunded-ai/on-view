@@ -402,12 +402,20 @@
 	function setLine(text, undo) { S.line = text == null ? null : { text: text, undo: !!undo }; var el = document.getElementById('line'); if (el) { el.innerHTML = lineHTML(); el.classList.remove('bad'); } }
 	function saveHTML() {
 		var r = curRoom(); if (r && r.json && tooBig(r)) return '';
-		var btn = S.pending ? '<button type="button" class="btn go" data-act="hand">' + T('Ready. Tap to save it') + '</button>' : '<button type="button" class="btn go" data-act="save"' + (S.busy ? ' aria-disabled="true"' : '') + '>' + T('Save the picture') + '</button>';
+		var btn = S.pending ? '<button type="button" class="btn go" data-act="hand">' + T('Ready. Tap to save it') + '</button>' : flashOn() ? '<button type="button" class="btn go saved" data-act="save">' + OK_MARK + T('Saved') + '</button>' : '<button type="button" class="btn go" data-act="save"' + (S.busy ? ' aria-disabled="true"' : '') + '>' + T('Save the picture') + '</button>';
 		var words = S.saveNote ? '<span class="msg' + (S.saveBad ? ' bad' : '') + '">' + esc(S.saveNote) + '</span>' : (TOUCH ? T('Saves to your phone. From there you can send it to anyone.') : T('Saves to your downloads. From there you can send it to anyone.'));
 		return btn + '<p class="small" id="savenote">' + words + '</p>';
 	}
 	function holdSave() { var r = curRoom(); return !!(r && r.id !== 'own' && !r.json); }
 	function refreshSave() { var b = document.getElementById('savebar'); if (b) { b.innerHTML = saveHTML(); b.classList.toggle('hold', holdSave()); } var sc = document.getElementById('sizectl'), rr = curRoom(); if (sc) { sc.classList.toggle('hold', holdSave()); sc.hidden = !!(rr && rr.json && tooBig(rr)); } app.classList.toggle('busy', !!S.busy); }
+	var OK_MARK = '<svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+	function picSig() { var a = S.at[S.room] || {}; return [S.ver, S.room, a.k, JSON.stringify(a.pos), S.h, S.w, S.unit].join('|'); }   // what the saved picture shows
+	function savedFlash() {                                                     // the Save button itself says it is saved, for a moment: where the finger and the eyes are
+		S.flash = true; S.flashSig = picSig(); refreshSave(); say(T('Saved'));
+		clearTimeout(savedFlash.t); savedFlash.t = setTimeout(endFlash, 2500);
+	}
+	function flashOn() { return !!S.flash && S.flashSig === picSig(); }          // moved, resized or another room: it no longer says Saved
+	function endFlash() { if (!S.flash) return; S.flash = false; clearTimeout(savedFlash.t); refreshSave(); }
 	function setSave(text, isBad) { S.saveNote = text; S.saveBad = !!isBad; refreshSave(); if (text) say(text); }
 	function sceneOf(id) { return id === 'own' ? 'own' : R[id] ? R[id].scene : id; }
 	function variants(sc) { return ROOMS.filter(function (r) { return R[r.id].scene === sc; }).map(function (r) { return r.id; }); }
@@ -545,6 +553,7 @@
 	}
 	function full() { V.g.drawImage(V.base, 0, 0); V.touched = tooBig(V.r) ? null : OV.render(V.g, V.r, S.art, sizeOf(V.r.id), posOf(V.r), V.scale, null, V.base); placeHandles(); }
 	function redraw() {
+		if (S.flash && !flashOn()) endFlash();
 		if (!V || V.raf) return;
 		V.raf = requestAnimationFrame(function () { if (!V) return; V.raf = 0; if (tooBig(V.r)) { full(); return; } V.touched = OV.render(V.g, V.r, S.art, sizeOf(V.r.id), posOf(V.r), V.scale, V.touched, V.base); placeHandles(); });
 	}
@@ -817,19 +826,19 @@
 	function deliver(f) {
 		count('count/on-view-picture');
 		if (window.ON_VIEW_SAVE) {                                               // the Claude test copy saves through its own hook (a page there cannot start a download itself)
-			Promise.resolve(window.ON_VIEW_SAVE(f)).then(function (r) { setSave(r && r.shared ? T('Done.') : savedText(f.name), false); }, function (e) { setSave((e && e.onViewText) || T('That picture could not be saved. Try again.'), true); });
+			Promise.resolve(window.ON_VIEW_SAVE(f)).then(function (r) { S.saveNote = r && r.shared ? '' : savedText(f.name); S.saveBad = false; savedFlash(); }, function (e) { setSave((e && e.onViewText) || T('That picture could not be saved. Try again.'), true); });
 			return;
 		}
 		// iPhone and iPad: the share menu has "Save Image", which puts the picture in Photos. It has to open from a tap, so the button asks for one more.
 		if (canHand(f)) { S.pending = f; S.saveNote = T('The picture is ready.'); S.saveBad = false; refreshSave(); say(S.saveNote); return; }
-		download(f.data, f.name); setSave(savedText(f.name), false);
+		download(f.data, f.name); S.saveNote = savedText(f.name); S.saveBad = false; savedFlash();
 	}
 	function savedText(n) { return TOUCH ? T('Saved “{1}”. You will find it in the Files app, under Downloads.', n) : T('Saved “{1}”. Look in your Downloads.', n); }
 	function hand() {
 		var f = S.pending; if (!f) return;
-		navigator.share({ files: [new File([f.data], f.name, { type: 'image/jpeg' })] }).then(function () { S.pending = null; setSave(T('Done.'), false); }, function (e) {
+		navigator.share({ files: [new File([f.data], f.name, { type: 'image/jpeg' })] }).then(function () { S.pending = null; S.saveNote = ''; savedFlash(); }, function (e) {
 			if (e && e.name === 'AbortError') return;
-			S.pending = null; download(f.data, f.name); setSave(IOS ? T('Saved. Look in the Files app, under Downloads.') : T('Saved. Look in your Downloads.'), false);
+			S.pending = null; download(f.data, f.name); S.saveNote = IOS ? T('Saved. Look in the Files app, under Downloads.') : T('Saved. Look in your Downloads.'); S.saveBad = false; savedFlash();
 		});
 	}
 
@@ -1200,21 +1209,25 @@
 		}, 150);
 	});
 
-	/* The header sits in the same place under the clock as in Drove and Paid (22 Dec 2026). Most installed iPhones start the app below
-	   the clock: then nothing is added. Some draw the app under the clock but report no room for it: only then the header gets the
-	   clock's height by hand (--top), the same sums as Drove's clockRoom. */
+	/* The header sits where Paid's does: right under the clock (22 Dec 2026). An installed app that starts BELOW the clock adds no room
+	   at all, whatever the safe area says: on iOS 26.1 and later the app starts below the clock and the safe area still reports the
+	   clock's height (WebKit bug 313800), which put the header twice as low. An app drawn UNDER the clock uses the safe area, or the
+	   clock's height by hand when it reports none (Drove's sums). Worked out at the start and when the phone turns, never when only
+	   the height changes (the keyboard). */
+	var clockW = -1;
 	function clockRoom() {
+		if (window.innerWidth === clockW) return; clockW = window.innerWidth;
 		var root = document.documentElement;
 		var standalone = navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
 		if (!standalone || window.innerWidth > window.innerHeight) { root.style.removeProperty('--top'); return; }
+		if (screen.height - window.innerHeight >= 20) { root.style.setProperty('--top', '0px'); return; }   // starts below the clock
 		var probe = document.createElement('div'); probe.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:env(safe-area-inset-top);visibility:hidden;pointer-events:none';
 		root.appendChild(probe); var safe = probe.offsetHeight; probe.remove();
-		var underClock = screen.height - window.innerHeight < 20;   // the page starts at the very top of the screen
-		if (safe >= 20 || !underClock) { root.style.removeProperty('--top'); return; }
+		if (safe >= 20) { root.style.removeProperty('--top'); return; }
 		var h = screen.height;
 		root.style.setProperty('--top', (h >= 874 ? 62 : h >= 852 ? 59 : h >= 812 ? 47 : 20) + 'px');
 	}
-	clockRoom(); window.addEventListener('resize', clockRoom); window.addEventListener('orientationchange', clockRoom);
+	clockRoom(); window.addEventListener('resize', clockRoom); window.addEventListener('orientationchange', function () { clockW = -1; setTimeout(clockRoom, 300); });
 	// iPhones show a pressed button (:active) only when the page listens to touches; it does nothing else
 	document.addEventListener('touchstart', function () {}, { passive: true });
 	try {
