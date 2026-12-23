@@ -289,7 +289,7 @@
 		app.innerHTML = S.screen === 'size' && S.art ? sizeScreen() : S.screen === 'room' && S.art ? roomScreen() : S.screen === 'wall' && S.wall ? wallScreen() : startScreen();
 		app.classList.toggle('busy', !!S.busy);
 		if (S.screen === 'size' && S.art) { drawPaint(); sizeMsg(); }
-		else if (S.screen === 'room' && S.art) { buildView(); watchTiles(); }
+		else if (S.screen === 'room' && S.art) { buildView(); watchTiles(); showCurrent(false); }
 		else if (S.screen === 'wall' && S.wall) { buildMeasure(); wallMsg(); }
 	}
 	function startScreen() {
@@ -437,16 +437,13 @@
 	function shelfHTML() {
 		var seen = {}, list = [], cur = sceneOf(S.room), cat = curCat();
 		ROOMS.forEach(function (r) { var sc = R[r.id].scene; if (seen[sc]) return; seen[sc] = 1; if (catOf(r.id) === cat) list.push(sc); });
-		return '<section class="shelf" aria-label="' + esc(T((CATS.filter(function (c) { return c[0] === cat; })[0] || CATS[0])[1])) + '"><div class="shelf-head"><span class="shelf-count">' + (list.length === 1 ? T('1 room') : T('{1} rooms', list.length)) + '</span>' +
-			'<span class="shelf-hint">' + T('Swipe to see them all') + ' <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg></span>' +
-			'<span class="shelf-btns"><button type="button" class="round step" data-step="-1" aria-label="' + esc(T('Earlier rooms')) + '" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>' +
-			'<button type="button" class="round step" data-step="1" aria-label="' + esc(T('More rooms')) + '"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button></span></div>' +
-			'<div class="shelf-row">' + list.map(function (sc) {
+		return '<section class="shelf" aria-label="' + esc(T((CATS.filter(function (c) { return c[0] === cat; })[0] || CATS[0])[1])) + '"><div class="shelf-head"><span class="shelf-count">' + (list.length === 1 ? T('1 room') : T('{1} rooms', list.length)) + '</span></div>' +
+			'<div class="shelf-box">' + list.map(function (sc) {
 				var id = tileRoom(sc);
 				return '<button type="button" class="rm" data-room="' + id + '" data-scene="' + esc(sc) + '" aria-current="' + (cur === sc) + '"><canvas aria-hidden="true"></canvas><span>' + esc(roomName(R[id])) + '</span></button>';
 			}).join('') + '</div></section>';
 	}
-	function refreshShelf() {                                                     // another kind of room: only the row changes
+	function refreshShelf() {                                                     // another kind of room: only the box of rooms changes, from its top
 		var box = document.getElementById('shelf'); if (!box) return;
 		if (io) { io.disconnect(); io = null; }
 		box.innerHTML = shelfHTML();
@@ -720,53 +717,47 @@
 			if (b.dataset.scene === sc && b.dataset.room !== id) { b.dataset.room = id; var cv = b.querySelector('canvas'); if (cv) cv.dataset.key = ''; drawTile(id); }
 		});
 		if (id !== 'own' && catOf(id) !== curCat()) { S.cat = catOf(id); refreshShelf(); }
-		showCurrent(true);
+		fitShelf(); showCurrent(true);
 		if (!same) { var col = document.getElementById('stagecol'); if (col) col.innerHTML = stageColHTML(); buildView(); }
 		if (narrow()) { var v = document.getElementById('view'); if (v) try { v.scrollIntoView({ block: 'start', behavior: 'smooth' }); } catch (e) { v.scrollIntoView(); } }
 	}
 
 	/* ---------- the rooms, small, each already showing the painting ---------- */
 	function watchTiles() {
-		var rows = app.querySelectorAll('.shelf-row');
-		Array.prototype.forEach.call(rows, function (row) { row.addEventListener('scroll', function () { stepState(row); }, { passive: true }); stepState(row); });
-		showCurrent(false);
+		var boxes = app.querySelectorAll('.shelf-box');
+		fitShelf();
 		if (S.own) drawTile('own');
 		if (!('IntersectionObserver' in window)) { Array.prototype.forEach.call(app.querySelectorAll('.rm[data-room]'), function (b) { drawTile(b.dataset.room); }); return; }
 		var inner = [], outer = new IntersectionObserver(function (es) {
 			es.forEach(function (en) {
 				if (!en.isIntersecting) return;
 				outer.unobserve(en.target);
-				var o = new IntersectionObserver(function (xs) { xs.forEach(function (x) { if (x.isIntersecting) drawTile(x.target.dataset.room); }); }, { root: en.target, rootMargin: '0px 240px' });
+				var o = new IntersectionObserver(function (xs) { xs.forEach(function (x) { if (x.isIntersecting) drawTile(x.target.dataset.room); }); }, { root: en.target, rootMargin: '240px 0px' });
 				Array.prototype.forEach.call(en.target.querySelectorAll('.rm[data-room]'), function (b) { o.observe(b); });
 				inner.push(o);
 			});
 		}, { rootMargin: '300px 0px' });
-		Array.prototype.forEach.call(rows, function (row) { outer.observe(row); });
+		Array.prototype.forEach.call(boxes, function (box) { outer.observe(box); });
 		io = { disconnect: function () { outer.disconnect(); inner.forEach(function (o) { o.disconnect(); }); } };
 	}
 	function calm() { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); }
-	function stepState(row) {                                                     // the arrows: hidden when the row fits, pale at either end
-		var head = row.parentNode && row.parentNode.querySelector('.shelf-head'); if (!head) return;
-		var max = row.scrollWidth - row.clientWidth, b = head.querySelectorAll('[data-step]');
-		head.classList.toggle('fits', max <= 2);
-		[row.scrollLeft <= 2, row.scrollLeft >= max - 2].forEach(function (off, i) {
-			if (!b[i]) return;
-			if (b[i].disabled !== off) { if (off && document.activeElement === b[i] && b[1 - i]) b[1 - i].focus({ preventScroll: true }); b[i].disabled = off; }
-			b[i].classList.toggle('gone', off);
-		});
+	function fitShelf() {                                                         // the box of rooms: three whole rows and the top of the next one; no inner scrolling when all fit
+		var box = app.querySelector('.shelf-box'); if (!box) return;
+		var rooms = box.querySelectorAll('.rm'), cols = getComputedStyle(box).gridTemplateColumns.split(' ').length, next = rooms[cols * 3], top = box.scrollTop;
+		box.classList.toggle('more', !!next);
+		box.style.maxHeight = box.style.marginRight = '';
+		if (!next) return;
+		var cut = function () { box.style.maxHeight = next.offsetTop + 30 + 'px'; };
+		cut();
+		var bar = box.offsetWidth - box.clientWidth;                              // a scrollbar that takes room sits outside, so the rooms stay in line with the buttons above
+		if (bar) { box.style.marginRight = -(6 + bar) + 'px'; cut(); }
+		box.scrollTop = top;
 	}
-	function stepShelf(btn) {                                                     // one press: the next rooms that are not in view yet
-		var row = btn.closest('.shelf').querySelector('.shelf-row'), t = row && row.querySelector('.rm'); if (!t) return;
-		var cs = getComputedStyle(row), gap = parseFloat(cs.columnGap) || 0, w = t.offsetWidth + gap;
-		var n = Math.max(1, Math.floor((row.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0) + gap) / w));
-		row.scrollBy({ left: +btn.dataset.step * n * w, behavior: calm() ? 'auto' : 'smooth' });
-	}
-	function showCurrent(smooth) {                                                // the chosen room in view in its row, without moving the page
-		var b = app.querySelector('.shelf-row .rm[aria-current="true"]'); if (!b) return;
-		var row = b.parentNode, cs = getComputedStyle(row), pl = parseFloat(cs.paddingLeft) || 0, pr = parseFloat(cs.paddingRight) || 0;
-		var l = b.offsetLeft, r = l + b.offsetWidth, vl = row.scrollLeft;
-		if (l >= vl + pl - 1 && r <= vl + row.clientWidth - pr + 1) return;
-		row.scrollTo({ left: Math.max(0, l - pl), behavior: smooth && !calm() ? 'smooth' : 'auto' });
+	function showCurrent(smooth) {                                                // the chosen room in view in the box, without moving the page
+		var box = app.querySelector('.shelf-box'), b = box && box.querySelector('.rm[aria-current="true"]'); if (!b) return;
+		var t = b.offsetTop - 6, end = b.offsetTop + b.offsetHeight + 6, now = box.scrollTop;
+		if (t >= now - 1 && end <= now + box.clientHeight + 1) return;
+		box.scrollTo({ top: Math.max(0, t < now ? t : end - box.clientHeight), behavior: smooth && !calm() ? 'smooth' : 'auto' });
 	}
 	function drawTile(id) {
 		var btn = app.querySelector('.rm[data-room="' + id + '"]'), c = btn && btn.querySelector('canvas'); if (!c || !S.art) return;
@@ -1113,11 +1104,10 @@
 	/* ---------- taps ---------- */
 	function refocus(sel) { var el = sel && app.querySelector(sel); if (el) try { el.focus({ preventScroll: true }); } catch (e) {} }
 	document.addEventListener('click', function (e) {
-		var t = e.target.closest('[data-act],[data-room],[data-unit],[data-thick],[data-wunit],[data-shape],[data-step],[data-size],[data-cat]'); if (!t || t.disabled || t.getAttribute('aria-disabled') === 'true') return;
-		if (t.dataset.step) { stepShelf(t); return; }
+		var t = e.target.closest('[data-act],[data-room],[data-unit],[data-thick],[data-wunit],[data-shape],[data-size],[data-cat]'); if (!t || t.disabled || t.getAttribute('aria-disabled') === 'true') return;
 		if (t.dataset.cat) {
 			if (S.cat !== t.dataset.cat) { S.cat = t.dataset.cat; refreshShelf(); }
-			if (!narrow() && !S.busy && S.room !== 'own' && catOf(S.room) !== S.cat) { var first = app.querySelector('.shelf-row .rm[data-room]'); if (first) openRoom(first.dataset.room); }
+			if (!narrow() && !S.busy && S.room !== 'own' && catOf(S.room) !== S.cat) { var first = app.querySelector('.shelf-box .rm[data-room]'); if (first) openRoom(first.dataset.room); }
 			return;
 		}
 		if (t.dataset.size) { sizeStep(+t.dataset.size); return; }
@@ -1204,7 +1194,7 @@
 			if (window.innerWidth === lastW) return;                       // a phone's address bar coming and going changes only the height
 			lastW = window.innerWidth;
 			if (S.screen === 'room' && V) buildView();
-			if (S.screen === 'room') Array.prototype.forEach.call(app.querySelectorAll('.shelf-row'), stepState);
+			if (S.screen === 'room') fitShelf();
 			if (S.screen === 'wall') buildMeasure();
 		}, 150);
 	});

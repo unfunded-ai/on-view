@@ -351,7 +351,8 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 @media (max-width:389px){.home::after{inset:-11px 0}}
 .rm{position:relative}
 .rm.toobig canvas{opacity:.55}
-.rm .too{position:absolute;left:8px;top:8px;margin:0;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--ink);font:600 12px/1.2 var(--font);white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.14)}
+.rm .too{position:absolute;left:6px;top:6px;max-width:calc(100% - 12px);margin:0;padding:4px 8px;border-radius:11px;background:rgba(255,255,255,.94);color:var(--ink);font:600 12px/1.2 var(--font);white-space:normal;box-shadow:0 1px 3px rgba(0,0,0,.14)}
+@media (max-width:600px){.rm .too{left:4px;top:4px;max-width:calc(100% - 8px);padding:4px 6px;font-size:11px}}   /* the narrow cards of a phone */
 /* on a touch screen the 44 px a finger needs sit outside the corner, so the painting itself stays free to drag */
 @media (pointer:coarse){
  .room-pic .dot.corner[data-c="0"]{margin:-32px 0 0 -32px}.room-pic .dot.corner[data-c="0"]::after{transform:translate(10px,10px)}
@@ -366,23 +367,16 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 .shape-row .chip{min-width:96px}
 .shape-row .sh{display:inline-block;border:1.5px solid currentColor;border-radius:2px;flex:0 0 auto}
 @media (max-width:600px){.shape-row{width:100%}.shape-row .chip{min-width:0;padding:0 6px}}   /* on a phone the shapes share one row */
-/* the rooms: one row per heading that you swipe sideways (arrows next to the heading on a computer), so the page never gets long */
-.rooms,.shelves,.shelf{grid-template-columns:minmax(0,1fr);min-width:0}   /* a long row never widens the page */
+/* the rooms: a box of small pictures that scrolls up and down, so the page never gets long */
+.rooms,.shelves,.shelf{grid-template-columns:minmax(0,1fr);min-width:0}
 .shelves{display:grid;gap:22px}
 .shelf{display:grid;gap:10px}
-.shelf-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:32px}
+.shelf-head{display:flex;align-items:center}
 .shelf-head .rm-head{margin:0}
-.shelf-btns{display:none;gap:8px}
-@media (hover:hover) and (pointer:fine){.shelf-btns{display:flex}.shelf-head.fits .shelf-btns{display:none}}
-.round.step{width:32px;height:32px}
-.step svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.round.step:disabled{opacity:.3;cursor:default}
-@media (hover:hover){.round.step:disabled:hover{background:var(--grey)}}
-.shelf-row{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px) / 2.6);gap:12px;align-items:start;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:none;margin:-4px;padding:4px;scroll-padding-inline:4px}   /* the 4 px keep the chosen room's ring from being cut */
-.shelf-row::-webkit-scrollbar{display:none}
-.shelf-row .rm{scroll-snap-align:start}
-@media (max-width:980px){.shelf-row{margin:-4px -24px;padding:4px 24px;scroll-padding-inline:24px;grid-auto-columns:calc((100% - 36px) / 4.3)}}   /* from edge to edge of the screen, the next room peeking in */
-@media (max-width:600px){.shelf-row{margin:-4px -20px;padding:4px 20px;scroll-padding-inline:20px;grid-auto-columns:calc((100% - 12px) / 2.3)}}
+.shelf-box{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px;align-items:start;align-content:start;margin:-6px;padding:6px}   /* the 6 px keep the chosen room's ring and the keyboard outline from being cut */
+.shelf-box.more{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scroll-padding-block:6px}
+@media (hover:hover) and (pointer:fine){.shelf-box.more{scrollbar-width:thin;scrollbar-color:#C4C4C9 transparent}}
+@media (min-width:601px) and (max-width:980px){.shelf-box{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* the two rows under the room, each with a short grey line that says what it is for: the size (every room) and the shape of the picture (some rooms) */
 .ctl{display:grid;gap:8px;justify-items:start}
 .ctl[hidden]{display:none}
@@ -394,7 +388,7 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 .size-row .pm{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 @media (max-width:600px){.ctl{justify-items:stretch}.size-row{width:100%}.size-row .chip{min-width:0;padding:0 8px;gap:7px}}
 @media (max-width:389px){.size-row .chip{padding:0 6px;gap:6px;font-size:14px}}
-/* the rooms, blind testers round 1: your own wall as a card of its own, the kinds of room in plain words, one row of the chosen kind */
+/* the rooms, blind testers round 1: your own wall as a card of its own, the kinds of room in plain words, the chosen kind */
 .rooms{gap:14px}
 #shelf{min-width:0}
 .rm.own-card{display:flex;align-items:center;gap:14px;background:white;border-radius:18px;padding:12px;text-align:left;width:100%}
@@ -404,15 +398,11 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 .rm.own-card .own-words span,.rm.own-card[aria-current="true"] .own-words span{font:400 14px/1.35 var(--font);color:var(--soft);white-space:normal}
 .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
 .cats .chip{padding:0 10px;min-width:0}
-.shelf-head{min-height:28px}
+.shelf-head{min-height:24px}
 .shelf-count{font:500 15px/1.3 var(--font);color:var(--soft)}
-.shelf-hint{display:none;align-items:center;gap:6px;font:500 14px/1.3 var(--font);color:var(--soft)}
-.shelf-hint svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-@media (hover:none),(pointer:coarse){.shelf-hint{display:inline-flex}.shelf-head.fits .shelf-hint{display:none}}
 @media (pointer:coarse){.stage .dot{width:60px;height:60px;margin:-30px 0 0 -30px}.stage .dot::after{width:28px;height:28px}}   /* the measuring dots: easy to see and to grab with a finger */
-/* blind testers round 2: a short grey line under the size buttons; an arrow with nowhere to go is not shown; on a phone the rooms come before Your painting */
+/* blind testers round 2: a short grey line under the size buttons; on a phone the rooms come before Your painting */
 .ctl-note{font-size:14px;line-height:1.4;color:var(--soft);text-wrap:pretty}
-.round.step.gone{visibility:hidden}
 @media (max-width:980px){.side .mine{order:2}}
 #line:empty{display:none}   /* the line under the room only shows when there is something to say */
 /* the label on the painting's top edge that says it can be moved, until it is first moved; no blur */
