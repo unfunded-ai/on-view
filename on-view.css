@@ -6,6 +6,7 @@ html{-webkit-text-size-adjust:100%;scroll-padding-top:104px}
 html,body{overflow-x:clip}
 body{background:var(--bg);color:var(--ink);font:400 17px/1.35 var(--font);-webkit-font-smoothing:antialiased;padding:0 0 env(safe-area-inset-bottom);min-height:100vh}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button,a,summary,label,input,select{touch-action:manipulation}   /* quick taps on a button count as taps; an iPhone does not zoom the page on them */
 input,select{font:400 17px/1.25 var(--font);color:var(--ink)}
 [hidden]{display:none!important}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -44,6 +45,7 @@ input,select{font:400 17px/1.25 var(--font);color:var(--ink)}
 @media (hover:hover){.textbtn:hover{opacity:.65}}
 .msg .textbtn{margin:-11px 0}
 @media (hover:hover){.btn:hover:not(:disabled):not([aria-disabled="true"]),.chip:hover:not(:disabled),.round:hover{background:#DCDCE1}.btn.go:hover:not(:disabled):not([aria-disabled="true"]){background:#2E2E35}}
+.btn:active:not(:disabled):not([aria-disabled="true"]),.chip:active:not(:disabled),.round:active{background:#D1D1D6}.btn.go:active:not(:disabled):not([aria-disabled="true"]){background:#2E2E35}   /* a tap shows at once */
 
 /* ---------- start ---------- */
 .start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding-top:44px}
@@ -180,7 +182,7 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 
 /* ---------- tablet and phone: one column, designed for the phone ---------- */
 @media (max-width:980px){
- .top{padding:calc(18px + max(16px, var(--top, env(safe-area-inset-top)))) 24px 14px}   /* never right under the top edge or the clock */
+ .top{padding:calc(18px + var(--top, env(safe-area-inset-top))) 24px 14px}   /* the same place under the clock as Drove and Paid, never under the clock */
  #app{padding:6px 24px 80px}
  .start{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:20px}
  .work{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:8px}

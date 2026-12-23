@@ -10,7 +10,7 @@
 
 A collector wants to know how big the painting really is, and how it would look in a room. Putting a painting into a photo of a room by hand takes long, and the size is easy to get wrong.
 
-**Add a photo of your painting and type its size.** On View hangs it on a wall at its real size: in one of 64 rooms, or on a photo of your own wall. Save the picture and send it.
+**Add a photo of your painting and type its size.** On View hangs it at its real size in one of 64 rooms, or on a photo of your own wall. Save the picture and send it.
 
 Your photos never leave your device. No account, no watermark.
 
@@ -18,11 +18,11 @@ Your photos never leave your device. No account, no watermark.
 
 - **Real size.** Every room was measured, so the painting is as big next to the sofa, the chairs and the doors as it will be in real life.
 - **64 rooms.** Living rooms, bedrooms, dining rooms, home offices, cafés, galleries and art studios.
-- **Your own wall.** Take a photo of a wall, mark two points on it and type how far apart they are.
+- **Your own wall.** Take a photo of a wall and the painting goes on it at once, sized by eye. For the exact size, mark two points on it and type how far apart they are.
 - **Straight by itself.** A crooked photo of the painting is made straight and square first, with the engine from Squared.
 - **The room's light.** The painting takes on the light of the room and casts a soft shadow. Things in front of the wall, like a chair, stay in front of the painting.
 - **Move it.** Drag the painting with a finger or the mouse, or use the arrow keys.
-- **Change its size by hand.** If it looks off, Painting bigger and Painting smaller change it 2% a tap, up to 20%, or pull a corner. Back to real size is one tap.
+- **Change its size by hand.** If it looks off, Painting bigger and Painting smaller change it 5% a tap, up to 20%, or pull a corner. Back to real size is one tap. On your own wall sized by eye, 10% a tap.
 - **English or Spanish,** with 24 answers you can search.
 
 ## Use it

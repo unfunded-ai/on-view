@@ -386,7 +386,8 @@
 		return '<div class="room-pic wait" id="view"></div>' + sizeHTML() + shapesHTML() +
 			'<p class="msg" id="line">' + lineHTML() + '</p>' +
 			'<div class="savebar' + (holdSave() ? ' hold' : '') + '" id="savebar">' + saveHTML() + '</div>' +
-			(S.room === 'own' ? '<p class="own-line">' + T('Your own wall, measured with the two dots.') + ' <button type="button" class="textbtn" data-act="measure">' + T('Measure again') + '</button></p>' : '');
+			(S.room === 'own' ? '<p class="own-line">' + (S.own && S.own.byEye ? T('Your own wall, sized by eye.') + ' <button type="button" class="textbtn" data-act="measure">' + T('Measure it for the exact size') + '</button>'
+				: T('Your own wall, measured with the two dots.') + ' <button type="button" class="textbtn" data-act="measure">' + T('Measure again') + '</button>') + '</p>' : '');
 	}
 	function lineHTML() {
 		var r = curRoom(); if (!r) return '';
@@ -394,6 +395,7 @@
 		if (!r.json) return esc(T('Opening the room…'));
 		if (tooBig(r)) return tooBigHTML(r);
 		var k = at(r.id).k;
+		if (r.byEye) return '';                                                      // sized by eye: there is no real size to compare with
 		if (Math.abs(k - 1) > 0.004) { var aa = at(r.id); return esc(pullText(k) + (aa.full ? ' ' + T('This wall has no room to make it bigger.') : aa.cap === 'max' ? ' ' + T('It cannot get any bigger.') : aa.cap === 'min' ? ' ' + T('It cannot get any smaller.') : '')) + backBtn(); }
 		return '';                                                                   // nothing to say: the line stays out of sight
 	}
@@ -463,16 +465,16 @@
 			'<button type="button" class="chip" data-size="1"><svg class="pm" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8 3v10"/></svg>' + T('Painting bigger') + '</button></div>' +
 			'<p class="ctl-note">' + esc(T('Only the picture changes. Your painting stays {1}.', sizeText().replace(/ /g, '\u00A0'))) + '</p></div>';
 	}
-	function sizeStep(d) {                                                        // one tap: 2 % smaller or bigger, from its middle, never another shape
+	function sizeStep(d) {                                                        // one tap: 5 % smaller or bigger, from its middle, never another shape (2 % could not be seen on a phone)
 		var r = curRoom(); if (!r || !r.json || !V || V.r !== r || S.busy || tooBig(r)) return;
-		var real = realSize(), a = at(r.id), p = posOf(r), lim = pullLimits(r, real), want = Math.round((a.k + d * 0.02) * 100) / 100;
+		var real = realSize(), a = at(r.id), p = posOf(r), lim = pullLimits(r, real), want = Math.round((a.k + d * (r.byEye ? 0.1 : 0.05)) * 100) / 100;
 		a.full = false; a.cap = null;
 		if (d > 0 && want > lim.max + 1e-9) { if (lim.max < 1.2) a.full = true; else a.cap = 'max'; }
 		if (d < 0 && want < lim.min - 1e-9) a.cap = 'min';
 		setK(r, clamp(want, lim.min, lim.max), { x: p.x, z: p.z }, 0, 0);
 		setLine(a.full && a.k === 1 ? T('This wall has no room to make it bigger.') : null); redraw();
 		clearTimeout(sizeStep.t); sizeStep.t = setTimeout(function () { drawTile(r.id); }, 900);
-		say(a.k === 1 ? T('Real size.') : pullText(a.k));
+		say(r.byEye ? T(d > 0 ? 'Painting bigger' : 'Painting smaller') : a.k === 1 ? T('Real size.') : pullText(a.k));
 	}
 	function formatOf(q) {                                                       // a picture's shape as photographers say it: 3:2, 4:3, 3:4, 2:3
 		var best = [4, 3], d = 9;
@@ -639,8 +641,8 @@
 	}
 	/* pulling a corner: the painting gets a little bigger or smaller, never another shape; the opposite corner stays where it is */
 	function pullLimits(r, real) {
-		var wl = r.json.wall, kmax = Math.min(1.2, (wl.x_to - wl.x_from) / real.w, (wl.z_to - wl.z_from) / real.h);
-		return { min: 0.8, max: Math.max(0.8, kmax) };
+		var wl = r.json.wall, low = r.byEye ? 0.25 : 0.8, kmax = Math.min(r.byEye ? 4 : 1.2, (wl.x_to - wl.x_from) / real.w, (wl.z_to - wl.z_from) / real.h);
+		return { min: low, max: Math.max(low, kmax) };      // by eye there is no real size to stay near
 	}
 	function setK(r, k, F, sx, sz) {
 		var real = realSize(), a = at(r.id);
@@ -669,7 +671,7 @@
 			var Dx = cs.sx * real.w, Dz = cs.sz * real.h, t = ((P[0] - F.x) * Dx + (P[1] - F.z) * Dz) / (Dx * Dx + Dz * Dz);
 			var k = setK(r, clamp(t, lim.min, lim.max), F, cs.sx, cs.sz), full = t > lim.max + 0.01 && lim.max < 1.2;   // the wall has no room left to grow it
 			a.full = full; a.cap = null;
-			setLine(k === 1 ? (full ? T('This wall has no room to make it bigger.') : T('Real size.')) : pullText(k) + (full ? ' ' + T('This wall has no room to make it bigger.') : '')); redraw();
+			setLine(r.byEye ? (full ? T('This wall has no room to make it bigger.') : null) : k === 1 ? (full ? T('This wall has no room to make it bigger.') : T('Real size.')) : pullText(k) + (full ? ' ' + T('This wall has no room to make it bigger.') : '')); redraw();
 		}
 		function up(ev) {
 			if (ev.pointerId !== id) return;
@@ -842,7 +844,8 @@
 			S.busy = false;
 			var was = S.screen === 'wall' && S.wall ? S.wall : null;
 			S.wall = { photo: photo, dots: [{ x: f.w * 0.3, y: f.h * 0.5 }, { x: f.w * 0.7, y: f.h * 0.5 }], len: was ? was.len : '', unit: was ? was.unit : S.unit, tried: false };
-			S.screen = 'wall'; render(); window.scrollTo(0, 0);
+			if (was) { S.screen = 'wall'; render(); window.scrollTo(0, 0); }        // a new photo while measuring: keep measuring
+			else hangWall(true);                                                    // no measuring first: the painting goes on the wall at once, sized by eye
 		}).catch(function () { S.busy = false; note(unreadable(file.name), true); });
 	}
 	function wallScreen() {
@@ -948,7 +951,7 @@
 		var lf = app.querySelector('[data-f="len"]'); if (lf) lf.setAttribute('aria-invalid', String(bad(w.len)));
 		if (bad(w.len)) { t = w.unit === 'cm' ? T('Type just a number, like 76 or 76.5.') : T('Type just a number, like 30 or 30.5.'); b = true; }
 		else if (d < 20) { t = T('Move the two dots further apart, onto the two ends of what you measure.'); b = w.tried; }
-		else if (!L) { t = w.tried ? T('Type the size between the two dots.') : ''; b = w.tried; }
+		else if (!L) { t = T('No length? Tap Hang the painting here and size it by eye.'); }
 		else t = T('That makes the wall in your photo about {1} wide. If that sounds wrong, check the dots and the length.', wallWidthText());
 		el.textContent = t; el.classList.toggle('bad', b);
 	}
@@ -997,17 +1000,22 @@
 		for (i = n - 1; i >= 0; i--) { var sum = M[i][n]; for (j = i + 1; j < n; j++) sum -= M[i][j] * x[j]; x[i] = sum / M[i][i]; }
 		return x;
 	}
-	function makeOwn(w) {
-		var ph = w.photo, W = ph.width, H = ph.height, d = Math.hypot(w.dots[1].x - w.dots[0].x, w.dots[1].y - w.dots[0].y), ppm = d / toM(num(w.len), w.unit);
+	function makeOwn(w, byEye) {
+		var ph = w.photo, W = ph.width, H = ph.height, d = Math.hypot(w.dots[1].x - w.dots[0].x, w.dots[1].y - w.dots[0].y), real = realSize();
+		// by eye (nothing measured): the painting starts at about two fifths of the photo's width, then it is made bigger or smaller by hand
+		var ppm = byEye ? Math.min(0.4 * W / real.w, 0.55 * H / real.h) : d / toM(num(w.len), w.unit);
 		var json = { id: 'own', kind: 'own', camera: { flat: { u0: W / 2, v0: H / 2, ppm: ppm }, W: W, H: H }, light_side: 'none', wall_white: 0.86, tint: false,
 			hang: { x_m: 0, center_m: 0.1 * H / ppm }, over: null, wall: { x_from: -W / 2 / ppm, x_to: W / 2 / ppm, z_from: -H / 2 / ppm, z_to: H / 2 / ppm } };
 		var sw = Math.min(640, W), sh = Math.max(1, Math.round(sw * H / W));
-		return { id: 'own', json: json, cam: OV.camera(json.camera), big: ph, small: scaled(ph, W, H, sw, sh), light: lightOf(ph), front: null, dots: w.dots.map(function (p) { return { x: p.x, y: p.y }; }), len: w.len, unit: w.unit };
+		return { id: 'own', json: json, cam: OV.camera(json.camera), big: ph, small: scaled(ph, W, H, sw, sh), light: lightOf(ph), front: null, dots: w.dots.map(function (p) { return { x: p.x, y: p.y }; }), len: byEye ? '' : w.len, unit: w.unit, byEye: !!byEye };
 	}
-	function useWall() {
-		var w = S.wall, d = Math.hypot(w.dots[1].x - w.dots[0].x, w.dots[1].y - w.dots[0].y);
-		if (!num(w.len) || d < 20) { w.tried = true; wallMsg(); var lf = app.querySelector('[data-f="len"]'); if (lf && !num(w.len)) lf.focus(); return; }
-		S.own = makeOwn(w); S.at.own = null; S.wall = null; S.room = 'own'; S.screen = 'room'; S.line = null; S.undo = null; S.ver++;
+	function useWall() {                                                       // Hang the painting here: measured when a length is typed, by eye when not
+		var w = S.wall, d = Math.hypot(w.dots[1].x - w.dots[0].x, w.dots[1].y - w.dots[0].y), L = num(w.len);
+		if (bad(w.len) || (L && d < 20)) { w.tried = true; wallMsg(); var lf = app.querySelector('[data-f="len"]'); if (lf && bad(w.len)) lf.focus(); return; }
+		hangWall(!L);
+	}
+	function hangWall(byEye) {
+		S.own = makeOwn(S.wall, byEye); S.at.own = null; S.wall = null; S.room = 'own'; S.screen = 'room'; S.line = null; S.undo = null; S.ver++;
 		render(); window.scrollTo(0, 0);
 	}
 
@@ -1192,14 +1200,23 @@
 		}, 150);
 	});
 
-	/* installed iPhones that draw under the clock but report no room for it: give the header room by hand (as Squared) */
-	(function clockRoom() {
+	/* The header sits in the same place under the clock as in Drove and Paid (22 Dec 2026). Most installed iPhones start the app below
+	   the clock: then nothing is added. Some draw the app under the clock but report no room for it: only then the header gets the
+	   clock's height by hand (--top), the same sums as Drove's clockRoom. */
+	function clockRoom() {
+		var root = document.documentElement;
 		var standalone = navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
-		if (!IOS || !standalone) return;
-		var probe = document.createElement('div'); probe.style.cssText = 'position:fixed;top:0;height:env(safe-area-inset-top);width:1px;visibility:hidden'; document.body.appendChild(probe);
-		var h = probe.getBoundingClientRect().height; probe.remove();
-		if (h < 1 && window.innerHeight > window.innerWidth) document.documentElement.style.setProperty('--top', '54px');
-	})();
+		if (!standalone || window.innerWidth > window.innerHeight) { root.style.removeProperty('--top'); return; }
+		var probe = document.createElement('div'); probe.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:env(safe-area-inset-top);visibility:hidden;pointer-events:none';
+		root.appendChild(probe); var safe = probe.offsetHeight; probe.remove();
+		var underClock = screen.height - window.innerHeight < 20;   // the page starts at the very top of the screen
+		if (safe >= 20 || !underClock) { root.style.removeProperty('--top'); return; }
+		var h = screen.height;
+		root.style.setProperty('--top', (h >= 874 ? 62 : h >= 852 ? 59 : h >= 812 ? 47 : 20) + 'px');
+	}
+	clockRoom(); window.addEventListener('resize', clockRoom); window.addEventListener('orientationchange', clockRoom);
+	// iPhones show a pressed button (:active) only when the page listens to touches; it does nothing else
+	document.addEventListener('touchstart', function () {}, { passive: true });
 	try {
 		if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && !DEMO) {
 			window.addEventListener('load', function () { try { navigator.serviceWorker.register('sw.js').catch(function () {}); } catch (e) {} });

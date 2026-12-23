@@ -1,7 +1,7 @@
 /* On View keeps its own files for offline use: the app at once, and each room's files the first time they are used (the small
    picture as the room list shows it, the big picture when the room is opened), not all at once. The painting and a wall photo are never stored: they stay in the page until it is closed. */
 'use strict';
-const revision = 'on-view-6';
+const revision = 'on-view-7';
 const scope = self.registration.scope;
 const prefix = 'unfunded-on-view:' + new URL(scope).pathname + ':';
 const cacheName = prefix + revision;
