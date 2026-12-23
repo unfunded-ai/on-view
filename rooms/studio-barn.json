@@ -1,0 +1,198 @@
+{
+ "id": "studio-barn",
+ "name": {
+  "en": "Barn studio",
+  "es": "Estudio en granero"
+ },
+ "kind": "studio",
+ "picture": "studio-barn.jpg",
+ "small": "studio-barn-small.jpg",
+ "light": "studio-barn-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1202.4323999187695,
+  "cv": 796.3715126450154,
+  "R": [
+   [
+    0.999999989,
+    0.0,
+    0.000151456
+   ],
+   [
+    0.000151456,
+    0.0,
+    -0.999999989
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.508065,
+   1.25785
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.4926,
+  "bottom_m": 0.9441,
+  "furniture_m": 0.7441
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.75,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 1.46,
+     "points": 511
+    }
+   ],
+   "depth": [
+    {
+     "name": "table left end",
+     "rms_px": 0.36,
+     "points": 79
+    },
+    {
+     "name": "table right end",
+     "rms_px": 0.45,
+     "points": 25
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1202.4,
+    796.4
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.017,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1202.43,
+   796.37
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00052,
+  "ruler": [
+   "trestle table top, outer left leg (0.75)",
+   "trestle table top, inner left leg",
+   "trestle table top, inner right leg",
+   "trestle table top, outer right leg"
+  ],
+  "refs": [
+   {
+    "what": "trestle table top, outer left leg (0.75)",
+    "m": 0.75,
+    "front_m": 0.623,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.7495,
+    "off_pct": -0.06
+   },
+   {
+    "what": "trestle table top, inner left leg",
+    "m": 0.75,
+    "front_m": 0.623,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.7495,
+    "off_pct": -0.06
+   },
+   {
+    "what": "trestle table top, inner right leg",
+    "m": 0.75,
+    "front_m": 0.622,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.7505,
+    "off_pct": 0.06
+   },
+   {
+    "what": "trestle table top, outer right leg",
+    "m": 0.75,
+    "front_m": 0.622,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.7505,
+    "off_pct": 0.06
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.2578,
+    "off_pct": -17.25
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1202.4323999187695,
+   "cv": 796.3715126450154,
+   "R": [
+    [
+     0.999999989,
+     0.0,
+     0.000151456
+    ],
+    [
+     0.000151456,
+     0.0,
+     -0.999999989
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.508065,
+    1.25785
+   ]
+  },
+  "camera_height_m": 1.2578,
+  "camera_distance_m": 3.5081,
+  "ppi_at_center_eye": [
+   13.531,
+   13.531
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.4926
+  }
+ },
+ "wall": {
+  "x_from": -2.16,
+  "x_to": 1.26,
+  "z_from": 0.98,
+  "z_to": 2.64
+ }
+}

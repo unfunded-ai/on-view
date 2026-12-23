@@ -1,0 +1,206 @@
+{
+ "id": "bedroom-new-york",
+ "name": {
+  "en": "New York bedroom",
+  "es": "Dormitorio de Nueva York"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-new-york.jpg",
+ "small": "bedroom-new-york-small.jpg",
+ "light": "bedroom-new-york-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1178.188447656342,
+  "cv": 769.2711774617885,
+  "R": [
+   [
+    0.999999999,
+    0.0,
+    5.3465e-05
+   ],
+   [
+    5.3465e-05,
+    0.0,
+    -0.999999999
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.203113,
+   1.218651
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.72,
+ "hang": {
+  "x_m": -0.014,
+  "bottom_m": 1.1209,
+  "furniture_m": 0.9209
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.54,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.66,
+     "points": 251
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lfloor",
+     "rms_px": 0.15,
+     "points": 31
+    },
+    {
+     "name": "Rfloor",
+     "rms_px": 0.13,
+     "points": 28
+    },
+    {
+     "name": "Lmould",
+     "rms_px": 0.34,
+     "points": 21
+    },
+    {
+     "name": "Rmould",
+     "rms_px": 0.31,
+     "points": 25
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1178.2,
+    769.3
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.006,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1178.19,
+   769.27
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00016,
+  "ruler": [
+   "left nightstand, back top edge 0.58 (against the wall, floor line under it)",
+   "right nightstand, back top edge 0.58"
+  ],
+  "refs": [
+   {
+    "what": "left nightstand, back top edge 0.58 (against the wall, floor line under it)",
+    "m": 0.58,
+    "front_m": 0.003,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.5804,
+    "off_pct": 0.07
+   },
+   {
+    "what": "right nightstand, back top edge 0.58",
+    "m": 0.58,
+    "front_m": -0.001,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.5796,
+    "off_pct": -0.07
+   },
+   {
+    "what": "headboard, top about 1.00 (check)",
+    "m": 1.0,
+    "front_m": 0.004,
+    "lean_deg": -0.0,
+    "check_only": true,
+    "implied_m": 0.9212,
+    "off_pct": -7.88
+   },
+   {
+    "what": "headboard, width about 1.65 queen (check)",
+    "m": 1.65,
+    "front_m": 0.138,
+    "skew_m": 0.001,
+    "check_only": true,
+    "implied_m": 1.6155,
+    "off_pct": -2.09
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.2187,
+    "off_pct": -19.83
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1178.188447656342,
+   "cv": 769.2711774617885,
+   "R": [
+    [
+     0.999999999,
+     0.0,
+     5.3465e-05
+    ],
+    [
+     5.3465e-05,
+     0.0,
+     -0.999999999
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.203113,
+    1.218651
+   ]
+  },
+  "camera_height_m": 1.2187,
+  "camera_distance_m": 3.2031,
+  "ppi_at_center_eye": [
+   14.819,
+   14.819
+  ],
+  "light": "left",
+  "wall_white": 0.72,
+  "hang": {
+   "x_m": -0.014
+  }
+ },
+ "wall": {
+  "x_from": -1.87,
+  "x_to": 1.835,
+  "z_from": 1.128,
+  "z_to": 2.46
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "id": "office-walnut-stone",
+ "name": {
+  "en": "Walnut and stone",
+  "es": "Nogal y piedra"
+ },
+ "kind": "study",
+ "picture": "office-walnut-stone.jpg",
+ "small": "office-walnut-stone-small.jpg",
+ "light": "office-walnut-stone-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 820.0,
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.140548,
+   1.162077
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.7,
+ "hang": {
+  "x_m": -0.1143,
+  "bottom_m": 0.8504,
+  "furniture_m": 0.6504
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.54,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.0,
+     "points": 1036
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.0,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   820.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.0,
+  "ruler": [
+   "cabinet top, front edge at x=300 (low cabinet 0.65)",
+   "cabinet top, front edge at x=1150 (low cabinet 0.65)",
+   "cabinet top, front edge at x=2050 (low cabinet 0.65)"
+  ],
+  "refs": [
+   {
+    "what": "cabinet top, front edge at x=300 (low cabinet 0.65)",
+    "m": 0.65,
+    "front_m": 0.399,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.65,
+    "off_pct": 0.0
+   },
+   {
+    "what": "cabinet top, front edge at x=1150 (low cabinet 0.65)",
+    "m": 0.65,
+    "front_m": 0.399,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.65,
+    "off_pct": 0.0
+   },
+   {
+    "what": "cabinet top, front edge at x=2050 (low cabinet 0.65)",
+    "m": 0.65,
+    "front_m": 0.399,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.65,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1621,
+    "off_pct": -23.55
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 820.0,
+   "R": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.140548,
+    1.162077
+   ]
+  },
+  "camera_height_m": 1.1621,
+  "camera_distance_m": 3.1405,
+  "ppi_at_center_eye": [
+   15.114,
+   15.114
+  ],
+  "light": "right",
+  "wall_white": 0.7,
+  "hang": {
+   "x_m": -0.1143
+  }
+ },
+ "wall": {
+  "x_from": -1.923,
+  "x_to": 1.923,
+  "z_from": 0.73,
+  "z_to": 2.46
+ }
+}

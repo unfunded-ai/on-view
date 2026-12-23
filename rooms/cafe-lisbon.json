@@ -1,0 +1,192 @@
+{
+ "id": "cafe-lisbon",
+ "name": {
+  "en": "Lisbon caf\u00e9",
+  "es": "Caf\u00e9 de Lisboa"
+ },
+ "kind": "cafe",
+ "picture": "cafe-lisbon.jpg",
+ "small": "cafe-lisbon-small.jpg",
+ "light": "cafe-lisbon-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999243,
+    0.0,
+    -0.001230399
+   ],
+   [
+    -0.001230399,
+    0.0,
+    -0.999999243
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.146593,
+   1.087688
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.75,
+ "hang": {
+  "x_m": -0.0008,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the bench",
+  "es": "el banco"
+ },
+ "ceiling_m": 2.57,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.76,
+     "points": 426
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.141,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00286,
+  "ruler": [
+   "wooden bench, seat height at front left leg",
+   "wooden bench, seat height at front right leg",
+   "left cafe chair, seat height over the rear legs",
+   "left cafe chair, top of the back over the rear feet"
+  ],
+  "refs": [
+   {
+    "what": "wooden bench, seat height at front left leg",
+    "m": 0.45,
+    "front_m": 0.325,
+    "lean_deg": 0.07,
+    "check_only": false,
+    "implied_m": 0.4499,
+    "off_pct": -0.03
+   },
+   {
+    "what": "wooden bench, seat height at front right leg",
+    "m": 0.45,
+    "front_m": 0.333,
+    "lean_deg": 0.07,
+    "check_only": false,
+    "implied_m": 0.4501,
+    "off_pct": 0.03
+   },
+   {
+    "what": "left cafe chair, seat height over the rear legs",
+    "m": 0.46,
+    "front_m": 0.374,
+    "lean_deg": 0.07,
+    "check_only": false,
+    "implied_m": 0.4455,
+    "off_pct": -3.15
+   },
+   {
+    "what": "left cafe chair, top of the back over the rear feet",
+    "m": 0.84,
+    "front_m": 0.348,
+    "lean_deg": 0.07,
+    "check_only": false,
+    "implied_m": 0.8718,
+    "off_pct": 3.79
+   },
+   {
+    "what": "right cafe chair, top of the back over the rear feet",
+    "m": 0.84,
+    "front_m": 0.358,
+    "lean_deg": 0.07,
+    "check_only": true,
+    "implied_m": 0.8691,
+    "off_pct": 3.46
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0877,
+    "off_pct": -28.44
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999243,
+     0.0,
+     -0.001230399
+    ],
+    [
+     -0.001230399,
+     0.0,
+     -0.999999243
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.146593,
+    1.087688
+   ]
+  },
+  "camera_height_m": 1.0877,
+  "camera_distance_m": 3.1466,
+  "ppi_at_center_eye": [
+   15.085,
+   15.085
+  ],
+  "light": "left",
+  "wall_white": 0.75,
+  "hang": {
+   "x_m": -0.0008
+  }
+ },
+ "wall": {
+  "x_from": -1.265,
+  "x_to": 1.239,
+  "z_from": 0.523,
+  "z_to": 2.49
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "gallery-two-plants",
+ "name": {
+  "en": "Gallery with two plants",
+  "es": "Galer\u00eda con dos plantas"
+ },
+ "kind": "gallery",
+ "picture": "gallery-two-plants.jpg",
+ "small": "gallery-two-plants-small.jpg",
+ "light": "gallery-two-plants-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1169.14669671382,
+  "cv": 757.2501645740331,
+  "R": [
+   [
+    1.0,
+    0.0,
+    -1.4849e-05
+   ],
+   [
+    -1.4849e-05,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.733186,
+   1.528633
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.65,
+ "hang": {
+  "x_m": -0.0023,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 3.04,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.5,
+     "points": 581
+    }
+   ],
+   "depth": [
+    {
+     "name": "s1",
+     "rms_px": 0.13,
+     "points": 131
+    },
+    {
+     "name": "s2",
+     "rms_px": 0.15,
+     "points": 124
+    },
+    {
+     "name": "s3",
+     "rms_px": 0.16,
+     "points": 112
+    },
+    {
+     "name": "s4",
+     "rms_px": 0.15,
+     "points": 113
+    },
+    {
+     "name": "s5",
+     "rms_px": 0.16,
+     "points": 118
+    },
+    {
+     "name": "s6",
+     "rms_px": 0.11,
+     "points": 130
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1169.1,
+    757.3
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.002,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1169.15,
+   757.25
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 3e-05,
+  "ruler": [
+   "small stool taken as 0.40, front left leg",
+   "small stool taken as 0.40, front right leg",
+   "small stool taken as 0.40, back left leg"
+  ],
+  "refs": [
+   {
+    "what": "small stool taken as 0.40, front left leg",
+    "m": 0.4,
+    "front_m": 0.335,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.4,
+    "off_pct": 0.0
+   },
+   {
+    "what": "small stool taken as 0.40, front right leg",
+    "m": 0.4,
+    "front_m": 0.335,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.4,
+    "off_pct": -0.0
+   },
+   {
+    "what": "small stool taken as 0.40, back left leg",
+    "m": 0.4,
+    "front_m": 0.124,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.4035,
+    "off_pct": 0.88
+   },
+   {
+    "what": "left pot height, guessed 0.42",
+    "m": 0.42,
+    "front_m": 0.431,
+    "lean_deg": 0.0,
+    "check_only": true,
+    "implied_m": 0.4773,
+    "off_pct": 13.64
+   },
+   {
+    "what": "right pot height, guessed 0.42",
+    "m": 0.42,
+    "front_m": 0.415,
+    "lean_deg": 0.0,
+    "check_only": true,
+    "implied_m": 0.4689,
+    "off_pct": 11.63
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.5286,
+    "off_pct": 0.57
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1169.14669671382,
+   "cv": 757.2501645740331,
+   "R": [
+    [
+     1.0,
+     0.0,
+     -1.4849e-05
+    ],
+    [
+     -1.4849e-05,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.733186,
+    1.528633
+   ]
+  },
+  "camera_height_m": 1.5286,
+  "camera_distance_m": 3.7332,
+  "ppi_at_center_eye": [
+   12.715,
+   12.715
+  ],
+  "light": "left",
+  "wall_white": 0.65,
+  "hang": {
+   "x_m": -0.0023
+  }
+ },
+ "wall": {
+  "x_from": -1.337,
+  "x_to": 1.276,
+  "z_from": 0.418,
+  "z_to": 2.96
+ }
+}

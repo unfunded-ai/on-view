@@ -1,0 +1,199 @@
+{
+ "id": "cafe-paris",
+ "name": {
+  "en": "Paris caf\u00e9",
+  "es": "Caf\u00e9 de Par\u00eds"
+ },
+ "kind": "cafe",
+ "picture": "cafe-paris.jpg",
+ "small": "cafe-paris-small.jpg",
+ "light": "cafe-paris-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.9999996,
+    0.0,
+    -0.000894668
+   ],
+   [
+    -0.000894668,
+    0.0,
+    -0.9999996
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.602682,
+   1.190216
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.72,
+ "hang": {
+  "x_m": -0.0057,
+  "bottom_m": 1.5471,
+  "furniture_m": 1.3271
+ },
+ "over": {
+  "en": "the bench",
+  "es": "el banco"
+ },
+ "ceiling_m": 2.88,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.44,
+     "points": 314
+    },
+    {
+     "name": "rail",
+     "rms_px": 0.31,
+     "points": 898
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.103,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00325,
+  "ruler": [
+   "left marble cafe table, top 0.74",
+   "right marble cafe table, top 0.74",
+   "banquette seat 0.46 at left leg",
+   "banquette seat 0.46 at middle leg",
+   "banquette seat 0.46 at right leg"
+  ],
+  "refs": [
+   {
+    "what": "left marble cafe table, top 0.74",
+    "m": 0.74,
+    "front_m": 0.818,
+    "lean_deg": 0.05,
+    "check_only": false,
+    "implied_m": 0.7231,
+    "off_pct": -2.29
+   },
+   {
+    "what": "right marble cafe table, top 0.74",
+    "m": 0.74,
+    "front_m": 0.822,
+    "lean_deg": 0.05,
+    "check_only": false,
+    "implied_m": 0.7199,
+    "off_pct": -2.72
+   },
+   {
+    "what": "banquette seat 0.46 at left leg",
+    "m": 0.46,
+    "front_m": 0.522,
+    "lean_deg": 0.05,
+    "check_only": false,
+    "implied_m": 0.4642,
+    "off_pct": 0.91
+   },
+   {
+    "what": "banquette seat 0.46 at middle leg",
+    "m": 0.46,
+    "front_m": 0.525,
+    "lean_deg": 0.05,
+    "check_only": false,
+    "implied_m": 0.4638,
+    "off_pct": 0.83
+   },
+   {
+    "what": "banquette seat 0.46 at right leg",
+    "m": 0.46,
+    "front_m": 0.522,
+    "lean_deg": 0.05,
+    "check_only": false,
+    "implied_m": 0.46,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1902,
+    "off_pct": -21.7
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.9999996,
+     0.0,
+     -0.000894668
+    ],
+    [
+     -0.000894668,
+     0.0,
+     -0.9999996
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.602682,
+    1.190216
+   ]
+  },
+  "camera_height_m": 1.1902,
+  "camera_distance_m": 3.6027,
+  "ppi_at_center_eye": [
+   13.176,
+   13.176
+  ],
+  "light": "left",
+  "wall_white": 0.72,
+  "hang": {
+   "x_m": -0.0057
+  }
+ },
+ "wall": {
+  "x_from": -1.886,
+  "x_to": 2.212,
+  "z_from": 1.55,
+  "z_to": 2.8
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "id": "gallery-spotlights",
+ "name": {
+  "en": "Spotlight gallery",
+  "es": "Galer\u00eda con focos"
+ },
+ "kind": "gallery",
+ "picture": "gallery-spotlights.jpg",
+ "small": "gallery-spotlights-small.jpg",
+ "light": "gallery-spotlights-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1167.671617662652,
+  "cv": 801.852410683359,
+  "R": [
+   [
+    0.999962077,
+    0.00828466,
+    -0.002684771
+   ],
+   [
+    -0.002684771,
+    -1.1121e-05,
+    -0.999996396
+   ],
+   [
+    -0.00828466,
+    0.999965682,
+    1.1121e-05
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.119619,
+   1.401192
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.0328,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 3.19,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.29,
+     "points": 570
+    },
+    {
+     "name": "benchrear",
+     "rms_px": 0.17,
+     "points": 314
+    },
+    {
+     "name": "benchfront",
+     "rms_px": 0.02,
+     "points": 314
+    }
+   ],
+   "depth": [
+    {
+     "name": "seamL",
+     "rms_px": 0.19,
+     "points": 130
+    },
+    {
+     "name": "seamR",
+     "rms_px": 0.18,
+     "points": 139
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    -111606.3,
+    1407.5
+   ],
+   "into_room": [
+    1167.7,
+    801.9
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.949,
+   "wall_up": 0.308,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1167.67,
+   801.85
+  ],
+  "turn_deg": 0.475,
+  "tilt_deg": 0.001,
+  "floor_level_spread": 1e-05,
+  "ruler": [
+   "bench seat height, front left leg",
+   "bench seat height, front right leg",
+   "bench seat height, rear left leg"
+  ],
+  "refs": [
+   {
+    "what": "bench seat height, front left leg",
+    "m": 0.45,
+    "front_m": 0.842,
+    "lean_deg": 0.15,
+    "check_only": false,
+    "implied_m": 0.4533,
+    "off_pct": 0.74
+   },
+   {
+    "what": "bench seat height, front right leg",
+    "m": 0.45,
+    "front_m": 0.842,
+    "lean_deg": 0.15,
+    "check_only": false,
+    "implied_m": 0.45,
+    "off_pct": 0.0
+   },
+   {
+    "what": "bench seat height, rear left leg",
+    "m": 0.45,
+    "front_m": 0.528,
+    "lean_deg": 0.15,
+    "check_only": false,
+    "implied_m": 0.4429,
+    "off_pct": -1.58
+   },
+   {
+    "what": "bench length 1.83 (check only)",
+    "m": 1.83,
+    "front_m": 0.724,
+    "skew_m": -0.002,
+    "check_only": true,
+    "implied_m": 1.5786,
+    "off_pct": -13.74
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.4012,
+    "off_pct": -7.82
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1167.671617662652,
+   "cv": 801.852410683359,
+   "R": [
+    [
+     0.999962077,
+     0.00828466,
+     -0.002684771
+    ],
+    [
+     -0.002684771,
+     -1.1121e-05,
+     -0.999996396
+    ],
+    [
+     -0.00828466,
+     0.999965682,
+     1.1121e-05
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.119619,
+    1.401192
+   ]
+  },
+  "camera_height_m": 1.4012,
+  "camera_distance_m": 4.1196,
+  "ppi_at_center_eye": [
+   11.522,
+   11.522
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.0328
+  }
+ },
+ "wall": {
+  "x_from": -2.579,
+  "x_to": 2.485,
+  "z_from": 0.358,
+  "z_to": 2.535
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "id": "dining-classic",
+ "name": {
+  "en": "Classic dining room",
+  "es": "Comedor cl\u00e1sico"
+ },
+ "kind": "dining",
+ "picture": "dining-classic.jpg",
+ "small": "dining-classic-small.jpg",
+ "light": "dining-classic-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1182.082640097996,
+  "cv": 668.2939830539059,
+  "R": [
+   [
+    0.999999995,
+    0.0,
+    -0.000100573
+   ],
+   [
+    -0.000100573,
+    0.0,
+    -0.999999995
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.35134,
+   1.492497
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.75,
+ "hang": {
+  "x_m": 0.0,
+  "bottom_m": 1.08,
+  "furniture_m": 0.88
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 3.05,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.19,
+     "points": 83
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lend",
+     "rms_px": 0.16,
+     "points": 85
+    },
+    {
+     "name": "Rend",
+     "rms_px": 0.14,
+     "points": 84
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1182.1,
+    668.3
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.012,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1182.08,
+   668.29
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00037,
+  "ruler": [
+   "table 0.75, front left leg",
+   "table 0.75, front right leg",
+   "front chair back 0.85, left chair",
+   "front chair back 0.85, middle chair",
+   "front chair back 0.85, right chair",
+   "end chair back 0.85, left",
+   "end chair back 0.85, right"
+  ],
+  "refs": [
+   {
+    "what": "table 0.75, front left leg",
+    "m": 0.75,
+    "front_m": 1.519,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.7541,
+    "off_pct": 0.55
+   },
+   {
+    "what": "table 0.75, front right leg",
+    "m": 0.75,
+    "front_m": 1.522,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.7555,
+    "off_pct": 0.73
+   },
+   {
+    "what": "front chair back 0.85, left chair",
+    "m": 0.85,
+    "front_m": 1.696,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.8489,
+    "off_pct": -0.13
+   },
+   {
+    "what": "front chair back 0.85, middle chair",
+    "m": 0.85,
+    "front_m": 1.699,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.8501,
+    "off_pct": 0.01
+   },
+   {
+    "what": "front chair back 0.85, right chair",
+    "m": 0.85,
+    "front_m": 1.699,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.85,
+    "off_pct": 0.0
+   },
+   {
+    "what": "end chair back 0.85, left",
+    "m": 0.85,
+    "front_m": 1.408,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.8385,
+    "off_pct": -1.35
+   },
+   {
+    "what": "end chair back 0.85, right",
+    "m": 0.85,
+    "front_m": 1.411,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.8413,
+    "off_pct": -1.03
+   },
+   {
+    "what": "table 0.75, back left leg",
+    "m": 0.75,
+    "front_m": 1.238,
+    "lean_deg": 0.01,
+    "check_only": true,
+    "implied_m": 0.8661,
+    "off_pct": 15.49
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.4925,
+    "off_pct": -1.81
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1182.082640097996,
+   "cv": 668.2939830539059,
+   "R": [
+    [
+     0.999999995,
+     0.0,
+     -0.000100573
+    ],
+    [
+     -0.000100573,
+     0.0,
+     -0.999999995
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.35134,
+    1.492497
+   ]
+  },
+  "camera_height_m": 1.4925,
+  "camera_distance_m": 4.3513,
+  "ppi_at_center_eye": [
+   10.909,
+   10.909
+  ],
+  "light": "left",
+  "wall_white": 0.75,
+  "hang": {
+   "x_m": 0.0
+  }
+ },
+ "wall": {
+  "x_from": -2.712,
+  "x_to": 2.647,
+  "z_from": 1.085,
+  "z_to": 2.97
+ }
+}

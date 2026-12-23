@@ -1,0 +1,174 @@
+{
+ "id": "bedroom-miami",
+ "name": {
+  "en": "Miami bedroom",
+  "es": "Dormitorio de Miami"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-miami.jpg",
+ "small": "bedroom-miami-small.jpg",
+ "light": "bedroom-miami-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2116,
+  "H": 1587,
+  "f": 1692.8000000000002,
+  "cu": 1058.0,
+  "cv": 793.5,
+  "R": [
+   [
+    0.999999968,
+    0.0,
+    -0.000251032
+   ],
+   [
+    -0.000251032,
+    0.0,
+    -0.999999968
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.1649,
+   1.356281
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.7,
+ "hang": {
+  "x_m": -0.0,
+  "bottom_m": 1.4301,
+  "furniture_m": 1.2301
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.84,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.05,
+     "points": 68
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.029,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1692.8,
+  "f_share": 0.8,
+  "principal": [
+   1058.0,
+   793.5
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00073,
+  "ruler": [
+   "left nightstand, height 0.58 (at its left side)",
+   "right nightstand, height 0.58 (at its right side)"
+  ],
+  "refs": [
+   {
+    "what": "left nightstand, height 0.58 (at its left side)",
+    "m": 0.58,
+    "front_m": 0.168,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.5806,
+    "off_pct": 0.1
+   },
+   {
+    "what": "right nightstand, height 0.58 (at its right side)",
+    "m": 0.58,
+    "front_m": 0.175,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.5794,
+    "off_pct": -0.1
+   },
+   {
+    "what": "headboard, top about 1.15 (check)",
+    "m": 1.15,
+    "front_m": 0.048,
+    "lean_deg": 0.01,
+    "check_only": true,
+    "implied_m": 1.2321,
+    "off_pct": 7.14
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.3563,
+    "off_pct": -10.77
+   }
+  ],
+  "camera": {
+   "W": 2116,
+   "H": 1587,
+   "f": 1692.8000000000002,
+   "cu": 1058.0,
+   "cv": 793.5,
+   "R": [
+    [
+     0.999999968,
+     0.0,
+     -0.000251032
+    ],
+    [
+     -0.000251032,
+     0.0,
+     -0.999999968
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.1649,
+    1.356281
+   ]
+  },
+  "camera_height_m": 1.3563,
+  "camera_distance_m": 3.1649,
+  "ppi_at_center_eye": [
+   13.586,
+   13.586
+  ],
+  "light": "left",
+  "wall_white": 0.7,
+  "hang": {
+   "x_m": -0.0
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -1.938,
+  "x_to": 1.938,
+  "z_from": 1.433,
+  "z_to": 2.76
+ }
+}

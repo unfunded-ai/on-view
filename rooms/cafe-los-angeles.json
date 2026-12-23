@@ -1,0 +1,202 @@
+{
+ "id": "cafe-los-angeles",
+ "name": {
+  "en": "Los Angeles caf\u00e9",
+  "es": "Caf\u00e9 de Los \u00c1ngeles"
+ },
+ "kind": "cafe",
+ "picture": "cafe-los-angeles.jpg",
+ "small": "cafe-los-angeles-small.jpg",
+ "light": "cafe-los-angeles-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999944,
+    0.0,
+    -0.000335076
+   ],
+   [
+    -0.000335076,
+    0.0,
+    -0.999999944
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -5.057687,
+   1.442591
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.6,
+ "hang": {
+  "x_m": -0.0002,
+  "bottom_m": 1.0661,
+  "furniture_m": 0.8661
+ },
+ "over": {
+  "en": "the bench",
+  "es": "el banco"
+ },
+ "ceiling_m": 3.81,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.06,
+     "points": 82
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.038,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.0011,
+  "ruler": [
+   "left cafe table top (centre of base to centre of top)",
+   "right cafe table top",
+   "left rattan chair, top of the back over the rear feet",
+   "banquette, seat front"
+  ],
+  "refs": [
+   {
+    "what": "left cafe table top (centre of base to centre of top)",
+    "m": 0.74,
+    "front_m": 1.059,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.7385,
+    "off_pct": -0.2
+   },
+   {
+    "what": "right cafe table top",
+    "m": 0.74,
+    "front_m": 1.062,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.7415,
+    "off_pct": 0.2
+   },
+   {
+    "what": "left rattan chair, top of the back over the rear feet",
+    "m": 0.83,
+    "front_m": 1.845,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.7628,
+    "off_pct": -8.1
+   },
+   {
+    "what": "right rattan chair, top of the back over the rear feet",
+    "m": 0.83,
+    "front_m": 1.842,
+    "lean_deg": 0.02,
+    "check_only": true,
+    "implied_m": 0.7644,
+    "off_pct": -7.91
+   },
+   {
+    "what": "left chair, seat height at the rear",
+    "m": 0.46,
+    "front_m": 1.918,
+    "lean_deg": 0.02,
+    "check_only": true,
+    "implied_m": 0.4066,
+    "off_pct": -11.61
+   },
+   {
+    "what": "banquette, seat front",
+    "m": 0.43,
+    "front_m": 0.543,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.4407,
+    "off_pct": 2.49
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.4426,
+    "off_pct": -5.09
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999944,
+     0.0,
+     -0.000335076
+    ],
+    [
+     -0.000335076,
+     0.0,
+     -0.999999944
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -5.057687,
+    1.442591
+   ]
+  },
+  "camera_height_m": 1.4426,
+  "camera_distance_m": 5.0577,
+  "ppi_at_center_eye": [
+   9.385,
+   9.385
+  ],
+  "light": "right",
+  "wall_white": 0.6,
+  "hang": {
+   "x_m": -0.0002
+  }
+ },
+ "wall": {
+  "x_from": -2.417,
+  "x_to": 0.642,
+  "z_from": 1.072,
+  "z_to": 2.442
+ }
+}

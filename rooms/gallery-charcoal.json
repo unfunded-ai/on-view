@@ -1,0 +1,181 @@
+{
+ "id": "gallery-charcoal",
+ "name": {
+  "en": "Charcoal gallery",
+  "es": "Galer\u00eda gris carb\u00f3n"
+ },
+ "kind": "gallery",
+ "picture": "gallery-charcoal.jpg",
+ "small": "gallery-charcoal-small.jpg",
+ "light": "gallery-charcoal-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999985,
+    0.0,
+    -0.000175255
+   ],
+   [
+    -0.000175255,
+    0.0,
+    -0.999999985
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.006155,
+   1.137899
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.3,
+ "hang": {
+  "x_m": 0.0001,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 3.02,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.48,
+     "points": 528
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.02,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00076,
+  "ruler": [
+   "bench, seat height at the front left leg (18 in)",
+   "bench, seat height at the front right leg",
+   "bench, seat height at the back left leg",
+   "bench, length (72 in)"
+  ],
+  "refs": [
+   {
+    "what": "bench, seat height at the front left leg (18 in)",
+    "m": 0.457,
+    "front_m": 1.14,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4571,
+    "off_pct": 0.01
+   },
+   {
+    "what": "bench, seat height at the front right leg",
+    "m": 0.457,
+    "front_m": 1.141,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4569,
+    "off_pct": -0.01
+   },
+   {
+    "what": "bench, seat height at the back left leg",
+    "m": 0.457,
+    "front_m": 0.793,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4709,
+    "off_pct": 3.05
+   },
+   {
+    "what": "bench, length (72 in)",
+    "m": 1.829,
+    "front_m": 1.138,
+    "skew_m": -0.001,
+    "check_only": false,
+    "implied_m": 1.8229,
+    "off_pct": -0.33
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1379,
+    "off_pct": -25.14
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999985,
+     0.0,
+     -0.000175255
+    ],
+    [
+     -0.000175255,
+     0.0,
+     -0.999999985
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.006155,
+    1.137899
+   ]
+  },
+  "camera_height_m": 1.1379,
+  "camera_distance_m": 4.0062,
+  "ppi_at_center_eye": [
+   11.849,
+   11.849
+  ],
+  "light": "left",
+  "wall_white": 0.3,
+  "hang": {
+   "x_m": 0.0001
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -2.464,
+  "x_to": 2.464,
+  "z_from": 0.353,
+  "z_to": 2.94
+ }
+}

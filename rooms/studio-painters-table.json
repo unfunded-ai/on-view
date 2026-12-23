@@ -1,0 +1,187 @@
+{
+ "id": "studio-painters-table",
+ "name": {
+  "en": "Painter's table",
+  "es": "Mesa de pintor"
+ },
+ "kind": "studio",
+ "picture": "studio-painters-table.jpg",
+ "small": "studio-painters-table-small.jpg",
+ "light": "studio-painters-table-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1170.568015321437,
+  "cv": 804.3807554508669,
+  "R": [
+   [
+    0.999999542,
+    0.0,
+    -0.000957242
+   ],
+   [
+    -0.000957242,
+    0.0,
+    -0.999999542
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.311067,
+   1.191798
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.005,
+  "bottom_m": 0.9566,
+  "furniture_m": 0.7566
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.62,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.45,
+     "points": 476
+    }
+   ],
+   "depth": [
+    {
+     "name": "table left end",
+     "rms_px": 0.31,
+     "points": 71
+    },
+    {
+     "name": "table right end",
+     "rms_px": 0.37,
+     "points": 67
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1170.6,
+    804.4
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.11,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1170.57,
+   804.38
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00236,
+  "ruler": [
+   "table top, front left leg (farmhouse table, 0.75)",
+   "table top, front right leg"
+  ],
+  "refs": [
+   {
+    "what": "table top, front left leg (farmhouse table, 0.75)",
+    "m": 0.75,
+    "front_m": 0.659,
+    "lean_deg": 0.05,
+    "check_only": false,
+    "implied_m": 0.7506,
+    "off_pct": 0.08
+   },
+   {
+    "what": "table top, front right leg",
+    "m": 0.75,
+    "front_m": 0.664,
+    "lean_deg": 0.05,
+    "check_only": false,
+    "implied_m": 0.7494,
+    "off_pct": -0.08
+   },
+   {
+    "what": "stool, seat front edge over front leg (kitchen/counter stool 0.65, type uncertain)",
+    "m": 0.65,
+    "front_m": 0.597,
+    "lean_deg": 0.05,
+    "check_only": true,
+    "implied_m": 0.6434,
+    "off_pct": -1.01
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1918,
+    "off_pct": -21.59
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1170.568015321437,
+   "cv": 804.3807554508669,
+   "R": [
+    [
+     0.999999542,
+     0.0,
+     -0.000957242
+    ],
+    [
+     -0.000957242,
+     0.0,
+     -0.999999542
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.311067,
+    1.191798
+   ]
+  },
+  "camera_height_m": 1.1918,
+  "camera_distance_m": 3.3111,
+  "ppi_at_center_eye": [
+   14.336,
+   14.336
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.005
+  }
+ },
+ "wall": {
+  "x_from": -2.033,
+  "x_to": 0.543,
+  "z_from": 0.96,
+  "z_to": 2.54
+ }
+}

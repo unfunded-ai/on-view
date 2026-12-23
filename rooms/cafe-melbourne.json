@@ -1,0 +1,193 @@
+{
+ "id": "cafe-melbourne",
+ "name": {
+  "en": "Melbourne caf\u00e9",
+  "es": "Caf\u00e9 de Melbourne"
+ },
+ "kind": "cafe",
+ "picture": "cafe-melbourne.jpg",
+ "small": "cafe-melbourne-small.jpg",
+ "light": "cafe-melbourne-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1187.6205557595313,
+  "cv": 879.5076466132261,
+  "R": [
+   [
+    0.999999917,
+    0.0,
+    0.000408536
+   ],
+   [
+    0.000408536,
+    0.0,
+    -0.999999917
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.068384,
+   1.3778
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.82,
+ "hang": {
+  "x_m": -0.5173,
+  "bottom_m": 1.5156,
+  "furniture_m": 1.3656
+ },
+ "over": {
+  "en": "the counter",
+  "es": "la barra"
+ },
+ "ceiling_m": 3.29,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.49,
+     "points": 356
+    },
+    {
+     "name": "tiletop",
+     "rms_px": 0.34,
+     "points": 873
+    }
+   ],
+   "depth": [
+    {
+     "name": "jointR",
+     "rms_px": 0.25,
+     "points": 127
+    },
+    {
+     "name": "jointL",
+     "rms_px": 0.29,
+     "points": 128
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1187.6,
+    879.5
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.047,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1187.62,
+   879.51
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00076,
+  "ruler": [
+   "kitchen counter top 0.91 at end panel",
+   "left counter stool, seat 0.65",
+   "right counter stool, seat 0.65"
+  ],
+  "refs": [
+   {
+    "what": "kitchen counter top 0.91 at end panel",
+    "m": 0.91,
+    "front_m": 0.457,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.9238,
+    "off_pct": 1.52
+   },
+   {
+    "what": "left counter stool, seat 0.65",
+    "m": 0.65,
+    "front_m": 0.588,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.65,
+    "off_pct": 0.0
+   },
+   {
+    "what": "right counter stool, seat 0.65",
+    "m": 0.65,
+    "front_m": 0.582,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.6493,
+    "off_pct": -0.11
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.3778,
+    "off_pct": -9.36
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1187.6205557595313,
+   "cv": 879.5076466132261,
+   "R": [
+    [
+     0.999999917,
+     0.0,
+     0.000408536
+    ],
+    [
+     0.000408536,
+     0.0,
+     -0.999999917
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.068384,
+    1.3778
+   ]
+  },
+  "camera_height_m": 1.3778,
+  "camera_distance_m": 4.0684,
+  "ppi_at_center_eye": [
+   11.667,
+   11.667
+  ],
+  "light": "right",
+  "wall_white": 0.82,
+  "hang": {
+   "x_m": -0.5173
+  }
+ },
+ "wall": {
+  "x_from": -2.059,
+  "x_to": 2.051,
+  "z_from": 1.521,
+  "z_to": 3.21
+ }
+}

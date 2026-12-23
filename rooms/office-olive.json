@@ -1,0 +1,216 @@
+{
+ "id": "office-olive",
+ "name": {
+  "en": "Olive study",
+  "es": "Estudio verde oliva"
+ },
+ "kind": "study",
+ "picture": "office-olive.jpg",
+ "small": "office-olive-small.jpg",
+ "light": "office-olive-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1166.7332035479628,
+  "cv": 862.5738769035315,
+  "R": [
+   [
+    0.999999996,
+    0.0,
+    -9.3777e-05
+   ],
+   [
+    -9.3777e-05,
+    0.0,
+    -0.999999996
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.103578,
+   1.132308
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.34,
+ "hang": {
+  "x_m": 0.0004,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the daybed",
+  "es": "el div\u00e1n"
+ },
+ "ceiling_m": 2.56,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.35,
+     "points": 172
+    }
+   ],
+   "depth": [
+    {
+     "name": "board left",
+     "rms_px": 0.12,
+     "points": 67
+    },
+    {
+     "name": "board by left leg",
+     "rms_px": 0.13,
+     "points": 72
+    },
+    {
+     "name": "board right",
+     "rms_px": 0.18,
+     "points": 41
+    },
+    {
+     "name": "board right 2",
+     "rms_px": 0.17,
+     "points": 23
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1166.7,
+    862.6
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.011,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1166.73,
+   862.57
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00031,
+  "ruler": [
+   "chesterfield, front of left arm",
+   "chesterfield, front of right arm",
+   "chesterfield, back of left arm over the rear leg"
+  ],
+  "refs": [
+   {
+    "what": "chesterfield, front of left arm",
+    "m": 0.72,
+    "front_m": 0.499,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.7192,
+    "off_pct": -0.11
+   },
+   {
+    "what": "chesterfield, front of right arm",
+    "m": 0.72,
+    "front_m": 0.496,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.72,
+    "off_pct": 0.0
+   },
+   {
+    "what": "chesterfield, back of left arm over the rear leg",
+    "m": 0.72,
+    "front_m": 0.111,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.7251,
+    "off_pct": 0.71
+   },
+   {
+    "what": "chesterfield, seat front edge",
+    "m": 0.45,
+    "front_m": 0.569,
+    "lean_deg": 0.01,
+    "check_only": true,
+    "implied_m": 0.3945,
+    "off_pct": -12.34
+   },
+   {
+    "what": "brass floor lamp, to the finial (not a standard size)",
+    "m": 1.5,
+    "front_m": 0.228,
+    "lean_deg": 0.01,
+    "check_only": true,
+    "implied_m": 1.5357,
+    "off_pct": 2.38
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1323,
+    "off_pct": -25.51
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1166.7332035479628,
+   "cv": 862.5738769035315,
+   "R": [
+    [
+     0.999999996,
+     0.0,
+     -9.3777e-05
+    ],
+    [
+     -9.3777e-05,
+     0.0,
+     -0.999999996
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.103578,
+    1.132308
+   ]
+  },
+  "camera_height_m": 1.1323,
+  "camera_distance_m": 3.1036,
+  "ppi_at_center_eye": [
+   15.294,
+   15.294
+  ],
+  "light": "left",
+  "wall_white": 0.34,
+  "hang": {
+   "x_m": 0.0004
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -1.233,
+  "x_to": 1.902,
+  "z_from": 0.788,
+  "z_to": 2.48
+ }
+}

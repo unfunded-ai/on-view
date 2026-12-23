@@ -1,0 +1,193 @@
+{
+ "id": "cafe-mexico-city",
+ "name": {
+  "en": "Mexico City caf\u00e9",
+  "es": "Caf\u00e9 de Ciudad de M\u00e9xico"
+ },
+ "kind": "cafe",
+ "picture": "cafe-mexico-city.jpg",
+ "small": "cafe-mexico-city-small.jpg",
+ "light": "cafe-mexico-city-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999814,
+    0.0,
+    0.000610128
+   ],
+   [
+    0.000610128,
+    0.0,
+    -0.999999814
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.879437,
+   1.625648
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.5,
+ "hang": {
+  "x_m": 0.0058,
+  "bottom_m": 0.9222,
+  "furniture_m": 0.7222
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 3.91,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.88,
+     "points": 543
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.07,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00184,
+  "ruler": [
+   "cafe table top (centre of base to centre of top)",
+   "right chair, top of the back",
+   "left chair, seat height at the front post"
+  ],
+  "refs": [
+   {
+    "what": "cafe table top (centre of base to centre of top)",
+    "m": 0.74,
+    "front_m": 0.489,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.74,
+    "off_pct": 0.0
+   },
+   {
+    "what": "right chair, top of the back",
+    "m": 0.8,
+    "front_m": 0.499,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.8224,
+    "off_pct": 2.81
+   },
+   {
+    "what": "left chair, seat height at the front post",
+    "m": 0.45,
+    "front_m": 0.709,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.4198,
+    "off_pct": -6.7
+   },
+   {
+    "what": "right chair, seat height at the front post",
+    "m": 0.45,
+    "front_m": 0.71,
+    "lean_deg": -0.03,
+    "check_only": true,
+    "implied_m": 0.4178,
+    "off_pct": -7.16
+   },
+   {
+    "what": "left chair, top of the back",
+    "m": 0.8,
+    "front_m": 0.498,
+    "lean_deg": -0.03,
+    "check_only": true,
+    "implied_m": 0.8184,
+    "off_pct": 2.3
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.6256,
+    "off_pct": 6.95
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999814,
+     0.0,
+     0.000610128
+    ],
+    [
+     0.000610128,
+     0.0,
+     -0.999999814
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.879437,
+    1.625648
+   ]
+  },
+  "camera_height_m": 1.6256,
+  "camera_distance_m": 4.8794,
+  "ppi_at_center_eye": [
+   9.728,
+   9.728
+  ],
+  "light": "left",
+  "wall_white": 0.5,
+  "hang": {
+   "x_m": 0.0058
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -3.01,
+  "x_to": 3.01,
+  "z_from": 0.802,
+  "z_to": 3.83
+ }
+}

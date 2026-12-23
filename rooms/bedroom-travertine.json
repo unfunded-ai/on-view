@@ -1,0 +1,203 @@
+{
+ "id": "bedroom-travertine",
+ "name": {
+  "en": "Travertine bedroom",
+  "es": "Dormitorio de travertino"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-travertine.jpg",
+ "small": "bedroom-travertine-small.jpg",
+ "light": "bedroom-travertine-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1190.707453973376,
+  "cv": 841.5203658919631,
+  "R": [
+   [
+    0.999999998,
+    0.0,
+    6.8579e-05
+   ],
+   [
+    6.8579e-05,
+    0.0,
+    -0.999999998
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.889112,
+   1.307586
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.6,
+ "hang": {
+  "x_m": -0.0431,
+  "bottom_m": 1.1944,
+  "furniture_m": 0.9944
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 3.06,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.27,
+     "points": 120
+    },
+    {
+     "name": "headboard",
+     "rms_px": 0.32,
+     "points": 448
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lnl",
+     "rms_px": 0.13,
+     "points": 35
+    },
+    {
+     "name": "Lnr",
+     "rms_px": 0.12,
+     "points": 31
+    },
+    {
+     "name": "Rnl",
+     "rms_px": 0.22,
+     "points": 30
+    },
+    {
+     "name": "Rnr",
+     "rms_px": 0.11,
+     "points": 35
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1190.7,
+    841.5
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.008,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1190.71,
+   841.52
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00148,
+  "ruler": [
+   "left nightstand, top",
+   "right nightstand, top"
+  ],
+  "refs": [
+   {
+    "what": "left nightstand, top",
+    "m": 0.5,
+    "front_m": 0.416,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.5,
+    "off_pct": -0.01
+   },
+   {
+    "what": "right nightstand, top",
+    "m": 0.5,
+    "front_m": 0.415,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.5,
+    "off_pct": 0.01
+   },
+   {
+    "what": "headboard top, 1.05 m (check)",
+    "m": 1.05,
+    "front_m": 0.08,
+    "level_spread": 0.00089,
+    "check_only": true,
+    "implied_m": 1.0022,
+    "off_pct": -4.55
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.3076,
+    "off_pct": -13.97
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1190.707453973376,
+   "cv": 841.5203658919631,
+   "R": [
+    [
+     0.999999998,
+     0.0,
+     6.8579e-05
+    ],
+    [
+     6.8579e-05,
+     0.0,
+     -0.999999998
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.889112,
+    1.307586
+   ]
+  },
+  "camera_height_m": 1.3076,
+  "camera_distance_m": 3.8891,
+  "ppi_at_center_eye": [
+   12.205,
+   12.205
+  ],
+  "light": "left",
+  "wall_white": 0.6,
+  "hang": {
+   "x_m": -0.0431
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -2.438,
+  "x_to": 2.343,
+  "z_from": 1.074,
+  "z_to": 2.98
+ }
+}

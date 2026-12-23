@@ -1,0 +1,229 @@
+{
+ "id": "office-birch",
+ "name": {
+  "en": "Birch office",
+  "es": "Oficina de abedul"
+ },
+ "kind": "study",
+ "picture": "office-birch.jpg",
+ "small": "office-birch-small.jpg",
+ "light": "office-birch-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1179.541243817184,
+  "cv": 781.1803432252239,
+  "R": [
+   [
+    0.999999899,
+    0.0,
+    0.000449054
+   ],
+   [
+    0.000449054,
+    0.0,
+    -0.999999899
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.790757,
+   1.101808
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.62,
+ "hang": {
+  "x_m": -0.0186,
+  "bottom_m": 0.9437,
+  "furniture_m": 0.7437
+ },
+ "over": {
+  "en": "the desk",
+  "es": "el escritorio"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.22,
+     "points": 238
+    }
+   ],
+   "depth": [
+    {
+     "name": "desk left edge",
+     "rms_px": 0.11,
+     "points": 49
+    },
+    {
+     "name": "desk right edge",
+     "rms_px": 0.22,
+     "points": 45
+    },
+    {
+     "name": "floor seam left",
+     "rms_px": 0.14,
+     "points": 80
+    },
+    {
+     "name": "floor seam right",
+     "rms_px": 0.13,
+     "points": 75
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1179.5,
+    781.2
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.051,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1179.54,
+   781.18
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00119,
+  "ruler": [
+   "desk, top at front left leg",
+   "desk, top at front right leg",
+   "desk, top at back left leg",
+   "desk, top at back right leg",
+   "chair, top of the back",
+   "chair, seat at front leg"
+  ],
+  "refs": [
+   {
+    "what": "desk, top at front left leg",
+    "m": 0.74,
+    "front_m": 0.498,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.7398,
+    "off_pct": -0.03
+   },
+   {
+    "what": "desk, top at front right leg",
+    "m": 0.74,
+    "front_m": 0.497,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.7402,
+    "off_pct": 0.03
+   },
+   {
+    "what": "desk, top at back left leg",
+    "m": 0.74,
+    "front_m": 0.073,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.7529,
+    "off_pct": 1.75
+   },
+   {
+    "what": "desk, top at back right leg",
+    "m": 0.74,
+    "front_m": 0.072,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.7533,
+    "off_pct": 1.8
+   },
+   {
+    "what": "chair, top of the back",
+    "m": 0.8,
+    "front_m": 0.602,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.7786,
+    "off_pct": -2.67
+   },
+   {
+    "what": "chair, seat at front leg",
+    "m": 0.45,
+    "front_m": 0.396,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.4398,
+    "off_pct": -2.26
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1018,
+    "off_pct": -27.51
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1179.541243817184,
+   "cv": 781.1803432252239,
+   "R": [
+    [
+     0.999999899,
+     0.0,
+     0.000449054
+    ],
+    [
+     0.000449054,
+     0.0,
+     -0.999999899
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.790757,
+    1.101808
+   ]
+  },
+  "camera_height_m": 1.1018,
+  "camera_distance_m": 2.7908,
+  "ppi_at_center_eye": [
+   17.009,
+   17.009
+  ],
+  "light": "right",
+  "wall_white": 0.62,
+  "hang": {
+   "x_m": -0.0186
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -1.66,
+  "x_to": 1.06,
+  "z_from": 0.98,
+  "z_to": 2.21
+ }
+}

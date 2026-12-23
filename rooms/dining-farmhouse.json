@@ -1,0 +1,211 @@
+{
+ "id": "dining-farmhouse",
+ "name": {
+  "en": "Farmhouse dining room",
+  "es": "Comedor r\u00fastico"
+ },
+ "kind": "dining",
+ "picture": "dining-farmhouse.jpg",
+ "small": "dining-farmhouse-small.jpg",
+ "light": "dining-farmhouse-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1039.7624313679503,
+  "cv": 771.5991887777648,
+  "R": [
+   [
+    0.99993118,
+    -0.011382385,
+    0.002842085
+   ],
+   [
+    0.002842085,
+    -1.6175e-05,
+    -0.999995961
+   ],
+   [
+    0.011382385,
+    0.999935218,
+    1.6175e-05
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.906287,
+   1.324787
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.7,
+ "hang": {
+  "x_m": 0.4556,
+  "bottom_m": 0.9802,
+  "furniture_m": 0.7802
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.51,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.98,
+     "points": 147
+    },
+    {
+     "name": "tableback",
+     "rms_px": 0.22,
+     "points": 173
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lend",
+     "rms_px": 0.42,
+     "points": 94
+    },
+    {
+     "name": "Ljoint",
+     "rms_px": 0.49,
+     "points": 87
+    },
+    {
+     "name": "Rend",
+     "rms_px": 0.22,
+     "points": 90
+    },
+    {
+     "name": "Rjoint",
+     "rms_px": 0.32,
+     "points": 97
+    }
+   ],
+   "up": [
+    {
+     "name": "seatfront",
+     "rms_px": 0.23,
+     "points": 40
+    }
+   ]
+  },
+  "vp": {
+   "along_wall": [
+    83114.6,
+    1238.2
+   ],
+   "into_room": [
+    1039.8,
+    771.6
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 1.304,
+   "wall_up": 0.326,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1039.76,
+   771.6
+  ],
+  "turn_deg": -0.652,
+  "tilt_deg": 0.001,
+  "floor_level_spread": 0.00554,
+  "ruler": [
+   "dining table top 0.75 (back edge, taken 0.50 m out from the wall)",
+   "far right chair, top of back 0.85 over its rear foot"
+  ],
+  "refs": [
+   {
+    "what": "dining table top 0.75 (back edge, taken 0.50 m out from the wall)",
+    "m": 0.75,
+    "front_m": 0.5,
+    "level_spread": 0.00031,
+    "check_only": false,
+    "implied_m": 0.7693,
+    "off_pct": 2.57
+   },
+   {
+    "what": "far right chair, top of back 0.85 over its rear foot",
+    "m": 0.85,
+    "front_m": 0.35,
+    "lean_deg": -0.16,
+    "check_only": false,
+    "implied_m": 0.8292,
+    "off_pct": -2.44
+   },
+   {
+    "what": "far right chair, seat 0.46 (front edge, taken 0.70 m out)",
+    "m": 0.46,
+    "front_m": 0.7,
+    "level_spread": 0.01248,
+    "check_only": true,
+    "implied_m": 0.5774,
+    "off_pct": 25.52
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.3248,
+    "off_pct": -12.84
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1039.7624313679503,
+   "cv": 771.5991887777648,
+   "R": [
+    [
+     0.99993118,
+     -0.011382385,
+     0.002842085
+    ],
+    [
+     0.002842085,
+     -1.6175e-05,
+     -0.999995961
+    ],
+    [
+     0.011382385,
+     0.999935218,
+     1.6175e-05
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.906287,
+    1.324787
+   ]
+  },
+  "camera_height_m": 1.3248,
+  "camera_distance_m": 2.9063,
+  "ppi_at_center_eye": [
+   16.305,
+   16.319
+  ],
+  "light": "right",
+  "wall_white": 0.7,
+  "hang": {
+   "x_m": 0.4556
+  }
+ },
+ "wall": {
+  "x_from": -1.46,
+  "x_to": 0.91,
+  "z_from": 1.03,
+  "z_to": 2.4
+ }
+}

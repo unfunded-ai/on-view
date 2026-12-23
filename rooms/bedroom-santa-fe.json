@@ -1,0 +1,192 @@
+{
+ "id": "bedroom-santa-fe",
+ "name": {
+  "en": "Santa Fe bedroom",
+  "es": "Dormitorio de Santa Fe"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-santa-fe.jpg",
+ "small": "bedroom-santa-fe-small.jpg",
+ "light": "bedroom-santa-fe-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1175.5124687528114,
+  "cv": 781.6936924560102,
+  "R": [
+   [
+    0.999999997,
+    0.0,
+    7.2651e-05
+   ],
+   [
+    7.2651e-05,
+    0.0,
+    -0.999999997
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.841455,
+   1.13301
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.62,
+ "hang": {
+  "x_m": -0.0216,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.74,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.39,
+     "points": 110
+    }
+   ],
+   "depth": [
+    {
+     "name": "g1",
+     "rms_px": 0.47,
+     "points": 79
+    },
+    {
+     "name": "g2",
+     "rms_px": 0.39,
+     "points": 95
+    },
+    {
+     "name": "g3",
+     "rms_px": 0.39,
+     "points": 107
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1175.5,
+    781.7
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.008,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1175.51,
+   781.69
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00023,
+  "ruler": [
+   "leather armchair, seat cushion top 0.45",
+   "leather armchair, top of arm 0.63",
+   "leather armchair, top of back 0.88"
+  ],
+  "refs": [
+   {
+    "what": "leather armchair, seat cushion top 0.45",
+    "m": 0.45,
+    "front_m": 0.524,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.4182,
+    "off_pct": -7.07
+   },
+   {
+    "what": "leather armchair, top of arm 0.63",
+    "m": 0.63,
+    "front_m": 0.487,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.63,
+    "off_pct": 0.0
+   },
+   {
+    "what": "leather armchair, top of back 0.88",
+    "m": 0.88,
+    "front_m": 0.461,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.9297,
+    "off_pct": 5.65
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.133,
+    "off_pct": -25.46
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1175.5124687528114,
+   "cv": 781.6936924560102,
+   "R": [
+    [
+     0.999999997,
+     0.0,
+     7.2651e-05
+    ],
+    [
+     7.2651e-05,
+     0.0,
+     -0.999999997
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.841455,
+    1.13301
+   ]
+  },
+  "camera_height_m": 1.133,
+  "camera_distance_m": 3.8415,
+  "ppi_at_center_eye": [
+   12.357,
+   12.357
+  ],
+  "light": "left",
+  "wall_white": 0.62,
+  "hang": {
+   "x_m": -0.0216
+  }
+ },
+ "wall": {
+  "x_from": -2.311,
+  "x_to": 1.819,
+  "z_from": 0.764,
+  "z_to": 2.66
+ }
+}

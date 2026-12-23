@@ -1,0 +1,203 @@
+{
+ "id": "bedroom-charcoal",
+ "name": {
+  "en": "Charcoal bedroom",
+  "es": "Dormitorio gris carb\u00f3n"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-charcoal.jpg",
+ "small": "bedroom-charcoal-small.jpg",
+ "light": "bedroom-charcoal-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1186.8076823620484,
+  "cv": 883.598476446687,
+  "R": [
+   [
+    0.999999958,
+    0.0,
+    -0.00028963
+   ],
+   [
+    -0.00028963,
+    0.0,
+    -0.999999958
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.000818,
+   1.203919
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.25,
+ "hang": {
+  "x_m": -0.0361,
+  "bottom_m": 1.159,
+  "furniture_m": 0.959
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 3.1,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.22,
+     "points": 132
+    },
+    {
+     "name": "headboard",
+     "rms_px": 0.3,
+     "points": 462
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lnl",
+     "rms_px": 0.33,
+     "points": 21
+    },
+    {
+     "name": "Lnr",
+     "rms_px": 0.15,
+     "points": 21
+    },
+    {
+     "name": "Rnl",
+     "rms_px": 0.21,
+     "points": 21
+    },
+    {
+     "name": "Rnr",
+     "rms_px": 0.32,
+     "points": 19
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1186.8,
+    883.6
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.033,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1186.81,
+   883.6
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.0041,
+  "ruler": [
+   "left nightstand, top",
+   "right nightstand, top"
+  ],
+  "refs": [
+   {
+    "what": "left nightstand, top",
+    "m": 0.5,
+    "front_m": 0.348,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.5022,
+    "off_pct": 0.44
+   },
+   {
+    "what": "right nightstand, top",
+    "m": 0.5,
+    "front_m": 0.354,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.4978,
+    "off_pct": -0.43
+   },
+   {
+    "what": "headboard top, 1.0 m (check)",
+    "m": 1.0,
+    "front_m": 0.1,
+    "level_spread": 0.00145,
+    "check_only": true,
+    "implied_m": 0.9717,
+    "off_pct": -2.83
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.2039,
+    "off_pct": -20.79
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1186.8076823620484,
+   "cv": 883.598476446687,
+   "R": [
+    [
+     0.999999958,
+     0.0,
+     -0.00028963
+    ],
+    [
+     -0.00028963,
+     0.0,
+     -0.999999958
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.000818,
+    1.203919
+   ]
+  },
+  "camera_height_m": 1.2039,
+  "camera_distance_m": 4.0008,
+  "ppi_at_center_eye": [
+   11.864,
+   11.864
+  ],
+  "light": "left",
+  "wall_white": 0.25,
+  "hang": {
+   "x_m": -0.0361
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -2.389,
+  "x_to": 2.42,
+  "z_from": 1.164,
+  "z_to": 3.02
+ }
+}

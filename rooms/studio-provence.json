@@ -1,0 +1,193 @@
+{
+ "id": "studio-provence",
+ "name": {
+  "en": "Provence studio",
+  "es": "Estudio en Provenza"
+ },
+ "kind": "studio",
+ "picture": "studio-provence.jpg",
+ "small": "studio-provence-small.jpg",
+ "light": "studio-provence-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.99999999,
+    0.0,
+    -0.000138302
+   ],
+   [
+    -0.000138302,
+    0.0,
+    -0.99999999
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.846993,
+   1.058992
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.72,
+ "hang": {
+  "x_m": -0.6688,
+  "bottom_m": 0.9605,
+  "furniture_m": 0.7605
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 2.25,
+     "points": 478
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.016,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00036,
+  "ruler": [
+   "table, top height at front left leg",
+   "table, top height at front right leg",
+   "chair, seat height at front leg",
+   "chair, top of back over rear foot"
+  ],
+  "refs": [
+   {
+    "what": "table, top height at front left leg",
+    "m": 0.75,
+    "front_m": 0.42,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.736,
+    "off_pct": -1.86
+   },
+   {
+    "what": "table, top height at front right leg",
+    "m": 0.75,
+    "front_m": 0.416,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.7382,
+    "off_pct": -1.58
+   },
+   {
+    "what": "chair, seat height at front leg",
+    "m": 0.46,
+    "front_m": 0.423,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4746,
+    "off_pct": 3.17
+   },
+   {
+    "what": "chair, top of back over rear foot",
+    "m": 0.9,
+    "front_m": 0.123,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.9146,
+    "off_pct": 1.63
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.059,
+    "off_pct": -30.33
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.99999999,
+     0.0,
+     -0.000138302
+    ],
+    [
+     -0.000138302,
+     0.0,
+     -0.99999999
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.846993,
+    1.058992
+   ]
+  },
+  "camera_height_m": 1.059,
+  "camera_distance_m": 2.847,
+  "ppi_at_center_eye": [
+   16.673,
+   16.673
+  ],
+  "light": "left",
+  "wall_white": 0.72,
+  "hang": {
+   "x_m": -0.6688
+  }
+ },
+ "front": {
+  "picture": "studio-provence-front.png",
+  "box": [
+   853,
+   881,
+   136,
+   114
+  ]
+ },
+ "wall": {
+  "x_from": -1.739,
+  "x_to": 1.739,
+  "z_from": 0.967,
+  "z_to": 2.36
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "dining-ash",
+ "name": {
+  "en": "Ash dining room",
+  "es": "Comedor de fresno"
+ },
+ "kind": "dining",
+ "picture": "dining-ash.jpg",
+ "small": "dining-ash-small.jpg",
+ "light": "dining-ash-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1182.6646066741016,
+  "cv": 796.6782056589636,
+  "R": [
+   [
+    1.0,
+    0.0,
+    1.4224e-05
+   ],
+   [
+    1.4224e-05,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.473308,
+   1.30607
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.65,
+ "hang": {
+  "x_m": -0.0272,
+  "bottom_m": 0.9237,
+  "furniture_m": 0.7237
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.79,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.02,
+     "points": 212
+    }
+   ],
+   "depth": [
+    {
+     "name": "table left edge",
+     "rms_px": 0.44,
+     "points": 53
+    },
+    {
+     "name": "table right edge",
+     "rms_px": 0.15,
+     "points": 89
+    },
+    {
+     "name": "board left",
+     "rms_px": 0.35,
+     "points": 113
+    },
+    {
+     "name": "board right",
+     "rms_px": 0.16,
+     "points": 69
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1182.7,
+    796.7
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.002,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1182.66,
+   796.68
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 5e-05,
+  "ruler": [
+   "table, top at back left leg",
+   "table, top at back right leg",
+   "middle far chair, top of back over rear foot",
+   "right far chair, top of back over rear foot",
+   "middle far chair, seat at front leg"
+  ],
+  "refs": [
+   {
+    "what": "table, top at back left leg",
+    "m": 0.75,
+    "front_m": 0.589,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.75,
+    "off_pct": 0.0
+   },
+   {
+    "what": "table, top at back right leg",
+    "m": 0.75,
+    "front_m": 0.589,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.75,
+    "off_pct": 0.0
+   },
+   {
+    "what": "middle far chair, top of back over rear foot",
+    "m": 0.82,
+    "front_m": 0.444,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.796,
+    "off_pct": -2.92
+   },
+   {
+    "what": "right far chair, top of back over rear foot",
+    "m": 0.82,
+    "front_m": 0.448,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.7967,
+    "off_pct": -2.85
+   },
+   {
+    "what": "middle far chair, seat at front leg",
+    "m": 0.46,
+    "front_m": 0.695,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.4678,
+    "off_pct": 1.69
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.3061,
+    "off_pct": -14.07
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1182.6646066741016,
+   "cv": 796.6782056589636,
+   "R": [
+    [
+     1.0,
+     0.0,
+     1.4224e-05
+    ],
+    [
+     1.4224e-05,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.473308,
+    1.30607
+   ]
+  },
+  "camera_height_m": 1.3061,
+  "camera_distance_m": 3.4733,
+  "ppi_at_center_eye": [
+   13.666,
+   13.666
+  ],
+  "light": "right",
+  "wall_white": 0.65,
+  "hang": {
+   "x_m": -0.0272
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -2.158,
+  "x_to": 2.104,
+  "z_from": 0.928,
+  "z_to": 2.71
+ }
+}

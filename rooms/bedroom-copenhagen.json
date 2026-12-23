@@ -1,0 +1,211 @@
+{
+ "id": "bedroom-copenhagen",
+ "name": {
+  "en": "Copenhagen bedroom",
+  "es": "Dormitorio de Copenhague"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-copenhagen.jpg",
+ "small": "bedroom-copenhagen-small.jpg",
+ "light": "bedroom-copenhagen-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1119.1345418779217,
+  "cv": 865.6288389736206,
+  "R": [
+   [
+    0.99999951,
+    0.0,
+    0.000989547
+   ],
+   [
+    0.000989547,
+    0.0,
+    -0.99999951
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.785854,
+   1.005487
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.5682,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.25,
+     "points": 233
+    }
+   ],
+   "depth": [
+    {
+     "name": "b1",
+     "rms_px": 0.12,
+     "points": 78
+    },
+    {
+     "name": "b2",
+     "rms_px": 0.21,
+     "points": 121
+    },
+    {
+     "name": "b3",
+     "rms_px": 0.18,
+     "points": 119
+    },
+    {
+     "name": "b4",
+     "rms_px": 0.17,
+     "points": 114
+    },
+    {
+     "name": "b5",
+     "rms_px": 0.18,
+     "points": 93
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1119.1,
+    865.6
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.113,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1119.13,
+   865.63
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00081,
+  "ruler": [
+   "Wishbone chair, top of back rail 0.73",
+   "Wishbone chair, seat at front 0.45",
+   "Wishbone chair, seat at front left leg 0.45"
+  ],
+  "refs": [
+   {
+    "what": "Wishbone chair, top of back rail 0.73",
+    "m": 0.73,
+    "front_m": 0.111,
+    "lean_deg": -0.06,
+    "check_only": false,
+    "implied_m": 0.7684,
+    "off_pct": 5.26
+   },
+   {
+    "what": "Wishbone chair, seat at front 0.45",
+    "m": 0.45,
+    "front_m": 0.469,
+    "lean_deg": -0.06,
+    "check_only": false,
+    "implied_m": 0.45,
+    "off_pct": 0.0
+   },
+   {
+    "what": "Wishbone chair, seat at front left leg 0.45",
+    "m": 0.45,
+    "front_m": 0.465,
+    "lean_deg": -0.06,
+    "check_only": false,
+    "implied_m": 0.4485,
+    "off_pct": -0.33
+   },
+   {
+    "what": "bed, top of blanket about 0.55 (check)",
+    "m": 0.9,
+    "front_m": -0.659,
+    "skew_m": 0.005,
+    "check_only": true,
+    "implied_m": 0.7069,
+    "off_pct": -21.45
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0055,
+    "off_pct": -33.85
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1119.1345418779217,
+   "cv": 865.6288389736206,
+   "R": [
+    [
+     0.99999951,
+     0.0,
+     0.000989547
+    ],
+    [
+     0.000989547,
+     0.0,
+     -0.99999951
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.785854,
+    1.005487
+   ]
+  },
+  "camera_height_m": 1.0055,
+  "camera_distance_m": 2.7859,
+  "ppi_at_center_eye": [
+   17.039,
+   17.039
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.5682
+  }
+ },
+ "wall": {
+  "x_from": -0.628,
+  "x_to": 1.649,
+  "z_from": 0.61,
+  "z_to": 2.265
+ }
+}

@@ -259,6 +259,66 @@
    "h": 2048
   },
   {
+   "id": "office-coral",
+   "name": {
+    "en": "Coral office",
+    "es": "Oficina coral"
+   },
+   "kind": "study",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "office-birch",
+   "name": {
+    "en": "Birch office",
+    "es": "Oficina de abedul"
+   },
+   "kind": "study",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "office-writing-desk",
+   "name": {
+    "en": "Writing desk",
+    "es": "Escritorio antiguo"
+   },
+   "kind": "study",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "office-olive",
+   "name": {
+    "en": "Olive study",
+    "es": "Estudio verde oliva"
+   },
+   "kind": "study",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "office-walnut-stone",
+   "name": {
+    "en": "Walnut and stone",
+    "es": "Nogal y piedra"
+   },
+   "kind": "study",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "office-oak-cabinet",
+   "name": {
+    "en": "Oak cabinet",
+    "es": "Mueble de roble"
+   },
+   "kind": "study",
+   "w": 2196,
+   "h": 1647
+  },
+  {
    "id": "reading-nook",
    "name": {
     "en": "Reading nook",
@@ -317,6 +377,86 @@
    "kind": "living",
    "w": 2896,
    "h": 2172
+  },
+  {
+   "id": "bedroom-greek-island",
+   "name": {
+    "en": "Greek island bedroom",
+    "es": "Dormitorio en isla griega"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "bedroom-copenhagen",
+   "name": {
+    "en": "Copenhagen bedroom",
+    "es": "Dormitorio de Copenhague"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "bedroom-cottage",
+   "name": {
+    "en": "Cottage bedroom",
+    "es": "Dormitorio de campo"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "bedroom-miami",
+   "name": {
+    "en": "Miami bedroom",
+    "es": "Dormitorio de Miami"
+   },
+   "kind": "bedroom",
+   "w": 2116,
+   "h": 1587
+  },
+  {
+   "id": "bedroom-new-york",
+   "name": {
+    "en": "New York bedroom",
+    "es": "Dormitorio de Nueva York"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "bedroom-santa-fe",
+   "name": {
+    "en": "Santa Fe bedroom",
+    "es": "Dormitorio de Santa Fe"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "bedroom-travertine",
+   "name": {
+    "en": "Travertine bedroom",
+    "es": "Dormitorio de travertino"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "bedroom-charcoal",
+   "name": {
+    "en": "Charcoal bedroom",
+    "es": "Dormitorio gris carb\u00f3n"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
   },
   {
    "id": "bedroom-walnut",
@@ -382,6 +522,66 @@
    "h": 1728
   },
   {
+   "id": "dining-teak",
+   "name": {
+    "en": "Teak sideboard",
+    "es": "Aparador de teca"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "dining-farmhouse",
+   "name": {
+    "en": "Farmhouse dining room",
+    "es": "Comedor r\u00fastico"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "dining-loft",
+   "name": {
+    "en": "Loft dining room",
+    "es": "Comedor de loft"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "dining-ash",
+   "name": {
+    "en": "Ash dining room",
+    "es": "Comedor de fresno"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "dining-green",
+   "name": {
+    "en": "Green dining room",
+    "es": "Comedor verde"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "dining-classic",
+   "name": {
+    "en": "Classic dining room",
+    "es": "Comedor cl\u00e1sico"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
    "id": "dining-walnut",
    "name": {
     "en": "Walnut dining room",
@@ -424,6 +624,86 @@
    "h": 1512
   },
   {
+   "id": "cafe-lisbon",
+   "name": {
+    "en": "Lisbon caf\u00e9",
+    "es": "Caf\u00e9 de Lisboa"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "cafe-paris",
+   "name": {
+    "en": "Paris caf\u00e9",
+    "es": "Caf\u00e9 de Par\u00eds"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "cafe-tokyo",
+   "name": {
+    "en": "Tokyo caf\u00e9",
+    "es": "Caf\u00e9 de Tokio"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "cafe-melbourne",
+   "name": {
+    "en": "Melbourne caf\u00e9",
+    "es": "Caf\u00e9 de Melbourne"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "cafe-vienna",
+   "name": {
+    "en": "Vienna caf\u00e9",
+    "es": "Caf\u00e9 de Viena"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "cafe-brooklyn",
+   "name": {
+    "en": "Brooklyn caf\u00e9",
+    "es": "Caf\u00e9 de Brooklyn"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "cafe-mexico-city",
+   "name": {
+    "en": "Mexico City caf\u00e9",
+    "es": "Caf\u00e9 de Ciudad de M\u00e9xico"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "cafe-los-angeles",
+   "name": {
+    "en": "Los Angeles caf\u00e9",
+    "es": "Caf\u00e9 de Los \u00c1ngeles"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
+  },
+  {
    "id": "cafe-danish",
    "name": {
     "en": "Danish caf\u00e9",
@@ -442,6 +722,66 @@
    "kind": "cafe",
    "w": 3072,
    "h": 2048
+  },
+  {
+   "id": "gallery-oak-bench",
+   "name": {
+    "en": "Oak bench gallery",
+    "es": "Galer\u00eda con banco de roble"
+   },
+   "kind": "gallery",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "gallery-bright",
+   "name": {
+    "en": "Bright gallery",
+    "es": "Galer\u00eda luminosa"
+   },
+   "kind": "gallery",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "gallery-two-plants",
+   "name": {
+    "en": "Gallery with two plants",
+    "es": "Galer\u00eda con dos plantas"
+   },
+   "kind": "gallery",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "gallery-charcoal",
+   "name": {
+    "en": "Charcoal gallery",
+    "es": "Galer\u00eda gris carb\u00f3n"
+   },
+   "kind": "gallery",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "gallery-spotlights",
+   "name": {
+    "en": "Spotlight gallery",
+    "es": "Galer\u00eda con focos"
+   },
+   "kind": "gallery",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "gallery-dark",
+   "name": {
+    "en": "Dark gallery",
+    "es": "Galer\u00eda oscura"
+   },
+   "kind": "gallery",
+   "w": 2336,
+   "h": 1752
   },
   {
    "id": "gallery-opening",
@@ -599,6 +939,46 @@
    "kind": "gallery",
    "w": 2304,
    "h": 1728
+  },
+  {
+   "id": "studio-night",
+   "name": {
+    "en": "Studio at night",
+    "es": "Estudio de noche"
+   },
+   "kind": "studio",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "studio-provence",
+   "name": {
+    "en": "Provence studio",
+    "es": "Estudio en Provenza"
+   },
+   "kind": "studio",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "studio-painters-table",
+   "name": {
+    "en": "Painter's table",
+    "es": "Mesa de pintor"
+   },
+   "kind": "studio",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "studio-barn",
+   "name": {
+    "en": "Barn studio",
+    "es": "Estudio en granero"
+   },
+   "kind": "studio",
+   "w": 2336,
+   "h": 1752
   },
   {
    "id": "artist-studio",

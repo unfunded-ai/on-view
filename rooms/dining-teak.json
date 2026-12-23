@@ -1,0 +1,213 @@
+{
+ "id": "dining-teak",
+ "name": {
+  "en": "Teak sideboard",
+  "es": "Aparador de teca"
+ },
+ "kind": "dining",
+ "picture": "dining-teak.jpg",
+ "small": "dining-teak-small.jpg",
+ "light": "dining-teak-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1180.4222787725128,
+  "cv": 778.3579776801166,
+  "R": [
+   [
+    0.999999891,
+    0.0,
+    -0.000466225
+   ],
+   [
+    -0.000466225,
+    0.0,
+    -0.999999891
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.700841,
+   1.073125
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.8,
+ "hang": {
+  "x_m": -0.0181,
+  "bottom_m": 0.9152,
+  "furniture_m": 0.7152
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.24,
+     "points": 796
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lrail",
+     "rms_px": 0.13,
+     "points": 51
+    },
+    {
+     "name": "Rrail",
+     "rms_px": 0.5,
+     "points": 56
+    },
+    {
+     "name": "boardL",
+     "rms_px": 0.08,
+     "points": 89
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1180.4,
+    778.4
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.053,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1180.42,
+   778.36
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00109,
+  "ruler": [
+   "sideboard 0.72, front left leg",
+   "sideboard 0.72, front middle leg",
+   "sideboard 0.72, front right leg",
+   "sideboard 0.72, back left leg",
+   "sideboard 0.72, back right leg"
+  ],
+  "refs": [
+   {
+    "what": "sideboard 0.72, front left leg",
+    "m": 0.72,
+    "front_m": 0.302,
+    "lean_deg": 0.03,
+    "check_only": false,
+    "implied_m": 0.72,
+    "off_pct": -0.0
+   },
+   {
+    "what": "sideboard 0.72, front middle leg",
+    "m": 0.72,
+    "front_m": 0.307,
+    "lean_deg": 0.03,
+    "check_only": false,
+    "implied_m": 0.72,
+    "off_pct": 0.0
+   },
+   {
+    "what": "sideboard 0.72, front right leg",
+    "m": 0.72,
+    "front_m": 0.3,
+    "lean_deg": 0.03,
+    "check_only": false,
+    "implied_m": 0.7183,
+    "off_pct": -0.23
+   },
+   {
+    "what": "sideboard 0.72, back left leg",
+    "m": 0.72,
+    "front_m": 0.066,
+    "lean_deg": 0.03,
+    "check_only": false,
+    "implied_m": 0.7246,
+    "off_pct": 0.64
+   },
+   {
+    "what": "sideboard 0.72, back right leg",
+    "m": 0.72,
+    "front_m": 0.059,
+    "lean_deg": 0.03,
+    "check_only": false,
+    "implied_m": 0.7224,
+    "off_pct": 0.34
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0731,
+    "off_pct": -29.4
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1180.4222787725128,
+   "cv": 778.3579776801166,
+   "R": [
+    [
+     0.999999891,
+     0.0,
+     -0.000466225
+    ],
+    [
+     -0.000466225,
+     0.0,
+     -0.999999891
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.700841,
+    1.073125
+   ]
+  },
+  "camera_height_m": 1.0731,
+  "camera_distance_m": 2.7008,
+  "ppi_at_center_eye": [
+   17.575,
+   17.575
+  ],
+  "light": "left",
+  "wall_white": 0.8,
+  "hang": {
+   "x_m": -0.0181
+  }
+ },
+ "wall": {
+  "x_from": -1.665,
+  "x_to": 1.63,
+  "z_from": 0.921,
+  "z_to": 2.169
+ }
+}

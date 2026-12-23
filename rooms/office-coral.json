@@ -1,0 +1,194 @@
+{
+ "id": "office-coral",
+ "name": {
+  "en": "Coral office",
+  "es": "Oficina coral"
+ },
+ "kind": "study",
+ "picture": "office-coral.jpg",
+ "small": "office-coral-small.jpg",
+ "light": "office-coral-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999932,
+    0.0,
+    0.000367828
+   ],
+   [
+    0.000367828,
+    0.0,
+    -0.999999932
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.772284,
+   0.972589
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.5,
+ "hang": {
+  "x_m": -0.5458,
+  "bottom_m": 0.852,
+  "furniture_m": 0.652
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.38,
+     "points": 248
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.042,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00029,
+  "ruler": [
+   "cabinet, top height at the front left leg (low metal cabinet, 0.65)",
+   "cabinet, top height at the front right leg",
+   "cabinet, top height at the back left leg",
+   "chair, seat height at the front leg"
+  ],
+  "refs": [
+   {
+    "what": "cabinet, top height at the front left leg (low metal cabinet, 0.65)",
+    "m": 0.65,
+    "front_m": 0.314,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.6428,
+    "off_pct": -1.1
+   },
+   {
+    "what": "cabinet, top height at the front right leg",
+    "m": 0.65,
+    "front_m": 0.323,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.6419,
+    "off_pct": -1.25
+   },
+   {
+    "what": "cabinet, top height at the back left leg",
+    "m": 0.65,
+    "front_m": 0.048,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.6573,
+    "off_pct": 1.13
+   },
+   {
+    "what": "chair, seat height at the front leg",
+    "m": 0.46,
+    "front_m": 0.38,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.4695,
+    "off_pct": 2.06
+   },
+   {
+    "what": "chair, top of the back over the rear foot",
+    "m": 0.8,
+    "front_m": 0.056,
+    "lean_deg": -0.02,
+    "check_only": true,
+    "implied_m": 0.8065,
+    "off_pct": 0.81
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9726,
+    "off_pct": -36.01
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999932,
+     0.0,
+     0.000367828
+    ],
+    [
+     0.000367828,
+     0.0,
+     -0.999999932
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.772284,
+    0.972589
+   ]
+  },
+  "camera_height_m": 0.9726,
+  "camera_distance_m": 2.7723,
+  "ppi_at_center_eye": [
+   17.122,
+   17.122
+  ],
+  "light": "right",
+  "wall_white": 0.5,
+  "hang": {
+   "x_m": -0.5458
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -1.693,
+  "x_to": 1.283,
+  "z_from": 0.861,
+  "z_to": 2.241
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "id": "cafe-brooklyn",
+ "name": {
+  "en": "Brooklyn caf\u00e9",
+  "es": "Caf\u00e9 de Brooklyn"
+ },
+ "kind": "cafe",
+ "picture": "cafe-brooklyn.jpg",
+ "small": "cafe-brooklyn-small.jpg",
+ "light": "cafe-brooklyn-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.99999701,
+    0.0,
+    -0.002445446
+   ],
+   [
+    -0.002445446,
+    0.0,
+    -0.99999701
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.67704,
+   1.592115
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.25,
+ "hang": {
+  "x_m": -0.0023,
+  "bottom_m": 0.8561,
+  "furniture_m": 0.6561
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 3.79,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.39,
+     "points": 304
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.28,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00238,
+  "ruler": [
+   "low metal sideboard, height at front left leg",
+   "low metal sideboard, height at front right leg"
+  ],
+  "refs": [
+   {
+    "what": "low metal sideboard, height at front left leg",
+    "m": 0.65,
+    "front_m": 0.513,
+    "lean_deg": 0.14,
+    "check_only": false,
+    "implied_m": 0.6526,
+    "off_pct": 0.4
+   },
+   {
+    "what": "low metal sideboard, height at front right leg",
+    "m": 0.65,
+    "front_m": 0.507,
+    "lean_deg": 0.14,
+    "check_only": false,
+    "implied_m": 0.6474,
+    "off_pct": -0.39
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.5921,
+    "off_pct": 4.74
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.99999701,
+     0.0,
+     -0.002445446
+    ],
+    [
+     -0.002445446,
+     0.0,
+     -0.99999701
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.67704,
+    1.592115
+   ]
+  },
+  "camera_height_m": 1.5921,
+  "camera_distance_m": 4.677,
+  "ppi_at_center_eye": [
+   10.149,
+   10.149
+  ],
+  "light": "left",
+  "wall_white": 0.25,
+  "hang": {
+   "x_m": -0.0023
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -1.146,
+  "x_to": 2.881,
+  "z_from": 0.854,
+  "z_to": 3.71
+ }
+}
