@@ -1,0 +1,179 @@
+{
+ "id": "cafe",
+ "name": {
+  "en": "Caf\u00e9",
+  "es": "Caf\u00e9"
+ },
+ "kind": "cafe",
+ "picture": "cafe.jpg",
+ "small": "cafe-small.jpg",
+ "light": "cafe-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 3072,
+  "H": 2048,
+  "f": 2457.6000000000004,
+  "cu": 1536.0,
+  "cv": 1005.0,
+  "R": [
+   [
+    0.999999909,
+    0.0,
+    0.000425803
+   ],
+   [
+    0.000425803,
+    0.0,
+    -0.999999909
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.565192,
+   1.058028
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.0531,
+  "bottom_m": 1.0388,
+  "furniture_m": 0.8388
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.66,
+     "points": 216
+    },
+    {
+     "name": "floor2",
+     "rms_px": 0.66,
+     "points": 305
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.049,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2457.6,
+  "f_share": 0.8,
+  "principal": [
+   1536.0,
+   1005.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00112,
+  "ruler": [
+   "right Thonet chair, seat width 0.42",
+   "left Thonet chair, seat width 0.42",
+   "cafe table top, width 0.65"
+  ],
+  "refs": [
+   {
+    "what": "right Thonet chair, seat width 0.42",
+    "m": 0.42,
+    "front_m": 0.791,
+    "skew_m": 0.001,
+    "check_only": false,
+    "implied_m": 0.4131,
+    "off_pct": -1.63
+   },
+   {
+    "what": "left Thonet chair, seat width 0.42",
+    "m": 0.42,
+    "front_m": 0.792,
+    "skew_m": 0.001,
+    "check_only": false,
+    "implied_m": 0.4361,
+    "off_pct": 3.83
+   },
+   {
+    "what": "cafe table top, width 0.65",
+    "m": 0.65,
+    "front_m": 0.927,
+    "skew_m": 0.001,
+    "check_only": false,
+    "implied_m": 0.65,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.0,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.058,
+    "off_pct": 5.8
+   }
+  ],
+  "camera": {
+   "W": 3072,
+   "H": 2048,
+   "f": 2457.6000000000004,
+   "cu": 1536.0,
+   "cv": 1005.0,
+   "R": [
+    [
+     0.999999909,
+     0.0,
+     0.000425803
+    ],
+    [
+     0.000425803,
+     0.0,
+     -0.999999909
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.565192,
+    1.058028
+   ]
+  },
+  "camera_height_m": 1.058,
+  "camera_distance_m": 2.5652,
+  "ppi_at_center_eye": [
+   24.335,
+   24.335
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.0531
+  }
+ },
+ "wall": {
+  "x_from": -1.384,
+  "x_to": 1.563,
+  "z_from": 1.048,
+  "z_to": 2.076
+ }
+}

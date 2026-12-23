@@ -1,0 +1,190 @@
+{
+ "id": "walnut-study",
+ "name": {
+  "en": "Walnut study",
+  "es": "Estudio de nogal"
+ },
+ "kind": "living",
+ "picture": "walnut-study.jpg",
+ "small": "walnut-study-small.jpg",
+ "light": "walnut-study-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1086.0,
+  "cv": 1448.0,
+  "R": [
+   [
+    0.999992216,
+    0.0,
+    -0.003945615
+   ],
+   [
+    -0.003945615,
+    0.0,
+    -0.999992216
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -1.730414,
+   1.053325
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.11,
+ "hang": {
+  "x_m": -0.0022,
+  "center_m": 1.72
+ },
+ "over": {
+  "en": "the desk",
+  "es": "el escritorio"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.33,
+     "points": 487
+    },
+    {
+     "name": "skirting",
+     "rms_px": 0.1,
+     "points": 354
+    },
+    {
+     "name": "desk front edge",
+     "rms_px": 0.33,
+     "points": 685
+    },
+    {
+     "name": "drawer bottom",
+     "rms_px": 0.13,
+     "points": 243
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.452,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1086.0,
+   1448.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00167,
+  "ruler": [
+   "desk top",
+   "desk chair seat",
+   "Atari 2600 width 34.3 cm"
+  ],
+  "refs": [
+   {
+    "what": "desk top",
+    "m": 0.75,
+    "front_m": 0.253,
+    "lean_deg": 0.23,
+    "check_only": false,
+    "implied_m": 0.7111,
+    "off_pct": -5.19
+   },
+   {
+    "what": "desk chair seat",
+    "m": 0.47,
+    "front_m": 0.387,
+    "lean_deg": 0.23,
+    "check_only": false,
+    "implied_m": 0.4712,
+    "off_pct": 0.25
+   },
+   {
+    "what": "Atari 2600 width 34.3 cm",
+    "m": 0.343,
+    "front_m": 0.062,
+    "skew_m": -0.009,
+    "check_only": false,
+    "implied_m": 0.343,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0533,
+    "off_pct": -30.7
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1086.0,
+   "cv": 1448.0,
+   "R": [
+    [
+     0.999992216,
+     0.0,
+     -0.003945615
+    ],
+    [
+     -0.003945615,
+     0.0,
+     -0.999992216
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -1.730414,
+    1.053325
+   ]
+  },
+  "camera_height_m": 1.0533,
+  "camera_distance_m": 1.7304,
+  "ppi_at_center_eye": [
+   25.505,
+   25.505
+  ],
+  "light": "left",
+  "wall_white": 0.11,
+  "hang": {
+   "x_m": -0.0022
+  },
+  "tint": false
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -1.01,
+  "x_to": 0.86,
+  "z_from": 1.21,
+  "z_to": 2.33
+ }
+}

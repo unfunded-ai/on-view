@@ -1,0 +1,183 @@
+{
+ "id": "brick-window",
+ "name": {
+  "en": "Brick and window",
+  "es": "Ladrillo y ventana"
+ },
+ "kind": "studio",
+ "picture": "brick-window.jpg",
+ "small": "brick-window-small.jpg",
+ "light": "brick-window-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1086.0,
+  "cv": 1448.0,
+  "R": [
+   [
+    0.999973122,
+    -0.007237139,
+    -0.001174573
+   ],
+   [
+    -0.001174573,
+    4.25e-06,
+    -0.99999931
+   ],
+   [
+    0.007237139,
+    0.999973812,
+    -4.25e-06
+   ]
+  ],
+  "C": [
+   0.0,
+   -1.503378,
+   1.086554
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.165,
+ "hang": {
+  "x_m": 0.0105,
+  "bottom_m": 1.0691,
+  "furniture_m": 0.7491
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "mortar1",
+     "rms_px": 0.92,
+     "points": 552
+    },
+    {
+     "name": "mortar2",
+     "rms_px": 0.68,
+     "points": 516
+    },
+    {
+     "name": "floor",
+     "rms_px": 1.64,
+     "points": 199
+    },
+    {
+     "name": "tabletop",
+     "rms_px": 2.37,
+     "points": 119
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    121123.8,
+    1166.0
+   ],
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.829,
+   "wall_up": 0.135,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1086.0,
+   1448.0
+  ],
+  "turn_deg": -0.415,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00555,
+  "ruler": [
+   "table top at the wall"
+  ],
+  "refs": [
+   {
+    "what": "table top at the wall",
+    "m": 0.75,
+    "front_m": 0.0,
+    "level_spread": 0.00973,
+    "check_only": false,
+    "implied_m": 0.75,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0866,
+    "off_pct": -28.52
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1086.0,
+   "cv": 1448.0,
+   "R": [
+    [
+     0.999973122,
+     -0.007237139,
+     -0.001174573
+    ],
+    [
+     -0.001174573,
+     4.25e-06,
+     -0.99999931
+    ],
+    [
+     0.007237139,
+     0.999973812,
+     -4.25e-06
+    ]
+   ],
+   "C": [
+    0.0,
+    -1.503378,
+    1.086554
+   ]
+  },
+  "camera_height_m": 1.0866,
+  "camera_distance_m": 1.5034,
+  "ppi_at_center_eye": [
+   29.356,
+   29.357
+  ],
+  "light": "left",
+  "wall_white": 0.165,
+  "hang": {
+   "x_m": 0.0105
+  },
+  "tint": false
+ },
+ "tint": false,
+ "front": {
+  "picture": "brick-window-front.png",
+  "box": [
+   348,
+   1201,
+   371,
+   466
+  ]
+ },
+ "wall": {
+  "x_from": -0.54,
+  "x_to": 0.55,
+  "z_from": 1.01,
+  "z_to": 2.27
+ }
+}

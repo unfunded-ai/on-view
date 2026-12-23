@@ -1,0 +1,664 @@
+{
+ "rooms": [
+  {
+   "id": "living-lounge",
+   "name": {
+    "en": "Living room",
+    "es": "Sala de estar"
+   },
+   "kind": "living",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "living-big",
+   "name": {
+    "en": "Big living room",
+    "es": "Sala grande"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "living-walnut",
+   "name": {
+    "en": "Walnut sideboard",
+    "es": "Aparador de nogal"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "living-sofa",
+   "name": {
+    "en": "Grey sofa",
+    "es": "Sof\u00e1 gris"
+   },
+   "kind": "living",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "midnight-lounge",
+   "name": {
+    "en": "Midnight lounge",
+    "es": "Sala de medianoche"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "sunset-room",
+   "name": {
+    "en": "Sunset listening room",
+    "es": "Sala al atardecer"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "city-nook",
+   "name": {
+    "en": "City night nook",
+    "es": "Rinc\u00f3n de noche"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "manhattan-den",
+   "name": {
+    "en": "Manhattan den",
+    "es": "Salita de Manhattan"
+   },
+   "kind": "living",
+   "w": 2172,
+   "h": 2896
+  },
+  {
+   "id": "penthouse",
+   "name": {
+    "en": "Night penthouse",
+    "es": "Penthouse de noche"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172,
+   "scene": "penthouse"
+  },
+  {
+   "id": "penthouse-tall",
+   "name": {
+    "en": "Night penthouse",
+    "es": "Penthouse de noche"
+   },
+   "kind": "living",
+   "w": 2172,
+   "h": 2896,
+   "scene": "penthouse"
+  },
+  {
+   "id": "collector-light",
+   "name": {
+    "en": "Collector's room",
+    "es": "Sala del coleccionista"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172,
+   "scene": "collector-light"
+  },
+  {
+   "id": "collector-light-tall",
+   "name": {
+    "en": "Collector's room",
+    "es": "Sala del coleccionista"
+   },
+   "kind": "living",
+   "w": 2172,
+   "h": 2896,
+   "scene": "collector-light"
+  },
+  {
+   "id": "collector-dark",
+   "name": {
+    "en": "Dark sideboard",
+    "es": "Aparador oscuro"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172,
+   "scene": "collector-dark"
+  },
+  {
+   "id": "collector-dark-tall",
+   "name": {
+    "en": "Dark sideboard",
+    "es": "Aparador oscuro"
+   },
+   "kind": "living",
+   "w": 2172,
+   "h": 2896,
+   "scene": "collector-dark"
+  },
+  {
+   "id": "record-console",
+   "name": {
+    "en": "Record console",
+    "es": "Mueble de discos"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "record-birch",
+   "name": {
+    "en": "Birch record cabinet",
+    "es": "Mueble de discos de abedul"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "vinyl-loft",
+   "name": {
+    "en": "Vinyl loft",
+    "es": "Loft de vinilos"
+   },
+   "kind": "living",
+   "w": 2172,
+   "h": 2896
+  },
+  {
+   "id": "listening-loft",
+   "name": {
+    "en": "Listening loft",
+    "es": "Loft de m\u00fasica"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "brick-eames",
+   "name": {
+    "en": "White brick and Eames",
+    "es": "Ladrillo blanco y Eames"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172,
+   "scene": "brick-eames"
+  },
+  {
+   "id": "brick-eames-tall",
+   "name": {
+    "en": "White brick and Eames",
+    "es": "Ladrillo blanco y Eames"
+   },
+   "kind": "living",
+   "w": 2048,
+   "h": 3072,
+   "scene": "brick-eames"
+  },
+  {
+   "id": "living-credenza",
+   "name": {
+    "en": "Leather chairs",
+    "es": "Sillas de cuero"
+   },
+   "kind": "living",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "living-barcelona",
+   "name": {
+    "en": "Olive tree",
+    "es": "Olivo"
+   },
+   "kind": "living",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "living-palm-springs",
+   "name": {
+    "en": "Desert house",
+    "es": "Casa del desierto"
+   },
+   "kind": "living",
+   "w": 2304,
+   "h": 1728
+  },
+  {
+   "id": "living-ash",
+   "name": {
+    "en": "Ash sideboard",
+    "es": "Aparador de fresno"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "living-open",
+   "name": {
+    "en": "Open living room",
+    "es": "Sala abierta"
+   },
+   "kind": "living",
+   "w": 3072,
+   "h": 2048
+  },
+  {
+   "id": "reading-nook",
+   "name": {
+    "en": "Reading nook",
+    "es": "Rinc\u00f3n de lectura"
+   },
+   "kind": "living",
+   "w": 2172,
+   "h": 2896
+  },
+  {
+   "id": "entry-hall",
+   "name": {
+    "en": "Entry hall",
+    "es": "Recibidor"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "daybed",
+   "name": {
+    "en": "Daybed",
+    "es": "Div\u00e1n"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "study",
+   "name": {
+    "en": "Study",
+    "es": "Estudio"
+   },
+   "kind": "study",
+   "w": 2304,
+   "h": 1728
+  },
+  {
+   "id": "walnut-study",
+   "name": {
+    "en": "Walnut study",
+    "es": "Estudio de nogal"
+   },
+   "kind": "living",
+   "w": 2172,
+   "h": 2896
+  },
+  {
+   "id": "home-office",
+   "name": {
+    "en": "Home office",
+    "es": "Oficina en casa"
+   },
+   "kind": "living",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "bedroom-walnut",
+   "name": {
+    "en": "Walnut bedroom",
+    "es": "Dormitorio de nogal"
+   },
+   "kind": "bedroom",
+   "w": 2896,
+   "h": 2172,
+   "scene": "bedroom-walnut"
+  },
+  {
+   "id": "bedroom-walnut-tall",
+   "name": {
+    "en": "Walnut bedroom",
+    "es": "Dormitorio de nogal"
+   },
+   "kind": "bedroom",
+   "w": 2172,
+   "h": 2896,
+   "scene": "bedroom-walnut"
+  },
+  {
+   "id": "bedroom-walnut-taller",
+   "name": {
+    "en": "Walnut bedroom",
+    "es": "Dormitorio de nogal"
+   },
+   "kind": "bedroom",
+   "w": 2048,
+   "h": 3072,
+   "scene": "bedroom-walnut"
+  },
+  {
+   "id": "bedroom-cosy",
+   "name": {
+    "en": "Cosy bedroom",
+    "es": "Dormitorio acogedor"
+   },
+   "kind": "bedroom",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "bedroom-bright",
+   "name": {
+    "en": "Bright bedroom",
+    "es": "Dormitorio luminoso"
+   },
+   "kind": "bedroom",
+   "w": 3072,
+   "h": 2048
+  },
+  {
+   "id": "bedroom",
+   "name": {
+    "en": "Bedroom",
+    "es": "Dormitorio"
+   },
+   "kind": "bedroom",
+   "w": 2304,
+   "h": 1728
+  },
+  {
+   "id": "dining-walnut",
+   "name": {
+    "en": "Walnut dining room",
+    "es": "Comedor de nogal"
+   },
+   "kind": "dining",
+   "w": 2896,
+   "h": 2172,
+   "scene": "dining-walnut"
+  },
+  {
+   "id": "dining-walnut-tall",
+   "name": {
+    "en": "Walnut dining room",
+    "es": "Comedor de nogal"
+   },
+   "kind": "dining",
+   "w": 2172,
+   "h": 2896,
+   "scene": "dining-walnut"
+  },
+  {
+   "id": "dining",
+   "name": {
+    "en": "Dining room",
+    "es": "Comedor"
+   },
+   "kind": "dining",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "dining-tulip",
+   "name": {
+    "en": "Sunny dining room",
+    "es": "Comedor soleado"
+   },
+   "kind": "dining",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "cafe-danish",
+   "name": {
+    "en": "Danish caf\u00e9",
+    "es": "Caf\u00e9 dan\u00e9s"
+   },
+   "kind": "cafe",
+   "w": 3072,
+   "h": 2048
+  },
+  {
+   "id": "cafe",
+   "name": {
+    "en": "Caf\u00e9",
+    "es": "Caf\u00e9"
+   },
+   "kind": "cafe",
+   "w": 3072,
+   "h": 2048
+  },
+  {
+   "id": "gallery-opening",
+   "name": {
+    "en": "Gallery opening",
+    "es": "Inauguraci\u00f3n"
+   },
+   "kind": "gallery",
+   "w": 2896,
+   "h": 2172,
+   "scene": "gallery-opening"
+  },
+  {
+   "id": "gallery-opening-wider",
+   "name": {
+    "en": "Gallery opening",
+    "es": "Inauguraci\u00f3n"
+   },
+   "kind": "gallery",
+   "w": 3072,
+   "h": 2048,
+   "scene": "gallery-opening"
+  },
+  {
+   "id": "gallery-opening-tall",
+   "name": {
+    "en": "Gallery opening",
+    "es": "Inauguraci\u00f3n"
+   },
+   "kind": "gallery",
+   "w": 2172,
+   "h": 2896,
+   "scene": "gallery-opening"
+  },
+  {
+   "id": "gallery-opening-taller",
+   "name": {
+    "en": "Gallery opening",
+    "es": "Inauguraci\u00f3n"
+   },
+   "kind": "gallery",
+   "w": 2048,
+   "h": 3072,
+   "scene": "gallery-opening"
+  },
+  {
+   "id": "gallery-seated",
+   "name": {
+    "en": "Seated visitor",
+    "es": "Visitante sentada"
+   },
+   "kind": "gallery",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "gallery-seated-close-tall",
+   "name": {
+    "en": "Close to the art",
+    "es": "Cerca de la obra"
+   },
+   "kind": "gallery",
+   "w": 2172,
+   "h": 2896,
+   "scene": "gallery-seated-close"
+  },
+  {
+   "id": "gallery-seated-close",
+   "name": {
+    "en": "Close to the art",
+    "es": "Cerca de la obra"
+   },
+   "kind": "gallery",
+   "w": 2896,
+   "h": 2172,
+   "scene": "gallery-seated-close"
+  },
+  {
+   "id": "gallery-seated-close-wider",
+   "name": {
+    "en": "Close to the art",
+    "es": "Cerca de la obra"
+   },
+   "kind": "gallery",
+   "w": 3072,
+   "h": 2048,
+   "scene": "gallery-seated-close"
+  },
+  {
+   "id": "gallery-visitor",
+   "name": {
+    "en": "Gallery visitor",
+    "es": "Visita a la galer\u00eda"
+   },
+   "kind": "gallery",
+   "w": 3072,
+   "h": 2048
+  },
+  {
+   "id": "gallery-two",
+   "name": {
+    "en": "Two visitors",
+    "es": "Dos visitantes"
+   },
+   "kind": "gallery",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "gallery-bench",
+   "name": {
+    "en": "Gallery with bench",
+    "es": "Galer\u00eda con banco"
+   },
+   "kind": "gallery",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "gallery-chair",
+   "name": {
+    "en": "Gallery with chair",
+    "es": "Galer\u00eda con silla"
+   },
+   "kind": "gallery",
+   "w": 2172,
+   "h": 2896
+  },
+  {
+   "id": "gallery",
+   "name": {
+    "en": "Gallery",
+    "es": "Galer\u00eda"
+   },
+   "kind": "gallery",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "gallery-sculpture",
+   "name": {
+    "en": "Sculpture gallery",
+    "es": "Galer\u00eda de esculturas"
+   },
+   "kind": "gallery",
+   "w": 2688,
+   "h": 1512
+  },
+  {
+   "id": "gallery-skylight",
+   "name": {
+    "en": "Skylight gallery",
+    "es": "Galer\u00eda con tragaluz"
+   },
+   "kind": "gallery",
+   "w": 2304,
+   "h": 1728
+  },
+  {
+   "id": "artist-studio",
+   "name": {
+    "en": "Artist's studio",
+    "es": "Estudio de artista"
+   },
+   "kind": "studio",
+   "w": 2172,
+   "h": 2896
+  },
+  {
+   "id": "atelier",
+   "name": {
+    "en": "White-brick atelier",
+    "es": "Taller de ladrillo blanco"
+   },
+   "kind": "studio",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "brick-loft-retro",
+   "name": {
+    "en": "Retro brick loft",
+    "es": "Loft retro de ladrillo"
+   },
+   "kind": "studio",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "brick-loft",
+   "name": {
+    "en": "Brick loft",
+    "es": "Loft de ladrillo"
+   },
+   "kind": "studio",
+   "w": 2896,
+   "h": 2172
+  },
+  {
+   "id": "warehouse-studio",
+   "name": {
+    "en": "Warehouse studio",
+    "es": "Estudio en bodega"
+   },
+   "kind": "studio",
+   "w": 2172,
+   "h": 2896
+  },
+  {
+   "id": "brick-window",
+   "name": {
+    "en": "Brick and window",
+    "es": "Ladrillo y ventana"
+   },
+   "kind": "studio",
+   "w": 2172,
+   "h": 2896
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "id": "cafe-danish",
+ "name": {
+  "en": "Danish caf\u00e9",
+  "es": "Caf\u00e9 dan\u00e9s"
+ },
+ "kind": "cafe",
+ "picture": "cafe-danish.jpg",
+ "small": "cafe-danish-small.jpg",
+ "light": "cafe-danish-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 3072,
+  "H": 2048,
+  "f": 2457.6000000000004,
+  "cu": 1536.0,
+  "cv": 990.0,
+  "R": [
+   [
+    0.99999999,
+    0.0,
+    -0.000140228
+   ],
+   [
+    -0.000140228,
+    0.0,
+    -0.99999999
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.180495,
+   1.067136
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.0078,
+  "bottom_m": 1.0174,
+  "furniture_m": 0.8174
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.22,
+     "points": 227
+    },
+    {
+     "name": "floor2",
+     "rms_px": 0.25,
+     "points": 231
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.016,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2457.6,
+  "f_share": 0.8,
+  "principal": [
+   1536.0,
+   990.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00012,
+  "ruler": [
+   "left dining chair, back top 0.78",
+   "left dining chair, seat 0.46",
+   "cafe table top 0.74",
+   "right dining chair, seat 0.46"
+  ],
+  "refs": [
+   {
+    "what": "left dining chair, back top 0.78",
+    "m": 0.78,
+    "front_m": 0.317,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.8254,
+    "off_pct": 5.82
+   },
+   {
+    "what": "left dining chair, seat 0.46",
+    "m": 0.46,
+    "front_m": 0.493,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4604,
+    "off_pct": 0.08
+   },
+   {
+    "what": "cafe table top 0.74",
+    "m": 0.74,
+    "front_m": 0.54,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.6794,
+    "off_pct": -8.19
+   },
+   {
+    "what": "right dining chair, seat 0.46",
+    "m": 0.46,
+    "front_m": 0.491,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4596,
+    "off_pct": -0.08
+   },
+   {
+    "what": "eye level",
+    "m": 1.0,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0671,
+    "off_pct": 6.71
+   }
+  ],
+  "camera": {
+   "W": 3072,
+   "H": 2048,
+   "f": 2457.6000000000004,
+   "cu": 1536.0,
+   "cv": 990.0,
+   "R": [
+    [
+     0.99999999,
+     0.0,
+     -0.000140228
+    ],
+    [
+     -0.000140228,
+     0.0,
+     -0.99999999
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.180495,
+    1.067136
+   ]
+  },
+  "camera_height_m": 1.0671,
+  "camera_distance_m": 3.1805,
+  "ppi_at_center_eye": [
+   19.627,
+   19.627
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.0078
+  }
+ },
+ "wall": {
+  "x_from": -1.766,
+  "x_to": 1.948,
+  "z_from": 1.027,
+  "z_to": 2.319
+ }
+}

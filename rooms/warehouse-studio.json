@@ -1,0 +1,208 @@
+{
+ "id": "warehouse-studio",
+ "name": {
+  "en": "Warehouse studio",
+  "es": "Estudio en bodega"
+ },
+ "kind": "studio",
+ "picture": "warehouse-studio.jpg",
+ "small": "warehouse-studio-small.jpg",
+ "light": "warehouse-studio-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 869.9796184624415,
+  "cv": 1437.6097776215565,
+  "R": [
+   [
+    0.999999466,
+    0.0,
+    -0.001033295
+   ],
+   [
+    -0.001033295,
+    0.0,
+    -0.999999466
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.068485,
+   1.231846
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.125,
+ "hang": {
+  "x_m": 0.2086,
+  "center_m": 1.58
+ },
+ "over": {
+  "en": "the desk",
+  "es": "el escritorio"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.78,
+     "points": 219
+    },
+    {
+     "name": "mortar1",
+     "rms_px": 0.71,
+     "points": 535
+    },
+    {
+     "name": "mortar2",
+     "rms_px": 0.74,
+     "points": 518
+    }
+   ],
+   "depth": [
+    {
+     "name": "b1",
+     "rms_px": 0.27,
+     "points": 78
+    },
+    {
+     "name": "b2",
+     "rms_px": 0.34,
+     "points": 85
+    },
+    {
+     "name": "b3",
+     "rms_px": 0.41,
+     "points": 68
+    },
+    {
+     "name": "b4",
+     "rms_px": 0.47,
+     "points": 97
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    870.0,
+    1437.6
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.118,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   869.98,
+   1437.61
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00098,
+  "ruler": [
+   "desk top",
+   "club chair seat"
+  ],
+  "refs": [
+   {
+    "what": "desk top",
+    "m": 0.75,
+    "front_m": 0.388,
+    "lean_deg": 0.06,
+    "check_only": false,
+    "implied_m": 0.8028,
+    "off_pct": 7.04
+   },
+   {
+    "what": "club chair seat",
+    "m": 0.43,
+    "front_m": 0.495,
+    "lean_deg": 0.06,
+    "check_only": false,
+    "implied_m": 0.4035,
+    "off_pct": -6.17
+   },
+   {
+    "what": "keyboard width 27.9 cm",
+    "m": 0.279,
+    "front_m": -0.235,
+    "skew_m": -0.133,
+    "check_only": true,
+    "implied_m": 0.266,
+    "off_pct": -4.67
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.2318,
+    "off_pct": -18.96
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 869.9796184624415,
+   "cv": 1437.6097776215565,
+   "R": [
+    [
+     0.999999466,
+     0.0,
+     -0.001033295
+    ],
+    [
+     -0.001033295,
+     0.0,
+     -0.999999466
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.068485,
+    1.231846
+   ]
+  },
+  "camera_height_m": 1.2318,
+  "camera_distance_m": 2.0685,
+  "ppi_at_center_eye": [
+   21.337,
+   21.337
+  ],
+  "light": "left",
+  "wall_white": 0.125,
+  "hang": {
+   "x_m": 0.2086
+  },
+  "tint": false
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -0.53,
+  "x_to": 0.95,
+  "z_from": 1.23,
+  "z_to": 2.36
+ }
+}

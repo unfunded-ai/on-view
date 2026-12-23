@@ -1,0 +1,179 @@
+{
+ "id": "gallery-two",
+ "name": {
+  "en": "Two visitors",
+  "es": "Dos visitantes"
+ },
+ "kind": "gallery",
+ "picture": "gallery-two.jpg",
+ "small": "gallery-two-small.jpg",
+ "light": "gallery-two-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1105.4357962532333,
+  "cv": 1100.1048988500274,
+  "R": [
+   [
+    0.999999951,
+    0.0,
+    -0.000313239
+   ],
+   [
+    -0.000313239,
+    0.0,
+    -0.999999951
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.713844,
+   0.902523
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.3899,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.27,
+     "points": 762
+    }
+   ],
+   "depth": [
+    {
+     "name": "s0",
+     "rms_px": 0.6,
+     "points": 96
+    },
+    {
+     "name": "s1",
+     "rms_px": 0.26,
+     "points": 54
+    },
+    {
+     "name": "s2",
+     "rms_px": 0.5,
+     "points": 76
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1105.4,
+    1100.1
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.036,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1105.44,
+   1100.1
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00115,
+  "ruler": [
+   "short-haired woman, standing",
+   "woman in coat and heeled boots, standing"
+  ],
+  "refs": [
+   {
+    "what": "short-haired woman, standing",
+    "m": 1.65,
+    "front_m": 0.605,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 1.6417,
+    "off_pct": -0.51
+   },
+   {
+    "what": "woman in coat and heeled boots, standing",
+    "m": 1.7,
+    "front_m": 0.616,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 1.7087,
+    "off_pct": 0.51
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9025,
+    "off_pct": -40.62
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1105.4357962532333,
+   "cv": 1100.1048988500274,
+   "R": [
+    [
+     0.999999951,
+     0.0,
+     -0.000313239
+    ],
+    [
+     -0.000313239,
+     0.0,
+     -0.999999951
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.713844,
+    0.902523
+   ]
+  },
+  "camera_height_m": 0.9025,
+  "camera_distance_m": 2.7138,
+  "ppi_at_center_eye": [
+   21.684,
+   21.684
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.3899
+  }
+ },
+ "wall": {
+  "x_from": -1.23,
+  "x_to": 0.45,
+  "z_from": 0.33,
+  "z_to": 2.11
+ }
+}

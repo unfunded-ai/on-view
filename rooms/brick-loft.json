@@ -1,0 +1,201 @@
+{
+ "id": "brick-loft",
+ "name": {
+  "en": "Brick loft",
+  "es": "Loft de ladrillo"
+ },
+ "kind": "studio",
+ "picture": "brick-loft.jpg",
+ "small": "brick-loft-small.jpg",
+ "light": "brick-loft-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    0.999849125,
+    0.017355593,
+    -0.000714595
+   ],
+   [
+    -0.000714595,
+    -6.202e-06,
+    -0.999999745
+   ],
+   [
+    -0.017355593,
+    0.99984938,
+    6.202e-06
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.0496,
+   1.068885
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.16,
+ "hang": {
+  "x_m": -0.1884,
+  "bottom_m": 1.4407,
+  "furniture_m": 1.3707
+ },
+ "over": {
+  "en": "the desk",
+  "es": "el escritorio"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 1.09,
+     "points": 89
+    },
+    {
+     "name": "deskfront",
+     "rms_px": 0.48,
+     "points": 179
+    },
+    {
+     "name": "montop",
+     "rms_px": 0.03,
+     "points": 249
+    },
+    {
+     "name": "deskback",
+     "rms_px": 0.43,
+     "points": 48
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    -65266.8,
+    1181.4
+   ],
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 1.989,
+   "wall_up": 0.082,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": 0.994,
+  "tilt_deg": 0.0,
+  "floor_level_spread": 0.00955,
+  "ruler": [
+   "desk top 0.74, front leg",
+   "27in monitor on desk, top 1.22"
+  ],
+  "refs": [
+   {
+    "what": "desk top 0.74, front leg",
+    "m": 0.74,
+    "front_m": 0.364,
+    "lean_deg": 0.04,
+    "check_only": false,
+    "implied_m": 0.6738,
+    "off_pct": -8.94
+   },
+   {
+    "what": "chair seat 0.46",
+    "m": 0.46,
+    "front_m": 0.821,
+    "lean_deg": 0.04,
+    "check_only": true,
+    "implied_m": 0.3736,
+    "off_pct": -18.78
+   },
+   {
+    "what": "desk back edge 0.74",
+    "m": 0.74,
+    "front_m": 0.0,
+    "level_spread": 0.00782,
+    "check_only": true,
+    "implied_m": 0.8915,
+    "off_pct": 20.47
+   },
+   {
+    "what": "27in monitor on desk, top 1.22",
+    "m": 1.22,
+    "front_m": 0.15,
+    "level_spread": 0.00479,
+    "check_only": false,
+    "implied_m": 1.3528,
+    "off_pct": 10.89
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0689,
+    "off_pct": -29.68
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     0.999849125,
+     0.017355593,
+     -0.000714595
+    ],
+    [
+     -0.000714595,
+     -6.202e-06,
+     -0.999999745
+    ],
+    [
+     -0.017355593,
+     0.99984938,
+     6.202e-06
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.0496,
+    1.068885
+   ]
+  },
+  "camera_height_m": 1.0689,
+  "camera_distance_m": 3.0496,
+  "ppi_at_center_eye": [
+   19.291,
+   19.294
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.1884
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -0.96,
+  "x_to": 0.58,
+  "z_from": 1.44,
+  "z_to": 2.36
+ }
+}

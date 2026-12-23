@@ -1,0 +1,178 @@
+{
+ "id": "brick-eames",
+ "name": {
+  "en": "White brick and Eames",
+  "es": "Ladrillo blanco y Eames"
+ },
+ "kind": "living",
+ "picture": "brick-eames.jpg",
+ "small": "brick-eames-small.jpg",
+ "light": "brick-eames-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    1.0,
+    0.0,
+    1.1558e-05
+   ],
+   [
+    1.1558e-05,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.208026,
+   0.867525
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.8474,
+  "bottom_m": 1.0662,
+  "furniture_m": 0.8662
+ },
+ "over": {
+  "en": "the chair",
+  "es": "el sill\u00f3n"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.04,
+     "points": 646
+    },
+    {
+     "name": "brick course",
+     "rms_px": 0.31,
+     "points": 562
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.001,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 2e-05,
+  "ruler": [
+   "Eames lounge chair 0.80",
+   "Eames ottoman 0.438"
+  ],
+  "refs": [
+   {
+    "what": "Eames lounge chair 0.80",
+    "m": 0.8,
+    "front_m": 0.671,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.8665,
+    "off_pct": 8.31
+   },
+   {
+    "what": "Eames ottoman 0.438",
+    "m": 0.438,
+    "front_m": 1.174,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.4068,
+    "off_pct": -7.12
+   },
+   {
+    "what": "side table width about 0.50",
+    "m": 0.5,
+    "front_m": 0.762,
+    "skew_m": 0.0,
+    "check_only": true,
+    "implied_m": 0.489,
+    "off_pct": -2.19
+   },
+   {
+    "what": "eye level",
+    "m": 1.0,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.8675,
+    "off_pct": -13.25
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     1.0,
+     0.0,
+     1.1558e-05
+    ],
+    [
+     1.1558e-05,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.208026,
+    0.867525
+   ]
+  },
+  "camera_height_m": 0.8675,
+  "camera_distance_m": 3.208,
+  "ppi_at_center_eye": [
+   18.344,
+   18.344
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.8474
+  }
+ },
+ "wall": {
+  "x_from": -1.965,
+  "x_to": 1.965,
+  "z_from": 0.946,
+  "z_to": 2.36
+ }
+}

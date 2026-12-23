@@ -1,0 +1,206 @@
+{
+ "id": "living-big",
+ "name": {
+  "en": "Big living room",
+  "es": "Sala grande"
+ },
+ "kind": "living",
+ "picture": "living-big.jpg",
+ "small": "living-big-small.jpg",
+ "light": "living-big-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1452.9251929497173,
+  "cv": 1251.9565570129678,
+  "R": [
+   [
+    0.999999996,
+    0.0,
+    9.0091e-05
+   ],
+   [
+    9.0091e-05,
+    0.0,
+    -0.999999996
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -5.377645,
+   1.064457
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0049,
+  "bottom_m": 0.8828,
+  "furniture_m": 0.6628
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 3.216,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.12,
+     "points": 261
+    },
+    {
+     "name": "ceiling",
+     "rms_px": 0.43,
+     "points": 590
+    }
+   ],
+   "depth": [
+    {
+     "name": "ceilL",
+     "rms_px": 0.2,
+     "points": 85
+    },
+    {
+     "name": "rugL",
+     "rms_px": 0.5,
+     "points": 92
+    },
+    {
+     "name": "rugR",
+     "rms_px": 1.12,
+     "points": 186
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1452.9,
+    1252.0
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.01,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1452.93,
+   1251.96
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00027,
+  "ruler": [
+   "sideboard height 0.67",
+   "sling chair arm 0.60"
+  ],
+  "refs": [
+   {
+    "what": "sideboard height 0.67",
+    "m": 0.67,
+    "front_m": 0.435,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.6718,
+    "off_pct": 0.28
+   },
+   {
+    "what": "sling chair arm 0.60",
+    "m": 0.6,
+    "front_m": 1.243,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.5984,
+    "off_pct": -0.27
+   },
+   {
+    "what": "side table top 0.48",
+    "m": 0.48,
+    "front_m": 0.838,
+    "lean_deg": -0.01,
+    "check_only": true,
+    "implied_m": 0.3893,
+    "off_pct": -18.89
+   },
+   {
+    "what": "ceiling 2.9",
+    "m": 2.9,
+    "front_m": 0.0,
+    "level_spread": 0.00018,
+    "check_only": true,
+    "implied_m": 3.2174,
+    "off_pct": 10.95
+   },
+   {
+    "what": "eye level",
+    "m": 1.2,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0645,
+    "off_pct": -11.3
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1452.9251929497173,
+   "cv": 1251.9565570129678,
+   "R": [
+    [
+     0.999999996,
+     0.0,
+     9.0091e-05
+    ],
+    [
+     9.0091e-05,
+     0.0,
+     -0.999999996
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -5.377645,
+    1.064457
+   ]
+  },
+  "camera_height_m": 1.0645,
+  "camera_distance_m": 5.3776,
+  "ppi_at_center_eye": [
+   10.943,
+   10.943
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0049
+  }
+ },
+ "wall": {
+  "x_from": -2.349,
+  "x_to": 2.26,
+  "z_from": 0.89,
+  "z_to": 3.136
+ }
+}

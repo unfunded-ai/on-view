@@ -1,0 +1,194 @@
+{
+ "id": "gallery-seated",
+ "name": {
+  "en": "Seated visitor",
+  "es": "Visitante sentada"
+ },
+ "kind": "gallery",
+ "picture": "gallery-seated.jpg",
+ "small": "gallery-seated-small.jpg",
+ "light": "gallery-seated-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1277.569453933437,
+  "cv": 1128.959147075054,
+  "R": [
+   [
+    0.999999842,
+    0.0,
+    -0.000561253
+   ],
+   [
+    -0.000561253,
+    0.0,
+    -0.999999842
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.943576,
+   1.233897
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.2085,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.19,
+     "points": 1062
+    },
+    {
+     "name": "benchtop",
+     "rms_px": 0.05,
+     "points": 586
+    },
+    {
+     "name": "benchbottom",
+     "rms_px": 0.02,
+     "points": 484
+    }
+   ],
+   "depth": [
+    {
+     "name": "seamL1",
+     "rms_px": 0.21,
+     "points": 98
+    },
+    {
+     "name": "seamL2",
+     "rms_px": 0.22,
+     "points": 77
+    },
+    {
+     "name": "seamR1",
+     "rms_px": 0.15,
+     "points": 61
+    },
+    {
+     "name": "seamR2",
+     "rms_px": 0.31,
+     "points": 88
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1277.6,
+    1129.0
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.064,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1277.57,
+   1128.96
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00347,
+  "ruler": [
+   "gallery bench, seat height",
+   "seated visitor, top of the head"
+  ],
+  "refs": [
+   {
+    "what": "gallery bench, seat height",
+    "m": 0.45,
+    "front_m": 0.969,
+    "lean_deg": 0.03,
+    "check_only": false,
+    "implied_m": 0.4158,
+    "off_pct": -7.6
+   },
+   {
+    "what": "seated visitor, top of the head",
+    "m": 1.28,
+    "front_m": 0.709,
+    "lean_deg": 0.03,
+    "check_only": false,
+    "implied_m": 1.3947,
+    "off_pct": 8.96
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.2339,
+    "off_pct": -18.82
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1277.569453933437,
+   "cv": 1128.959147075054,
+   "R": [
+    [
+     0.999999842,
+     0.0,
+     -0.000561253
+    ],
+    [
+     -0.000561253,
+     0.0,
+     -0.999999842
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.943576,
+    1.233897
+   ]
+  },
+  "camera_height_m": 1.2339,
+  "camera_distance_m": 3.9436,
+  "ppi_at_center_eye": [
+   14.922,
+   14.922
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.2085
+  }
+ },
+ "wall": {
+  "x_from": -2.06,
+  "x_to": 1.11,
+  "z_from": 0.63,
+  "z_to": 2.36
+ }
+}

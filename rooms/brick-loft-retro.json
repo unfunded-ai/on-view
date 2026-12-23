@@ -1,0 +1,191 @@
+{
+ "id": "brick-loft-retro",
+ "name": {
+  "en": "Retro brick loft",
+  "es": "Loft retro de ladrillo"
+ },
+ "kind": "studio",
+ "picture": "brick-loft-retro.jpg",
+ "small": "brick-loft-retro-small.jpg",
+ "light": "brick-loft-retro-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    0.999584664,
+    0.028445599,
+    -0.004620231
+   ],
+   [
+    -0.004620231,
+    -6.5726e-05,
+    -0.999989325
+   ],
+   [
+    -0.028445599,
+    0.99959534,
+    6.5726e-05
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.067947,
+   1.074845
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.16,
+ "hang": {
+  "x_m": -0.2224,
+  "bottom_m": 1.4972,
+  "furniture_m": 1.4272
+ },
+ "over": {
+  "en": "the desk",
+  "es": "el escritorio"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 1.3,
+     "points": 104
+    },
+    {
+     "name": "deskfront",
+     "rms_px": 0.36,
+     "points": 178
+    },
+    {
+     "name": "deskback",
+     "rms_px": 0.46,
+     "points": 52
+    },
+    {
+     "name": "crttop",
+     "rms_px": 0.36,
+     "points": 109
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    -39224.6,
+    1462.3
+   ],
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 3.26,
+   "wall_up": 0.529,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": 1.63,
+  "tilt_deg": 0.004,
+  "floor_level_spread": 0.00985,
+  "ruler": [
+   "desk back edge, height as measured in room 42 (same wall and desk)"
+  ],
+  "refs": [
+   {
+    "what": "desk back edge, height as measured in room 42 (same wall and desk)",
+    "m": 0.8915,
+    "front_m": 0.0,
+    "level_spread": 0.04801,
+    "check_only": false,
+    "implied_m": 0.8915,
+    "off_pct": 0.0
+   },
+   {
+    "what": "desk top 0.74, front leg",
+    "m": 0.74,
+    "front_m": 0.366,
+    "lean_deg": 0.26,
+    "check_only": true,
+    "implied_m": 0.6773,
+    "off_pct": -8.48
+   },
+   {
+    "what": "chair seat 0.46",
+    "m": 0.46,
+    "front_m": 0.823,
+    "lean_deg": 0.26,
+    "check_only": true,
+    "implied_m": 0.3764,
+    "off_pct": -18.17
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0748,
+    "off_pct": -29.29
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     0.999584664,
+     0.028445599,
+     -0.004620231
+    ],
+    [
+     -0.004620231,
+     -6.5726e-05,
+     -0.999989325
+    ],
+    [
+     -0.028445599,
+     0.99959534,
+     6.5726e-05
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.067947,
+    1.074845
+   ]
+  },
+  "camera_height_m": 1.0748,
+  "camera_distance_m": 3.0679,
+  "ppi_at_center_eye": [
+   19.166,
+   19.173
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.2224
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -0.96,
+  "x_to": 0.58,
+  "z_from": 1.48,
+  "z_to": 2.36
+ }
+}

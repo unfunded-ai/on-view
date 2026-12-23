@@ -1,0 +1,212 @@
+{
+ "id": "collector-dark",
+ "name": {
+  "en": "Dark sideboard",
+  "es": "Aparador oscuro"
+ },
+ "kind": "living",
+ "picture": "collector-dark.jpg",
+ "small": "collector-dark-small.jpg",
+ "light": "collector-dark-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1409.9063622841784,
+  "cv": 673.0233695863141,
+  "R": [
+   [
+    0.999999447,
+    0.0,
+    0.001051858
+   ],
+   [
+    0.001051858,
+    0.0,
+    -0.999999447
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.184932,
+   1.267265
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0365,
+  "bottom_m": 0.9665,
+  "furniture_m": 0.7665
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.2,
+     "points": 498
+    },
+    {
+     "name": "sbback",
+     "rms_px": 0.16,
+     "points": 340
+    },
+    {
+     "name": "skirt",
+     "rms_px": 0.35,
+     "points": 685
+    },
+    {
+     "name": "sbfront",
+     "rms_px": 0.49,
+     "points": 415
+    }
+   ],
+   "depth": [
+    {
+     "name": "sbL",
+     "rms_px": 0.21,
+     "points": 32
+    },
+    {
+     "name": "sbR",
+     "rms_px": 0.11,
+     "points": 32
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1409.9,
+    673.0
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.121,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1409.91,
+   673.02
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00221,
+  "ruler": [
+   "sideboard top 0.75",
+   "sideboard top 0.75, right leg",
+   "sideboard width 1.90"
+  ],
+  "refs": [
+   {
+    "what": "sideboard top 0.75",
+    "m": 0.75,
+    "front_m": 0.143,
+    "lean_deg": -0.06,
+    "check_only": false,
+    "implied_m": 0.75,
+    "off_pct": 0.0
+   },
+   {
+    "what": "sideboard top 0.75, right leg",
+    "m": 0.75,
+    "front_m": 0.133,
+    "lean_deg": -0.06,
+    "check_only": false,
+    "implied_m": 0.7492,
+    "off_pct": -0.1
+   },
+   {
+    "what": "sideboard width 1.90",
+    "m": 1.9,
+    "front_m": 0.177,
+    "skew_m": 0.008,
+    "check_only": false,
+    "implied_m": 1.9071,
+    "off_pct": 0.38
+   },
+   {
+    "what": "eye level",
+    "m": 1.3,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.2673,
+    "off_pct": -2.52
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1409.9063622841784,
+   "cv": 673.0233695863141,
+   "R": [
+    [
+     0.999999447,
+     0.0,
+     0.001051858
+    ],
+    [
+     0.001051858,
+     0.0,
+     -0.999999447
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.184932,
+    1.267265
+   ]
+  },
+  "camera_height_m": 1.2673,
+  "camera_distance_m": 2.1849,
+  "ppi_at_center_eye": [
+   26.933,
+   26.933
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0365
+  }
+ },
+ "front": {
+  "picture": "collector-dark-front.png",
+  "box": [
+   594,
+   842,
+   1828,
+   401
+  ]
+ },
+ "wall": {
+  "x_from": -0.78,
+  "x_to": 1.073,
+  "z_from": 0.847,
+  "z_to": 1.71
+ }
+}

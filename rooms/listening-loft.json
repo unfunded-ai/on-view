@@ -1,0 +1,201 @@
+{
+ "id": "listening-loft",
+ "name": {
+  "en": "Listening loft",
+  "es": "Loft de m\u00fasica"
+ },
+ "kind": "living",
+ "picture": "listening-loft.jpg",
+ "small": "listening-loft-small.jpg",
+ "light": "listening-loft-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    0.999911475,
+    0.012649754,
+    -0.004126173
+   ],
+   [
+    -0.004126173,
+    -2.6099e-05,
+    -0.999991487
+   ],
+   [
+    -0.012649754,
+    0.999919988,
+    2.6099e-05
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.444422,
+   1.134296
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.47,
+ "hang": {
+  "x_m": 0.78,
+  "bottom_m": 1.02,
+  "furniture_m": 0.82
+ },
+ "over": {
+  "en": "the console",
+  "es": "la consola"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.33,
+     "points": 473
+    },
+    {
+     "name": "sbtop",
+     "rms_px": 0.76,
+     "points": 531
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    -90102.6,
+    1841.7
+   ],
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 1.45,
+   "wall_up": 0.473,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": 0.725,
+  "tilt_deg": 0.001,
+  "floor_level_spread": 6e-05,
+  "ruler": [
+   "record sideboard top 0.65, on legs",
+   "turntable width 0.45",
+   "hi-fi amplifier width 0.43",
+   "armchair arm top 0.60"
+  ],
+  "refs": [
+   {
+    "what": "record sideboard top 0.65, on legs",
+    "m": 0.65,
+    "front_m": 0.262,
+    "lean_deg": 0.24,
+    "check_only": false,
+    "implied_m": 0.6292,
+    "off_pct": -3.19
+   },
+   {
+    "what": "turntable width 0.45",
+    "m": 0.45,
+    "front_m": 0.717,
+    "skew_m": -0.009,
+    "check_only": false,
+    "implied_m": 0.4758,
+    "off_pct": 5.73
+   },
+   {
+    "what": "hi-fi amplifier width 0.43",
+    "m": 0.43,
+    "front_m": 0.197,
+    "skew_m": -0.011,
+    "check_only": false,
+    "implied_m": 0.4447,
+    "off_pct": 3.41
+   },
+   {
+    "what": "armchair arm top 0.60",
+    "m": 0.6,
+    "front_m": 1.008,
+    "lean_deg": 0.24,
+    "check_only": false,
+    "implied_m": 0.5782,
+    "off_pct": -3.64
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1343,
+    "off_pct": -25.38
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     0.999911475,
+     0.012649754,
+     -0.004126173
+    ],
+    [
+     -0.004126173,
+     -2.6099e-05,
+     -0.999991487
+    ],
+    [
+     -0.012649754,
+     0.999919988,
+     2.6099e-05
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.444422,
+    1.134296
+   ]
+  },
+  "camera_height_m": 1.1343,
+  "camera_distance_m": 3.4444,
+  "ppi_at_center_eye": [
+   17.082,
+   17.083
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.78
+  }
+ },
+ "front": {
+  "picture": "listening-loft-front.png",
+  "box": [
+   1319,
+   1041,
+   511,
+   176
+  ]
+ },
+ "wall": {
+  "x_from": -1.51,
+  "x_to": 1.64,
+  "z_from": 1.03,
+  "z_to": 2.36
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "id": "home-office",
+ "name": {
+  "en": "Home office",
+  "es": "Oficina en casa"
+ },
+ "kind": "living",
+ "picture": "home-office.jpg",
+ "small": "home-office-small.jpg",
+ "light": "home-office-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    0.999999926,
+    0.0,
+    -0.000385701
+   ],
+   [
+    -0.000385701,
+    0.0,
+    -0.999999926
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.961796,
+   0.908717
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.3796,
+  "bottom_m": 0.9181,
+  "furniture_m": 0.7181
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.14,
+     "points": 578
+    },
+    {
+     "name": "back",
+     "rms_px": 0.13,
+     "points": 499
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.044,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00013,
+  "ruler": [
+   "sideboard, top height",
+   "sideboard, width",
+   "desk chair, height"
+  ],
+  "refs": [
+   {
+    "what": "sideboard, top height",
+    "m": 0.7,
+    "front_m": 0.286,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.701,
+    "off_pct": 0.15
+   },
+   {
+    "what": "sideboard, width",
+    "m": 2.0,
+    "front_m": 0.277,
+    "skew_m": -0.01,
+    "check_only": false,
+    "implied_m": 2.0,
+    "off_pct": 0.0
+   },
+   {
+    "what": "desk chair, height",
+    "m": 0.75,
+    "front_m": 0.715,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.7363,
+    "off_pct": -1.82
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9087,
+    "off_pct": -40.22
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     0.999999926,
+     0.0,
+     -0.000385701
+    ],
+    [
+     -0.000385701,
+     0.0,
+     -0.999999926
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.961796,
+    0.908717
+   ]
+  },
+  "camera_height_m": 0.9087,
+  "camera_distance_m": 2.9618,
+  "ppi_at_center_eye": [
+   19.869,
+   19.869
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.3796
+  }
+ },
+ "front": {
+  "picture": "home-office-front.png",
+  "box": [
+   2146,
+   1000,
+   341,
+   257
+  ]
+ },
+ "wall": {
+  "x_from": -1.811,
+  "x_to": 1.811,
+  "z_from": 0.925,
+  "z_to": 2.268
+ }
+}

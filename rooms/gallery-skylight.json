@@ -1,0 +1,207 @@
+{
+ "id": "gallery-skylight",
+ "name": {
+  "en": "Skylight gallery",
+  "es": "Galer\u00eda con tragaluz"
+ },
+ "kind": "gallery",
+ "picture": "gallery-skylight.jpg",
+ "small": "gallery-skylight-small.jpg",
+ "light": "gallery-skylight-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2304,
+  "H": 1728,
+  "f": 1843.2,
+  "cu": 1349.5509234821802,
+  "cv": 825.0791466264218,
+  "R": [
+   [
+    0.999999966,
+    0.0,
+    0.000260448
+   ],
+   [
+    0.000260448,
+    0.0,
+    -0.999999966
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -7.166406,
+   1.574691
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -1.3203,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 4.005,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.1,
+     "points": 426
+    },
+    {
+     "name": "ceiling",
+     "rms_px": 0.31,
+     "points": 546
+    },
+    {
+     "name": "opening",
+     "rms_px": 0.02,
+     "points": 184
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lfloor",
+     "rms_px": 0.12,
+     "points": 170
+    },
+    {
+     "name": "Lceil",
+     "rms_px": 1.15,
+     "points": 156
+    },
+    {
+     "name": "Rfloor",
+     "rms_px": 0.11,
+     "points": 56
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1349.6,
+    825.1
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.03,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1843.2,
+  "f_share": 0.8,
+  "principal": [
+   1349.55,
+   825.08
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00058,
+  "ruler": [
+   "Barcelona Chair, height 30.25 in",
+   "Barcelona Chair, seat 17 in"
+  ],
+  "refs": [
+   {
+    "what": "Barcelona Chair, height 30.25 in",
+    "m": 0.768,
+    "front_m": 1.489,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.7962,
+    "off_pct": 3.68
+   },
+   {
+    "what": "Barcelona Chair, seat 17 in",
+    "m": 0.432,
+    "front_m": 1.609,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.4172,
+    "off_pct": -3.43
+   },
+   {
+    "what": "opening (check)",
+    "m": 2.438,
+    "front_m": 0.0,
+    "level_spread": 0.00019,
+    "check_only": true,
+    "implied_m": 2.9547,
+    "off_pct": 21.19
+   },
+   {
+    "what": "ceiling (check)",
+    "m": 2.438,
+    "front_m": 0.0,
+    "level_spread": 0.0015,
+    "check_only": true,
+    "implied_m": 4.0056,
+    "off_pct": 64.3
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.5747,
+    "off_pct": 3.6
+   }
+  ],
+  "camera": {
+   "W": 2304,
+   "H": 1728,
+   "f": 1843.2,
+   "cu": 1349.5509234821802,
+   "cv": 825.0791466264218,
+   "R": [
+    [
+     0.999999966,
+     0.0,
+     0.000260448
+    ],
+    [
+     0.000260448,
+     0.0,
+     -0.999999966
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -7.166406,
+    1.574691
+   ]
+  },
+  "camera_height_m": 1.5747,
+  "camera_distance_m": 7.1664,
+  "ppi_at_center_eye": [
+   6.533,
+   6.533
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -1.3203
+  }
+ },
+ "wall": {
+  "x_from": -2.284,
+  "x_to": 1.074,
+  "z_from": 0.085,
+  "z_to": 3.925
+ }
+}

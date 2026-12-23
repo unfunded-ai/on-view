@@ -1,0 +1,188 @@
+{
+ "id": "living-ash",
+ "name": {
+  "en": "Ash sideboard",
+  "es": "Aparador de fresno"
+ },
+ "kind": "living",
+ "picture": "living-ash.jpg",
+ "small": "living-ash-small.jpg",
+ "light": "living-ash-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    0.99999999,
+    0.0,
+    -0.000144258
+   ],
+   [
+    -0.000144258,
+    0.0,
+    -0.99999999
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.000286,
+   1.027459
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.2836,
+  "bottom_m": 0.9205,
+  "furniture_m": 0.7205
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.03,
+     "points": 763
+    },
+    {
+     "name": "back",
+     "rms_px": 0.17,
+     "points": 624
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.017,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00036,
+  "ruler": [
+   "sideboard, top height",
+   "sideboard, width",
+   "sofa arm, height"
+  ],
+  "refs": [
+   {
+    "what": "sideboard, top height",
+    "m": 0.72,
+    "front_m": 0.206,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.72,
+    "off_pct": 0.0
+   },
+   {
+    "what": "sideboard, width",
+    "m": 2.1,
+    "front_m": 0.306,
+    "skew_m": -0.003,
+    "check_only": false,
+    "implied_m": 2.1296,
+    "off_pct": 1.41
+   },
+   {
+    "what": "sofa arm, height",
+    "m": 0.62,
+    "front_m": 0.496,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.595,
+    "off_pct": -4.03
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0275,
+    "off_pct": -32.4
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     0.99999999,
+     0.0,
+     -0.000144258
+    ],
+    [
+     -0.000144258,
+     0.0,
+     -0.99999999
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.000286,
+    1.027459
+   ]
+  },
+  "camera_height_m": 1.0275,
+  "camera_distance_m": 3.0003,
+  "ppi_at_center_eye": [
+   19.614,
+   19.614
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.2836
+  }
+ },
+ "front": {
+  "picture": "living-ash-front.png",
+  "box": [
+   2303,
+   1115,
+   203,
+   205
+  ]
+ },
+ "wall": {
+  "x_from": -1.835,
+  "x_to": 1.835,
+  "z_from": 0.925,
+  "z_to": 2.36
+ }
+}

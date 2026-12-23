@@ -1,0 +1,242 @@
+{
+ "id": "study",
+ "name": {
+  "en": "Study",
+  "es": "Estudio"
+ },
+ "kind": "study",
+ "picture": "study.jpg",
+ "small": "study-small.jpg",
+ "light": "study-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2304,
+  "H": 1728,
+  "f": 1843.2,
+  "cu": 1167.9180204596823,
+  "cv": 873.0744188912149,
+  "R": [
+   [
+    0.999999727,
+    0.0,
+    -0.000738403
+   ],
+   [
+    -0.000738403,
+    0.0,
+    -0.999999727
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -4.448645,
+   1.080904
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.038,
+  "bottom_m": 0.845,
+  "furniture_m": 0.645
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.475,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.07,
+     "points": 200
+    },
+    {
+     "name": "ceiling",
+     "rms_px": 0.06,
+     "points": 530
+    },
+    {
+     "name": "doortop",
+     "rms_px": 0.01,
+     "points": 144
+    }
+   ],
+   "depth": [
+    {
+     "name": "Rfloor",
+     "rms_px": 0.13,
+     "points": 74
+    },
+    {
+     "name": "Rceil",
+     "rms_px": 0.12,
+     "points": 119
+    },
+    {
+     "name": "shelf",
+     "rms_px": 0.19,
+     "points": 199
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1167.9,
+    873.1
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.085,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1843.2,
+  "f_share": 0.8,
+  "principal": [
+   1167.92,
+   873.07
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00104,
+  "ruler": [
+   "door, 80 in",
+   "Florence Knoll credenza, height 25.5 in",
+   "Florence Knoll credenza, width 74.75 in",
+   "Eames lounge chair, height 31.5 in",
+   "Eames ottoman, height 17.25 in",
+   "ceiling, 8 ft"
+  ],
+  "refs": [
+   {
+    "what": "door, 80 in",
+    "m": 2.032,
+    "front_m": 0.0,
+    "level_spread": 0.00013,
+    "check_only": false,
+    "implied_m": 1.9739,
+    "off_pct": -2.86
+   },
+   {
+    "what": "Florence Knoll credenza, height 25.5 in",
+    "m": 0.645,
+    "front_m": 0.439,
+    "lean_deg": 0.04,
+    "check_only": false,
+    "implied_m": 0.6943,
+    "off_pct": 7.64
+   },
+   {
+    "what": "Florence Knoll credenza, width 74.75 in",
+    "m": 1.899,
+    "front_m": -0.016,
+    "skew_m": -0.014,
+    "check_only": false,
+    "implied_m": 1.9042,
+    "off_pct": 0.27
+   },
+   {
+    "what": "Eames lounge chair, height 31.5 in",
+    "m": 0.8,
+    "front_m": 0.68,
+    "lean_deg": 0.04,
+    "check_only": false,
+    "implied_m": 0.7978,
+    "off_pct": -0.27
+   },
+   {
+    "what": "Eames ottoman, height 17.25 in",
+    "m": 0.438,
+    "front_m": 1.655,
+    "lean_deg": 0.04,
+    "check_only": false,
+    "implied_m": 0.3817,
+    "off_pct": -12.85
+   },
+   {
+    "what": "ceiling, 8 ft",
+    "m": 2.438,
+    "front_m": 0.0,
+    "level_spread": 0.00106,
+    "check_only": false,
+    "implied_m": 2.4752,
+    "off_pct": 1.52
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0809,
+    "off_pct": -28.89
+   }
+  ],
+  "camera": {
+   "W": 2304,
+   "H": 1728,
+   "f": 1843.2,
+   "cu": 1167.9180204596823,
+   "cv": 873.0744188912149,
+   "R": [
+    [
+     0.999999727,
+     0.0,
+     -0.000738403
+    ],
+    [
+     -0.000738403,
+     0.0,
+     -0.999999727
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -4.448645,
+    1.080904
+   ]
+  },
+  "camera_height_m": 1.0809,
+  "camera_distance_m": 4.4486,
+  "ppi_at_center_eye": [
+   10.524,
+   10.524
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.038
+  }
+ },
+ "front": {
+  "picture": "study-front.png",
+  "box": [
+   811,
+   844,
+   669,
+   208
+  ]
+ },
+ "wall": {
+  "x_from": -1.717,
+  "x_to": 1.099,
+  "z_from": 0.852,
+  "z_to": 2.395
+ }
+}

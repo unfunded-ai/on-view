@@ -1,0 +1,188 @@
+{
+ "id": "artist-studio",
+ "name": {
+  "en": "Artist's studio",
+  "es": "Estudio de artista"
+ },
+ "kind": "studio",
+ "picture": "artist-studio.jpg",
+ "small": "artist-studio-small.jpg",
+ "light": "artist-studio-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1086.0,
+  "cv": 1150.0,
+  "R": [
+   [
+    0.9999909,
+    0.0,
+    -0.004266047
+   ],
+   [
+    -0.004266047,
+    0.0,
+    -0.9999909
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -1.484581,
+   1.131344
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0443,
+  "bottom_m": 0.8911,
+  "furniture_m": 0.6911
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.29,
+     "points": 584
+    },
+    {
+     "name": "skirting",
+     "rms_px": 0.23,
+     "points": 591
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.489,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1086.0,
+   1150.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00128,
+  "ruler": [
+   "table top",
+   "chair back",
+   "chair seat"
+  ],
+  "refs": [
+   {
+    "what": "table top",
+    "m": 0.75,
+    "front_m": 0.218,
+    "lean_deg": 0.24,
+    "check_only": false,
+    "implied_m": 0.6775,
+    "off_pct": -9.67
+   },
+   {
+    "what": "chair back",
+    "m": 0.76,
+    "front_m": -0.025,
+    "lean_deg": 0.24,
+    "check_only": false,
+    "implied_m": 0.76,
+    "off_pct": 0.0
+   },
+   {
+    "what": "chair seat",
+    "m": 0.46,
+    "front_m": 0.282,
+    "lean_deg": 0.24,
+    "check_only": false,
+    "implied_m": 0.4686,
+    "off_pct": 1.88
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1313,
+    "off_pct": -25.57
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1086.0,
+   "cv": 1150.0,
+   "R": [
+    [
+     0.9999909,
+     0.0,
+     -0.004266047
+    ],
+    [
+     -0.004266047,
+     0.0,
+     -0.9999909
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -1.484581,
+    1.131344
+   ]
+  },
+  "camera_height_m": 1.1313,
+  "camera_distance_m": 1.4846,
+  "ppi_at_center_eye": [
+   29.729,
+   29.729
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0443
+  }
+ },
+ "front": {
+  "picture": "artist-studio-front.png",
+  "box": [
+   1328,
+   1296,
+   844,
+   456
+  ]
+ },
+ "wall": {
+  "x_from": -0.884,
+  "x_to": 0.887,
+  "z_from": 0.896,
+  "z_to": 2.088
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "id": "living-sofa",
+ "name": {
+  "en": "Grey sofa",
+  "es": "Sof\u00e1 gris"
+ },
+ "kind": "living",
+ "picture": "living-sofa.jpg",
+ "small": "living-sofa-small.jpg",
+ "light": "living-sofa-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2688,
+  "H": 1512,
+  "f": 2150.4,
+  "cu": 1342.24535222842,
+  "cv": 701.7959015374121,
+  "R": [
+   [
+    1.0,
+    0.0,
+    -1.1445e-05
+   ],
+   [
+    -1.1445e-05,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -5.607366,
+   1.107102
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.1441,
+  "bottom_m": 1.0303,
+  "furniture_m": 0.8103
+ },
+ "over": {
+  "en": "the sofa",
+  "es": "el sof\u00e1"
+ },
+ "ceiling_m": 2.556,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.03,
+     "points": 226
+    },
+    {
+     "name": "ceiling",
+     "rms_px": 0.2,
+     "points": 1047
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lceil",
+     "rms_px": 0.38,
+     "points": 91
+    },
+    {
+     "name": "Rceil",
+     "rms_px": 0.13,
+     "points": 96
+    },
+    {
+     "name": "Lbase",
+     "rms_px": 0.11,
+     "points": 97
+    },
+    {
+     "name": "Rbase",
+     "rms_px": 0.12,
+     "points": 63
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1342.2,
+    701.8
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.001,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2150.4,
+  "f_share": 0.8,
+  "principal": [
+   1342.25,
+   701.8
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 1e-05,
+  "ruler": [
+   "ceiling, 8 ft",
+   "Eames ottoman, height"
+  ],
+  "refs": [
+   {
+    "what": "ceiling, 8 ft",
+    "m": 2.438,
+    "front_m": 0.0,
+    "level_spread": 0.0004,
+    "check_only": false,
+    "implied_m": 2.5558,
+    "off_pct": 4.83
+   },
+   {
+    "what": "Eames ottoman, height",
+    "m": 0.438,
+    "front_m": 1.717,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.4187,
+    "off_pct": -4.41
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1071,
+    "off_pct": -27.16
+   }
+  ],
+  "camera": {
+   "W": 2688,
+   "H": 1512,
+   "f": 2150.4,
+   "cu": 1342.24535222842,
+   "cv": 701.7959015374121,
+   "R": [
+    [
+     1.0,
+     0.0,
+     -1.1445e-05
+    ],
+    [
+     -1.1445e-05,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -5.607366,
+    1.107102
+   ]
+  },
+  "camera_height_m": 1.1071,
+  "camera_distance_m": 5.6074,
+  "ppi_at_center_eye": [
+   9.741,
+   9.741
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.1441
+  }
+ },
+ "wall": {
+  "x_from": -2.89,
+  "x_to": 2.896,
+  "z_from": 1.037,
+  "z_to": 2.476
+ }
+}

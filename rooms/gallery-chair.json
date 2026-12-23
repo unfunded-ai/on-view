@@ -1,0 +1,208 @@
+{
+ "id": "gallery-chair",
+ "name": {
+  "en": "Gallery with chair",
+  "es": "Galer\u00eda con silla"
+ },
+ "kind": "gallery",
+ "picture": "gallery-chair.jpg",
+ "small": "gallery-chair-small.jpg",
+ "light": "gallery-chair-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1072.089608505097,
+  "cv": 1669.8543461705744,
+  "R": [
+   [
+    1.0,
+    0.0,
+    -1.8017e-05
+   ],
+   [
+    -1.8017e-05,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.316957,
+   0.944842
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0186,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 2.855,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.03,
+     "points": 553
+    },
+    {
+     "name": "ceiling",
+     "rms_px": 0.03,
+     "points": 984
+    }
+   ],
+   "depth": [
+    {
+     "name": "Lfloor",
+     "rms_px": 0.11,
+     "points": 27
+    },
+    {
+     "name": "Rfloor",
+     "rms_px": 0.11,
+     "points": 29
+    },
+    {
+     "name": "Lceil",
+     "rms_px": 0.12,
+     "points": 36
+    },
+    {
+     "name": "Rceil",
+     "rms_px": 0.09,
+     "points": 36
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1072.1,
+    1669.9
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.002,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1072.09,
+   1669.85
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 7e-05,
+  "ruler": [
+   "Wishbone chair, height",
+   "Wishbone chair, seat (front right leg)",
+   "Wishbone chair, seat (front left leg)"
+  ],
+  "refs": [
+   {
+    "what": "Wishbone chair, height",
+    "m": 0.73,
+    "front_m": 0.319,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.75,
+    "off_pct": 2.74
+   },
+   {
+    "what": "Wishbone chair, seat (front right leg)",
+    "m": 0.45,
+    "front_m": 0.614,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.4412,
+    "off_pct": -1.94
+   },
+   {
+    "what": "Wishbone chair, seat (front left leg)",
+    "m": 0.45,
+    "front_m": 0.468,
+    "lean_deg": 0.0,
+    "check_only": false,
+    "implied_m": 0.45,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9448,
+    "off_pct": -37.84
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1072.089608505097,
+   "cv": 1669.8543461705744,
+   "R": [
+    [
+     1.0,
+     0.0,
+     -1.8017e-05
+    ],
+    [
+     -1.8017e-05,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.316957,
+    0.944842
+   ]
+  },
+  "camera_height_m": 0.9448,
+  "camera_distance_m": 2.317,
+  "ppi_at_center_eye": [
+   19.049,
+   19.049
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0186
+  }
+ },
+ "front": {
+  "picture": "gallery-chair-front.png",
+  "box": [
+   1375,
+   1839,
+   577,
+   483
+  ]
+ },
+ "wall": {
+  "x_from": -1.299,
+  "x_to": 1.336,
+  "z_from": 0.044,
+  "z_to": 2.775
+ }
+}

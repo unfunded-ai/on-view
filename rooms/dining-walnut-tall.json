@@ -1,0 +1,192 @@
+{
+ "id": "dining-walnut-tall",
+ "name": {
+  "en": "Walnut dining room",
+  "es": "Comedor de nogal"
+ },
+ "kind": "dining",
+ "picture": "dining-walnut-tall.jpg",
+ "small": "dining-walnut-tall-small.jpg",
+ "light": "dining-walnut-tall-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1086.0,
+  "cv": 1448.0,
+  "R": [
+   [
+    0.999995783,
+    0.0,
+    0.002904189
+   ],
+   [
+    0.002904189,
+    0.0,
+    -0.999995783
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -1.895431,
+   1.135458
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0022,
+  "bottom_m": 0.9591,
+  "furniture_m": 0.7591
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.19,
+     "points": 387
+    },
+    {
+     "name": "back",
+     "rms_px": 0.2,
+     "points": 499
+    },
+    {
+     "name": "skirt",
+     "rms_px": 0.61,
+     "points": 268
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.333,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1086.0,
+   1448.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.01057,
+  "ruler": [
+   "sideboard, top height",
+   "sideboard, width"
+  ],
+  "refs": [
+   {
+    "what": "sideboard, top height",
+    "m": 0.75,
+    "front_m": 0.148,
+    "lean_deg": -0.17,
+    "check_only": false,
+    "implied_m": 0.7521,
+    "off_pct": 0.28
+   },
+   {
+    "what": "sideboard, width",
+    "m": 2.0,
+    "front_m": 0.119,
+    "skew_m": 0.027,
+    "check_only": false,
+    "implied_m": 1.9944,
+    "off_pct": -0.28
+   },
+   {
+    "what": "skirting board top",
+    "m": 0.07,
+    "front_m": 0.0,
+    "level_spread": 0.00057,
+    "check_only": true,
+    "implied_m": 0.0663,
+    "off_pct": -5.29
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1355,
+    "off_pct": -25.3
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1086.0,
+   "cv": 1448.0,
+   "R": [
+    [
+     0.999995783,
+     0.0,
+     0.002904189
+    ],
+    [
+     0.002904189,
+     0.0,
+     -0.999995783
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -1.895431,
+    1.135458
+   ]
+  },
+  "camera_height_m": 1.1355,
+  "camera_distance_m": 1.8954,
+  "ppi_at_center_eye": [
+   23.285,
+   23.285
+  ],
+  "light": "right",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0022
+  }
+ },
+ "front": {
+  "picture": "dining-walnut-tall-front.png",
+  "box": [
+   242,
+   1629,
+   400,
+   190
+  ]
+ },
+ "wall": {
+  "x_from": -1.145,
+  "x_to": 1.145,
+  "z_from": 0.968,
+  "z_to": 2.36
+ }
+}

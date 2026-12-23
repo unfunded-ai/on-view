@@ -1,0 +1,207 @@
+{
+ "id": "penthouse-tall",
+ "name": {
+  "en": "Night penthouse",
+  "es": "Penthouse de noche"
+ },
+ "kind": "living",
+ "picture": "penthouse-tall.jpg",
+ "small": "penthouse-tall-small.jpg",
+ "light": "penthouse-tall-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 919.0057136231114,
+  "cv": 1464.213641408009,
+  "R": [
+   [
+    0.999999921,
+    0.0,
+    0.000397719
+   ],
+   [
+    0.000397719,
+    0.0,
+    -0.999999921
+   ],
+   [
+    0.0,
+    1.0,
+    -0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -1.888715,
+   1.131995
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.1241,
+  "bottom_m": 0.9127,
+  "furniture_m": 0.7127
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.4,
+     "points": 681
+    },
+    {
+     "name": "topfront",
+     "rms_px": 0.14,
+     "points": 399
+    },
+    {
+     "name": "casebottom",
+     "rms_px": 0.48,
+     "points": 522
+    }
+   ],
+   "depth": [
+    {
+     "name": "topL",
+     "rms_px": 0.13,
+     "points": 32
+    },
+    {
+     "name": "topR",
+     "rms_px": 0.18,
+     "points": 39
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    919.0,
+    1464.2
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.046,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   919.01,
+   1464.21
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00301,
+  "ruler": [
+   "sideboard, height 0.72 (left front leg)",
+   "sideboard, height 0.72 (right front leg)",
+   "sideboard, width 1.80"
+  ],
+  "refs": [
+   {
+    "what": "sideboard, height 0.72 (left front leg)",
+    "m": 0.72,
+    "front_m": 0.206,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.7204,
+    "off_pct": 0.06
+   },
+   {
+    "what": "sideboard, height 0.72 (right front leg)",
+    "m": 0.72,
+    "front_m": 0.198,
+    "lean_deg": -0.02,
+    "check_only": false,
+    "implied_m": 0.72,
+    "off_pct": 0.0
+   },
+   {
+    "what": "sideboard, width 1.80",
+    "m": 1.8,
+    "front_m": 0.18,
+    "skew_m": 0.011,
+    "check_only": false,
+    "implied_m": 1.782,
+    "off_pct": -1.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.132,
+    "off_pct": -25.53
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 919.0057136231114,
+   "cv": 1464.213641408009,
+   "R": [
+    [
+     0.999999921,
+     0.0,
+     0.000397719
+    ],
+    [
+     0.000397719,
+     0.0,
+     -0.999999921
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -1.888715,
+    1.131995
+   ]
+  },
+  "camera_height_m": 1.132,
+  "camera_distance_m": 1.8887,
+  "ppi_at_center_eye": [
+   23.368,
+   23.368
+  ],
+  "light": "right",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.1241
+  }
+ },
+ "front": {
+  "picture": "penthouse-tall-front.png",
+  "box": [
+   1558,
+   1550,
+   264,
+   334
+  ]
+ },
+ "wall": {
+  "x_from": -0.959,
+  "x_to": 1.109,
+  "z_from": 0.919,
+  "z_to": 2.36
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "id": "reading-nook",
+ "name": {
+  "en": "Reading nook",
+  "es": "Rinc\u00f3n de lectura"
+ },
+ "kind": "living",
+ "picture": "reading-nook.jpg",
+ "small": "reading-nook-small.jpg",
+ "light": "reading-nook-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1086.0,
+  "cv": 1730.0,
+  "R": [
+   [
+    0.999814064,
+    -0.017722456,
+    0.007599474
+   ],
+   [
+    0.007599474,
+    -6.7347e-05,
+    -0.999971121
+   ],
+   [
+    0.017722456,
+    0.999842943,
+    6.7347e-05
+   ]
+  ],
+  "C": [
+   0.0,
+   -1.655962,
+   0.785003
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0081,
+  "bottom_m": 1.1536,
+  "furniture_m": 0.9536
+ },
+ "over": {
+  "en": "the chair",
+  "es": "el sill\u00f3n"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.23,
+     "points": 395
+    },
+    {
+     "name": "skirt",
+     "rms_px": 0.08,
+     "points": 192
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    50081.2,
+    2475.1
+   ],
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 2.031,
+   "wall_up": 0.871,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1086.0,
+   1730.0
+  ],
+  "turn_deg": -1.015,
+  "tilt_deg": 0.004,
+  "floor_level_spread": 0.00122,
+  "ruler": [
+   "side table top",
+   "armchair arm"
+  ],
+  "refs": [
+   {
+    "what": "side table top",
+    "m": 0.55,
+    "front_m": 0.283,
+    "lean_deg": -0.43,
+    "check_only": false,
+    "implied_m": 0.5392,
+    "off_pct": -1.97
+   },
+   {
+    "what": "armchair arm",
+    "m": 0.6,
+    "front_m": 0.436,
+    "lean_deg": -0.44,
+    "check_only": false,
+    "implied_m": 0.6123,
+    "off_pct": 2.05
+   },
+   {
+    "what": "armchair back top",
+    "m": 0.83,
+    "front_m": 0.197,
+    "lean_deg": -0.44,
+    "check_only": true,
+    "implied_m": 0.9174,
+    "off_pct": 10.53
+   },
+   {
+    "what": "eye level",
+    "m": 1.1,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.785,
+    "off_pct": -28.64
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1086.0,
+   "cv": 1730.0,
+   "R": [
+    [
+     0.999814064,
+     -0.017722456,
+     0.007599474
+    ],
+    [
+     0.007599474,
+     -6.7347e-05,
+     -0.999971121
+    ],
+    [
+     0.017722456,
+     0.999842943,
+     6.7347e-05
+    ]
+   ],
+   "C": [
+    0.0,
+    -1.655962,
+    0.785003
+   ]
+  },
+  "camera_height_m": 0.785,
+  "camera_distance_m": 1.656,
+  "ppi_at_center_eye": [
+   26.645,
+   26.647
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0081
+  }
+ },
+ "wall": {
+  "x_from": -0.957,
+  "x_to": 1.034,
+  "z_from": 1.172,
+  "z_to": 2.36
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "id": "atelier",
+ "name": {
+  "en": "White-brick atelier",
+  "es": "Taller de ladrillo blanco"
+ },
+ "kind": "studio",
+ "picture": "atelier.jpg",
+ "small": "atelier-small.jpg",
+ "light": "atelier-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1492.7458341255372,
+  "cv": 1119.5624868732107,
+  "R": [
+   [
+    0.999995895,
+    0.0,
+    0.002865297
+   ],
+   [
+    0.002865297,
+    0.0,
+    -0.999995895
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.839532,
+   1.176352
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.58,
+ "hang": {
+  "x_m": -0.0714,
+  "center_m": 1.5
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.49,
+     "points": 286
+    },
+    {
+     "name": "mortar1",
+     "rms_px": 0.66,
+     "points": 556
+    },
+    {
+     "name": "mortar2",
+     "rms_px": 0.54,
+     "points": 527
+    },
+    {
+     "name": "mortar3",
+     "rms_px": 0.82,
+     "points": 524
+    },
+    {
+     "name": "tabletop",
+     "rms_px": 0.65,
+     "points": 124
+    }
+   ],
+   "depth": [
+    {
+     "name": "left wall floor",
+     "rms_px": 0.52,
+     "points": 108
+    },
+    {
+     "name": "table edge",
+     "rms_px": 1.24,
+     "points": 134
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1492.7,
+    1119.6
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.328,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1492.75,
+   1119.56
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.0018,
+  "ruler": [
+   "table top (back edge on the wall)",
+   "old chair seat",
+   "old chair back"
+  ],
+  "refs": [
+   {
+    "what": "table top (back edge on the wall)",
+    "m": 0.75,
+    "front_m": 0.0,
+    "level_spread": 0.02589,
+    "check_only": false,
+    "implied_m": 0.7269,
+    "off_pct": -3.07
+   },
+   {
+    "what": "old chair seat",
+    "m": 0.45,
+    "front_m": 0.695,
+    "lean_deg": -0.16,
+    "check_only": false,
+    "implied_m": 0.4735,
+    "off_pct": 5.23
+   },
+   {
+    "what": "old chair back",
+    "m": 0.88,
+    "front_m": 0.288,
+    "lean_deg": -0.16,
+    "check_only": false,
+    "implied_m": 0.88,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1764,
+    "off_pct": -22.61
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1492.7458341255372,
+   "cv": 1119.5624868732107,
+   "R": [
+    [
+     0.999995895,
+     0.0,
+     0.002865297
+    ],
+    [
+     0.002865297,
+     0.0,
+     -0.999995895
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.839532,
+    1.176352
+   ]
+  },
+  "camera_height_m": 1.1764,
+  "camera_distance_m": 3.8395,
+  "ppi_at_center_eye": [
+   15.327,
+   15.327
+  ],
+  "light": "left",
+  "wall_white": 0.58,
+  "hang": {
+   "x_m": -0.0714
+  }
+ },
+ "wall": {
+  "x_from": -1.71,
+  "x_to": 1.81,
+  "z_from": 0.98,
+  "z_to": 2.36
+ }
+}

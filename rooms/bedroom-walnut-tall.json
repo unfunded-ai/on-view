@@ -1,0 +1,178 @@
+{
+ "id": "bedroom-walnut-tall",
+ "name": {
+  "en": "Walnut bedroom",
+  "es": "Dormitorio de nogal"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-walnut-tall.jpg",
+ "small": "bedroom-walnut-tall-small.jpg",
+ "light": "bedroom-walnut-tall-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1086.0,
+  "cv": 1448.0,
+  "R": [
+   [
+    0.999999996,
+    0.0,
+    -9.2908e-05
+   ],
+   [
+    -9.2908e-05,
+    0.0,
+    -0.999999996
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.499004,
+   1.44083
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.0044,
+  "bottom_m": 1.0814,
+  "furniture_m": 0.8814
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.2,
+     "points": 82
+    },
+    {
+     "name": "headtop",
+     "rms_px": 0.08,
+     "points": 550
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.011,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1086.0,
+   1448.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00074,
+  "ruler": [
+   "left nightstand, top",
+   "right nightstand, top"
+  ],
+  "refs": [
+   {
+    "what": "left nightstand, top",
+    "m": 0.58,
+    "front_m": 0.137,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.5796,
+    "off_pct": -0.06
+   },
+   {
+    "what": "right nightstand, top",
+    "m": 0.58,
+    "front_m": 0.139,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.5804,
+    "off_pct": 0.06
+   },
+   {
+    "what": "headboard top (check)",
+    "m": 1.0,
+    "front_m": 0.08,
+    "level_spread": 0.00052,
+    "check_only": true,
+    "implied_m": 0.9023,
+    "off_pct": -9.77
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.4408,
+    "off_pct": -5.21
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1086.0,
+   "cv": 1448.0,
+   "R": [
+    [
+     0.999999996,
+     0.0,
+     -9.2908e-05
+    ],
+    [
+     -9.2908e-05,
+     0.0,
+     -0.999999996
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.499004,
+    1.44083
+   ]
+  },
+  "camera_height_m": 1.4408,
+  "camera_distance_m": 2.499,
+  "ppi_at_center_eye": [
+   17.661,
+   17.661
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.0044
+  }
+ },
+ "wall": {
+  "x_from": -1.522,
+  "x_to": 1.522,
+  "z_from": 1.091,
+  "z_to": 2.36
+ }
+}

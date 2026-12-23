@@ -1,0 +1,187 @@
+{
+ "id": "vinyl-loft",
+ "name": {
+  "en": "Vinyl loft",
+  "es": "Loft de vinilos"
+ },
+ "kind": "living",
+ "picture": "vinyl-loft.jpg",
+ "small": "vinyl-loft-small.jpg",
+ "light": "vinyl-loft-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 1086.0,
+  "cv": 1448.0,
+  "R": [
+   [
+    0.999886049,
+    0.014632652,
+    -0.003711334
+   ],
+   [
+    -0.003711334,
+    -2.7155e-05,
+    -0.999993113
+   ],
+   [
+    -0.014632652,
+    0.999892937,
+    2.7155e-05
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.076699,
+   0.927221
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.67,
+ "hang": {
+  "x_m": -0.0974,
+  "bottom_m": 1.0127,
+  "furniture_m": 0.9227
+ },
+ "over": {
+  "en": "the console",
+  "es": "la consola"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 2.15,
+     "points": 176
+    },
+    {
+     "name": "top",
+     "rms_px": 0.14,
+     "points": 195
+    },
+    {
+     "name": "botedge",
+     "rms_px": 0.25,
+     "points": 298
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    -58267.8,
+    1888.7
+   ],
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 1.677,
+   "wall_up": 0.425,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   1086.0,
+   1448.0
+  ],
+  "turn_deg": 0.838,
+  "tilt_deg": 0.002,
+  "floor_level_spread": 0.00363,
+  "ruler": [
+   "record console top 0.65 (low, on legs)",
+   "turntable width 0.45",
+   "hi-fi amplifier width 0.43"
+  ],
+  "refs": [
+   {
+    "what": "record console top 0.65 (low, on legs)",
+    "m": 0.65,
+    "front_m": 0.257,
+    "lean_deg": 0.21,
+    "check_only": false,
+    "implied_m": 0.65,
+    "off_pct": 0.0
+   },
+   {
+    "what": "turntable width 0.45",
+    "m": 0.45,
+    "front_m": 0.208,
+    "skew_m": -0.009,
+    "check_only": false,
+    "implied_m": 0.4536,
+    "off_pct": 0.81
+   },
+   {
+    "what": "hi-fi amplifier width 0.43",
+    "m": 0.43,
+    "front_m": -0.01,
+    "skew_m": -0.005,
+    "check_only": false,
+    "implied_m": 0.4114,
+    "off_pct": -4.32
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9272,
+    "off_pct": -39.0
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 1086.0,
+   "cv": 1448.0,
+   "R": [
+    [
+     0.999886049,
+     0.014632652,
+     -0.003711334
+    ],
+    [
+     -0.003711334,
+     -2.7155e-05,
+     -0.999993113
+    ],
+    [
+     -0.014632652,
+     0.999892937,
+     2.7155e-05
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.076699,
+    0.927221
+   ]
+  },
+  "camera_height_m": 0.9272,
+  "camera_distance_m": 2.0767,
+  "ppi_at_center_eye": [
+   21.248,
+   21.25
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.0974
+  }
+ },
+ "wall": {
+  "x_from": -0.82,
+  "x_to": 0.62,
+  "z_from": 1.0,
+  "z_to": 2.36
+ }
+}

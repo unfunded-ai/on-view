@@ -1,0 +1,198 @@
+{
+ "id": "entry-hall",
+ "name": {
+  "en": "Entry hall",
+  "es": "Recibidor"
+ },
+ "kind": "living",
+ "picture": "entry-hall.jpg",
+ "small": "entry-hall-small.jpg",
+ "light": "entry-hall-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    0.999999945,
+    0.0,
+    -0.000331565
+   ],
+   [
+    -0.000331565,
+    0.0,
+    -0.999999945
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.36796,
+   0.964836
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.007,
+  "bottom_m": 0.8306,
+  "furniture_m": 0.6306
+ },
+ "over": {
+  "en": "the console",
+  "es": "la consola"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.29,
+     "points": 763
+    },
+    {
+     "name": "skirt",
+     "rms_px": 0.3,
+     "points": 703
+    },
+    {
+     "name": "tableback",
+     "rms_px": 0.37,
+     "points": 655
+    },
+    {
+     "name": "tablefront",
+     "rms_px": 0.7,
+     "points": 934
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.038,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00191,
+  "ruler": [
+   "console, top height",
+   "console, width",
+   "skirting board top"
+  ],
+  "refs": [
+   {
+    "what": "console, top height",
+    "m": 0.6,
+    "front_m": 0.288,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.5624,
+    "off_pct": -6.27
+   },
+   {
+    "what": "console, width",
+    "m": 1.8,
+    "front_m": 0.51,
+    "skew_m": 0.005,
+    "check_only": false,
+    "implied_m": 1.8282,
+    "off_pct": 1.57
+   },
+   {
+    "what": "skirting board top",
+    "m": 0.09,
+    "front_m": 0.0,
+    "level_spread": 0.00168,
+    "check_only": false,
+    "implied_m": 0.09,
+    "off_pct": 0.0
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9648,
+    "off_pct": -36.52
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     0.999999945,
+     0.0,
+     -0.000331565
+    ],
+    [
+     -0.000331565,
+     0.0,
+     -0.999999945
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.36796,
+    0.964836
+   ]
+  },
+  "camera_height_m": 0.9648,
+  "camera_distance_m": 2.368,
+  "ppi_at_center_eye": [
+   24.851,
+   24.851
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.007
+  }
+ },
+ "front": {
+  "picture": "entry-hall-front.png",
+  "box": [
+   602,
+   1121,
+   385,
+   276
+  ]
+ },
+ "wall": {
+  "x_from": -1.247,
+  "x_to": 1.44,
+  "z_from": 0.837,
+  "z_to": 2.045
+ }
+}

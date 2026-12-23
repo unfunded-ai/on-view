@@ -1,0 +1,207 @@
+{
+ "id": "midnight-lounge",
+ "name": {
+  "en": "Midnight lounge",
+  "es": "Sala de medianoche"
+ },
+ "kind": "living",
+ "picture": "midnight-lounge.jpg",
+ "small": "midnight-lounge-small.jpg",
+ "light": "midnight-lounge-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1432.314315649381,
+  "cv": 1148.1840525196553,
+  "R": [
+   [
+    0.999999862,
+    0.0,
+    0.000526209
+   ],
+   [
+    0.000526209,
+    0.0,
+    -0.999999862
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.826027,
+   1.041821
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.72,
+ "hang": {
+  "x_m": 0.0376,
+  "bottom_m": 0.9153,
+  "furniture_m": 0.6953
+ },
+ "over": {
+  "en": "the sofa",
+  "es": "el sof\u00e1"
+ },
+ "ceiling_m": 2.812,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.2,
+     "points": 129
+    },
+    {
+     "name": "ceiling",
+     "rms_px": 0.23,
+     "points": 749
+    },
+    {
+     "name": "backtop",
+     "rms_px": 0.63,
+     "points": 84
+    }
+   ],
+   "depth": [
+    {
+     "name": "trackR",
+     "rms_px": 0.21,
+     "points": 146
+    },
+    {
+     "name": "coveR",
+     "rms_px": 0.09,
+     "points": 54
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1432.3,
+    1148.2
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.06,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1432.31,
+   1148.18
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00235,
+  "ruler": [
+   "sofa arm, height 0.60 (left)",
+   "sofa arm, height 0.60 (right)",
+   "turntable, width 0.45"
+  ],
+  "refs": [
+   {
+    "what": "sofa arm, height 0.60 (left)",
+    "m": 0.6,
+    "front_m": 0.877,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.6045,
+    "off_pct": 0.75
+   },
+   {
+    "what": "sofa arm, height 0.60 (right)",
+    "m": 0.6,
+    "front_m": 0.877,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.5948,
+    "off_pct": -0.87
+   },
+   {
+    "what": "turntable, width 0.45",
+    "m": 0.45,
+    "front_m": -0.25,
+    "skew_m": 0.004,
+    "check_only": false,
+    "implied_m": 0.45,
+    "off_pct": 0.0
+   },
+   {
+    "what": "ceiling cove, 2.70 (check)",
+    "m": 2.7,
+    "front_m": 0.0,
+    "level_spread": 0.00047,
+    "check_only": true,
+    "implied_m": 2.8105,
+    "off_pct": 4.09
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0418,
+    "off_pct": -31.46
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1432.314315649381,
+   "cv": 1148.1840525196553,
+   "R": [
+    [
+     0.999999862,
+     0.0,
+     0.000526209
+    ],
+    [
+     0.000526209,
+     0.0,
+     -0.999999862
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.826027,
+    1.041821
+   ]
+  },
+  "camera_height_m": 1.0418,
+  "camera_distance_m": 3.826,
+  "ppi_at_center_eye": [
+   15.381,
+   15.381
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0376
+  }
+ },
+ "wall": {
+  "x_from": -1.619,
+  "x_to": 1.697,
+  "z_from": 0.921,
+  "z_to": 2.732
+ }
+}

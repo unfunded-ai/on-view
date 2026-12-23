@@ -1,0 +1,177 @@
+{
+ "id": "bedroom-cosy",
+ "name": {
+  "en": "Cosy bedroom",
+  "es": "Dormitorio acogedor"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-cosy.jpg",
+ "small": "bedroom-cosy-small.jpg",
+ "light": "bedroom-cosy-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 940.0,
+  "R": [
+   [
+    0.999999994,
+    0.0,
+    0.000109519
+   ],
+   [
+    0.000109519,
+    0.0,
+    -0.999999994
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.72374,
+   1.421054
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0024,
+  "bottom_m": 1.1049,
+  "furniture_m": 0.9049
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.01,
+     "points": 25
+    },
+    {
+     "name": "headtop",
+     "rms_px": 0.27,
+     "points": 798
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.013,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   940.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.0001,
+  "ruler": [
+   "left nightstand, top (back leg)"
+  ],
+  "refs": [
+   {
+    "what": "left nightstand, top (back leg)",
+    "m": 0.58,
+    "front_m": 0.025,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.58,
+    "off_pct": 0.0
+   },
+   {
+    "what": "headboard top (check)",
+    "m": 1.0,
+    "front_m": 0.08,
+    "level_spread": 0.00041,
+    "check_only": true,
+    "implied_m": 0.9186,
+    "off_pct": -8.14
+   },
+   {
+    "what": "headboard width, king (check)",
+    "m": 2.0,
+    "front_m": 0.093,
+    "skew_m": 0.001,
+    "check_only": true,
+    "implied_m": 2.0228,
+    "off_pct": 1.14
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.4211,
+    "off_pct": -6.51
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 940.0,
+   "R": [
+    [
+     0.999999994,
+     0.0,
+     0.000109519
+    ],
+    [
+     0.000109519,
+     0.0,
+     -0.999999994
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.72374,
+    1.421054
+   ]
+  },
+  "camera_height_m": 1.4211,
+  "camera_distance_m": 2.7237,
+  "ppi_at_center_eye": [
+   21.605,
+   21.605
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0024
+  }
+ },
+ "wall": {
+  "x_from": -1.662,
+  "x_to": 1.662,
+  "z_from": 1.113,
+  "z_to": 2.36
+ }
+}

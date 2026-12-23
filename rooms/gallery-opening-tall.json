@@ -1,0 +1,204 @@
+{
+ "id": "gallery-opening-tall",
+ "name": {
+  "en": "Gallery opening",
+  "es": "Inauguraci\u00f3n"
+ },
+ "kind": "gallery",
+ "picture": "gallery-opening-tall.jpg",
+ "small": "gallery-opening-tall-small.jpg",
+ "light": "gallery-opening-tall-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2172,
+  "H": 2896,
+  "f": 1737.6000000000001,
+  "cu": 926.3717866409411,
+  "cv": 1541.375131752765,
+  "R": [
+   [
+    0.999999904,
+    0.0,
+    0.000439121
+   ],
+   [
+    0.000439121,
+    0.0,
+    -0.999999904
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.286336,
+   0.967135
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0146,
+  "center_m": 1.45
+ },
+ "over": null,
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.15,
+     "points": 447
+    }
+   ],
+   "depth": [
+    {
+     "name": "s0",
+     "rms_px": 0.27,
+     "points": 89
+    },
+    {
+     "name": "s1",
+     "rms_px": 0.28,
+     "points": 147
+    },
+    {
+     "name": "s2",
+     "rms_px": 0.2,
+     "points": 96
+    },
+    {
+     "name": "s3",
+     "rms_px": 0.19,
+     "points": 113
+    },
+    {
+     "name": "s4",
+     "rms_px": 0.14,
+     "points": 69
+    },
+    {
+     "name": "s5",
+     "rms_px": 0.16,
+     "points": 67
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    926.4,
+    1541.4
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.05,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1737.6,
+  "f_share": 0.8,
+  "principal": [
+   926.37,
+   1541.38
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00127,
+  "ruler": [
+   "man, standing",
+   "short-haired woman, standing",
+   "woman in coat, standing"
+  ],
+  "refs": [
+   {
+    "what": "man, standing",
+    "m": 1.78,
+    "front_m": 0.459,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 1.78,
+    "off_pct": 0.0
+   },
+   {
+    "what": "short-haired woman, standing",
+    "m": 1.65,
+    "front_m": 0.503,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 1.6373,
+    "off_pct": -0.77
+   },
+   {
+    "what": "woman in coat, standing",
+    "m": 1.65,
+    "front_m": 0.456,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 1.764,
+    "off_pct": 6.91
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9671,
+    "off_pct": -36.37
+   }
+  ],
+  "camera": {
+   "W": 2172,
+   "H": 2896,
+   "f": 1737.6000000000001,
+   "cu": 926.3717866409411,
+   "cv": 1541.375131752765,
+   "R": [
+    [
+     0.999999904,
+     0.0,
+     0.000439121
+    ],
+    [
+     0.000439121,
+     0.0,
+     -0.999999904
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.286336,
+    0.967135
+   ]
+  },
+  "camera_height_m": 0.9671,
+  "camera_distance_m": 2.2863,
+  "ppi_at_center_eye": [
+   19.304,
+   19.304
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0146
+  }
+ },
+ "wall": {
+  "x_from": -0.4,
+  "x_to": 0.43,
+  "z_from": 0.33,
+  "z_to": 2.36
+ }
+}

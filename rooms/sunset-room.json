@@ -1,0 +1,198 @@
+{
+ "id": "sunset-room",
+ "name": {
+  "en": "Sunset listening room",
+  "es": "Sala al atardecer"
+ },
+ "kind": "living",
+ "picture": "sunset-room.jpg",
+ "small": "sunset-room-small.jpg",
+ "light": "sunset-room-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 990.0,
+  "R": [
+   [
+    0.999993228,
+    0.0,
+    -0.003680134
+   ],
+   [
+    -0.003680134,
+    0.0,
+    -0.999993228
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.176793,
+   1.107687
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.25,
+ "hang": {
+  "x_m": 0.5223,
+  "bottom_m": 0.9062,
+  "furniture_m": 0.6862
+ },
+ "over": {
+  "en": "the sofa",
+  "es": "el sof\u00e1"
+ },
+ "ceiling_m": 2.327,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.27,
+     "points": 188
+    },
+    {
+     "name": "ceiling",
+     "rms_px": 0.24,
+     "points": 549
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.422,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   990.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00638,
+  "ruler": [
+   "record console, height 0.63",
+   "sofa arm, height 0.62",
+   "stereo receiver, width 0.48"
+  ],
+  "refs": [
+   {
+    "what": "record console, height 0.63",
+    "m": 0.63,
+    "front_m": 0.335,
+    "lean_deg": 0.21,
+    "check_only": false,
+    "implied_m": 0.6128,
+    "off_pct": -2.73
+   },
+   {
+    "what": "sofa arm, height 0.62",
+    "m": 0.62,
+    "front_m": 0.616,
+    "lean_deg": 0.21,
+    "check_only": false,
+    "implied_m": 0.62,
+    "off_pct": 0.0
+   },
+   {
+    "what": "stereo receiver, width 0.48",
+    "m": 0.48,
+    "front_m": 0.337,
+    "skew_m": -0.011,
+    "check_only": false,
+    "implied_m": 0.48,
+    "off_pct": 0.0
+   },
+   {
+    "what": "ceiling over the cove, 2.44 (check)",
+    "m": 2.44,
+    "front_m": 0.0,
+    "level_spread": 0.00114,
+    "check_only": true,
+    "implied_m": 2.3214,
+    "off_pct": -4.86
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1077,
+    "off_pct": -27.13
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 990.0,
+   "R": [
+    [
+     0.999993228,
+     0.0,
+     -0.003680134
+    ],
+    [
+     -0.003680134,
+     0.0,
+     -0.999993228
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.176793,
+    1.107687
+   ]
+  },
+  "camera_height_m": 1.1077,
+  "camera_distance_m": 3.1768,
+  "ppi_at_center_eye": [
+   18.524,
+   18.524
+  ],
+  "light": "right",
+  "wall_white": 0.55,
+  "hang": {
+   "x_m": 0.5223
+  }
+ },
+ "tint": false,
+ "front": {
+  "picture": "sunset-room-front.png",
+  "box": [
+   878,
+   853,
+   1788,
+   450
+  ]
+ },
+ "wall": {
+  "x_from": -0.51,
+  "x_to": 1.41,
+  "z_from": 0.78,
+  "z_to": 2.23
+ }
+}

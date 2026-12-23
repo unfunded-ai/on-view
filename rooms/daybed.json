@@ -1,0 +1,181 @@
+{
+ "id": "daybed",
+ "name": {
+  "en": "Daybed",
+  "es": "Div\u00e1n"
+ },
+ "kind": "living",
+ "picture": "daybed.jpg",
+ "small": "daybed-small.jpg",
+ "light": "daybed-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2896,
+  "H": 2172,
+  "f": 2316.8,
+  "cu": 1448.0,
+  "cv": 1086.0,
+  "R": [
+   [
+    0.999898342,
+    -0.013857999,
+    0.003355735
+   ],
+   [
+    0.003355735,
+    -2.3253e-05,
+    -0.999994369
+   ],
+   [
+    0.013857999,
+    0.999903973,
+    2.3253e-05
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.462505,
+   0.803986
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.143,
+  "bottom_m": 0.7791,
+  "furniture_m": 0.6991
+ },
+ "over": {
+  "en": "the daybed",
+  "es": "el div\u00e1n"
+ },
+ "ceiling_m": 2.44,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 1.17,
+     "points": 682
+    },
+    {
+     "name": "frame",
+     "rms_px": 0.2,
+     "points": 594
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": [
+    85013.2,
+    1647.0
+   ],
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 1.588,
+   "wall_up": 0.385,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 2316.8,
+  "f_share": 0.8,
+  "principal": [
+   1448.0,
+   1086.0
+  ],
+  "turn_deg": -0.794,
+  "tilt_deg": 0.001,
+  "floor_level_spread": 0.00361,
+  "ruler": [
+   "daybed seat height (front left leg)",
+   "daybed mattress length, twin"
+  ],
+  "refs": [
+   {
+    "what": "daybed seat height (front left leg)",
+    "m": 0.43,
+    "front_m": 0.371,
+    "lean_deg": -0.19,
+    "check_only": false,
+    "implied_m": 0.4295,
+    "off_pct": -0.11
+   },
+   {
+    "what": "daybed mattress length, twin",
+    "m": 1.95,
+    "front_m": 0.513,
+    "skew_m": 0.007,
+    "check_only": false,
+    "implied_m": 1.9521,
+    "off_pct": 0.11
+   },
+   {
+    "what": "side table, height",
+    "m": 0.55,
+    "front_m": 0.19,
+    "lean_deg": -0.19,
+    "check_only": true,
+    "implied_m": 0.4738,
+    "off_pct": -13.86
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.804,
+    "off_pct": -47.11
+   }
+  ],
+  "camera": {
+   "W": 2896,
+   "H": 2172,
+   "f": 2316.8,
+   "cu": 1448.0,
+   "cv": 1086.0,
+   "R": [
+    [
+     0.999898342,
+     -0.013857999,
+     0.003355735
+    ],
+    [
+     0.003355735,
+     -2.3253e-05,
+     -0.999994369
+    ],
+    [
+     0.013857999,
+     0.999903973,
+     2.3253e-05
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.462505,
+    0.803986
+   ]
+  },
+  "camera_height_m": 0.804,
+  "camera_distance_m": 2.4625,
+  "ppi_at_center_eye": [
+   23.893,
+   23.895
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.143
+  }
+ },
+ "wall": {
+  "x_from": -1.452,
+  "x_to": 1.547,
+  "z_from": 0.79,
+  "z_to": 1.913
+ }
+}

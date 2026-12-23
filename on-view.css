@@ -1,0 +1,422 @@
+/* On View · Unfunded. The same calm, Apple-like look as Squared (this file starts as a copy of squared.css), plus On View's own parts at the end. The main button of a screen is black, the rest are grey; burgundy lives only in the logo. */
+:root{--ink:#0B0B0F;--accent:#E8402F;--go:#0B0B0F;--bad:#E8402F;--badtext:#C2331F;--grey:#E8E8ED;--line:#D2D2D7;--soft:#515154;--mute:#86868B;--bg:#F5F5F7;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:104px}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.35 var(--font);-webkit-font-smoothing:antialiased;padding:0 0 env(safe-area-inset-bottom);min-height:100vh}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+input,select{font:400 17px/1.25 var(--font);color:var(--ink)}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid #0B0B0F;outline-offset:3px}
+
+/* The header stays put, solid, and starts below the phone's clock and battery. Nothing slides under the clock, so the phone never blurs the top. */
+.top{position:sticky;top:0;z-index:10;background:var(--bg);max-width:1160px;margin:0 auto;padding:calc(18px + var(--top, env(safe-area-inset-top))) 40px 12px;display:flex;align-items:center;justify-content:space-between}
+.logo{height:35px;display:block}
+.home{position:relative;display:block;border-radius:4px}   /* the logo is a button: it goes to the first screen */
+.home::after{content:"";position:absolute;inset:-7px 0}   /* room for a finger, without moving the logo */
+.top-buttons{display:flex;align-items:center;gap:12px}
+/* the same language switch as in the header of unfunded.ai */
+.lang-sw{display:flex;padding:3px;border-radius:999px;background:#E6E6EA;line-height:1}
+.lang-sw button{position:relative;padding:8px 12px;border-radius:999px;font:700 13px/1 var(--font);letter-spacing:.04em;color:#6E6E73}
+.lang-sw button::after{content:"";position:absolute;inset:-8px 0}
+.lang-sw button[aria-pressed="true"]{background:var(--ink);color:#fff}
+@media (hover:hover){.lang-sw button[aria-pressed="false"]:hover{color:var(--ink)}}
+.round{width:44px;height:44px;border-radius:50%;background:var(--grey);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:17px;color:var(--ink)}
+#app{max-width:1160px;margin:0 auto;padding:10px 40px 96px}
+
+.big{font:700 40px/1.08 var(--font);letter-spacing:-.028em;text-wrap:balance}
+.sub{font-size:19px;line-height:1.45;color:var(--soft);margin-top:14px;max-width:560px;text-wrap:pretty}
+.tip{font-size:17px;line-height:1.45;color:var(--soft);margin-top:14px;max-width:560px;text-wrap:pretty}
+.tip b{font-weight:600;color:var(--ink)}
+.small{font-size:15px;line-height:1.45;color:var(--soft);text-wrap:pretty}
+.label{font:500 15px/1.3 var(--font);color:var(--soft)}
+.card{background:white;border-radius:20px;padding:22px}
+
+.btn{width:100%;min-height:50px;border-radius:25px;font:600 17px/1.2 var(--font);background:var(--grey);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 20px;text-align:center}
+.btn.go{background:var(--go);color:#fff}
+.btn:disabled,.btn[aria-disabled="true"]{opacity:.45;cursor:default}
+.chip{min-height:44px;border-radius:22px;background:var(--grey);font:500 15px/1.1 var(--font);padding:0 16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.chip:disabled{opacity:.4;cursor:default}
+/* a word in a sentence that is a button: Undo, and Swap on a computer */
+.textbtn{font:inherit;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:11px 0;margin:-11px 0;border-radius:8px}
+@media (hover:hover){.textbtn:hover{opacity:.65}}
+.msg .textbtn{margin:-11px 0}
+@media (hover:hover){.btn:hover:not(:disabled):not([aria-disabled="true"]),.chip:hover:not(:disabled),.round:hover{background:#DCDCE1}.btn.go:hover:not(:disabled):not([aria-disabled="true"]){background:#2E2E35}}
+
+/* ---------- start ---------- */
+.start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding-top:44px}
+.start-act{display:grid;gap:14px;margin-top:34px;max-width:340px}
+.drop{background:white;border-radius:28px;padding:28px;display:grid;gap:18px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.pair figure{display:grid;gap:10px;justify-items:center}
+.pair .ph{width:100%;aspect-ratio:1/1;border-radius:14px;background:var(--bg);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pair img{display:block;max-width:80%;max-height:80%;box-shadow:0 8px 22px rgba(0,0,0,.14)}
+.pair figcaption{font:500 15px/1.2 var(--font);color:var(--soft)}
+.over .drop{box-shadow:0 0 0 3px var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:64px;border-top:1px solid var(--line);padding-top:28px}
+.steps b{display:block;font:600 17px/1.3 var(--font);letter-spacing:-.01em}
+.steps span{display:block;margin-top:6px;font-size:15px;line-height:1.45;color:var(--soft)}
+
+/* ---------- working ---------- */
+.work{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;align-items:start;padding-top:10px}
+.stage-col{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;min-width:0}
+.stage-panel{background:var(--grey);border-radius:28px;padding:24px;display:flex;align-items:center;justify-content:center;min-height:320px}
+.stage{position:relative;touch-action:none;user-select:none;-webkit-user-select:none;line-height:0}
+.stage canvas.photo{display:block;border-radius:4px}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.dot{position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:grab;touch-action:none}
+.dot::after{content:"";width:22px;height:22px;border-radius:50%;background:white;box-shadow:0 0 0 2px var(--ink),0 2px 8px rgba(0,0,0,.35)}
+.dot.on::after,.dot:focus-visible::after{box-shadow:0 0 0 3px var(--accent),0 2px 8px rgba(0,0,0,.35)}
+.dot:focus-visible{outline:none}
+.dot.on{cursor:grabbing}
+.loupe{position:absolute;width:132px;height:132px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px white,0 8px 24px rgba(0,0,0,.35);pointer-events:none;z-index:3;background:#000}
+.loupe canvas{display:block;width:132px;height:132px}
+.hint{font-size:16px;line-height:1.45;color:var(--soft);text-wrap:pretty}
+.hint.warn{color:var(--ink)}
+.tone{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tone .chip{padding:0 16px;flex:0 0 auto}
+.chip[aria-pressed="true"],.chip[aria-pressed="true"]:hover:not(:disabled){background:white;font-weight:600;box-shadow:inset 0 0 0 1px var(--ink)}   /* a button that is on: white, with a fine black line round it, one pixel */
+/* True color is a switch: the knob on the right and the track black when it is on. Turn shows a small arrow going round */
+.switch{flex:none;position:relative;width:38px;height:22px;border-radius:11px;background:#B2B2BA}
+.switch::after{content:"";position:absolute;left:2px;top:2px;width:18px;height:18px;border-radius:50%;background:white;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+[aria-checked="true"]>.switch{background:var(--ink)}
+[aria-checked="true"]>.switch::after{transform:translateX(16px)}
+.round-arrow{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tone .light{flex:1 1 170px;min-width:0;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 4px}
+.sun{flex:0 0 auto;width:22px;height:22px;fill:var(--ink);stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.sun.dim{opacity:.55}
+.tone input[type=range]{flex:1 1 auto;min-width:0;height:44px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+.tone input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:var(--line)}
+.tone input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--line)}
+.tone input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;margin-top:-11px;border-radius:50%;background:white;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 2px 6px rgba(0,0,0,.25)}
+.tone input[type=range]::-moz-range-thumb{width:26px;height:26px;border:0;border-radius:50%;background:white;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 2px 6px rgba(0,0,0,.25)}
+.tone input[type=range]:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:8px}
+.tone input[type=range]:disabled{opacity:.4;cursor:default}
+/* the line under the switch: always there, so nothing moves when the switch goes on or off */
+.tone-msg{flex:1 0 100%;font-size:15px;line-height:1.45;min-height:22px;color:var(--soft);text-wrap:pretty}
+.tone-msg button{font:inherit;color:inherit;text-align:left;padding:0;display:block}
+.tone-msg br{display:none}
+.tone-msg u{white-space:nowrap;font-weight:600;color:var(--ink);text-underline-offset:3px}
+.stage.picking{cursor:crosshair}
+.stage.picking .dot{pointer-events:none;opacity:.35;cursor:inherit}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tools .chip{padding:0 8px}
+.strip{display:flex;gap:10px;overflow-x:auto;padding:4px 0 6px;scrollbar-width:thin}
+.thumb{flex:none;position:relative;width:64px;height:64px;border-radius:12px;background:white;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb[aria-current="true"]::after{content:"";position:absolute;inset:0;border-radius:12px;box-shadow:inset 0 0 0 2px var(--ink)}   /* two pixels: one was too faint on a phone */
+.thumb .flag{position:absolute;right:5px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--bad);box-shadow:0 0 0 2px white}
+.thumb.add{background:var(--grey);font:400 28px/1 var(--font);color:var(--ink)}
+.thumb.wait{background:var(--grey)}
+.strip-note{font-size:15px;color:var(--soft)}
+.strip-note:empty{display:none}
+
+.side{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0;position:sticky;top:84px}
+.result{background:white;border-radius:20px;padding:14px 18px 16px;display:grid;gap:10px}
+.result-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dims{text-align:center}
+.result-box{background:var(--bg);border-radius:12px;height:clamp(140px,17vh,290px);display:flex;align-items:center;justify-content:center;padding:14px;overflow:hidden}
+.result-box canvas{display:block;max-width:100%;max-height:100%;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.fields{display:grid;gap:10px}
+.size{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.size label{display:grid;gap:7px;min-width:0}
+.size label>span{font:500 14px/1.3 var(--font);color:var(--soft)}
+.field{height:48px;width:100%;border:0;border-radius:12px;background:white;padding:0 14px;outline:none;-webkit-appearance:none;appearance:none}
+.field:focus{box-shadow:0 0 0 2px #0B0B0F8C}
+.field[aria-invalid="true"]{box-shadow:0 0 0 2px var(--bad)}
+select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2386868B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:12px 8px;padding-right:36px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--grey);border-radius:12px;padding:3px;gap:2px}
+.seg button{min-height:44px;border-radius:9px;font:500 15px/1.1 var(--font);color:var(--soft)}
+.seg button[aria-pressed="true"]{background:white;color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.save{display:grid;gap:10px}
+.save .btn{min-height:44px;border-radius:22px;font-size:15px}   /* the same height as every other button on the working screen */
+.save.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.msg{font-size:15px;line-height:1.45;color:var(--soft);min-height:22px;text-wrap:pretty}
+.msg.warn{color:var(--ink)}
+.msg.bad{color:var(--badtext)}
+/* while a picture is being made, nothing under it can be changed */
+.busy .tools .chip,.busy .tone .chip,.busy .tone-msg button,.busy .tone input,.busy [data-act="turn"],.busy .thumb,.busy .seg button{opacity:.45;pointer-events:none}
+.busy .dot{pointer-events:none}
+.swap{margin-top:8px}
+/* on a computer the size message keeps room for three lines, so Save does not jump */
+@media (min-width:981px){#sizemsg{min-height:66px}}
+.fields{scroll-margin-top:-10px}
+
+/* ---------- the Help sheet ---------- */
+#sheet-wrap{position:fixed;inset:0;background:#0B0B0F59;display:flex;align-items:flex-end;justify-content:center;z-index:20}
+.sheet{background:var(--bg);width:100%;max-width:600px;height:88vh;height:88dvh;overflow:auto;overscroll-behavior:contain;border-radius:22px 22px 0 0;padding:0 20px calc(28px + env(safe-area-inset-bottom))}   /* one height, so it does not jump while someone searches */
+.sheet-top{position:sticky;top:0;z-index:2;background:var(--bg);padding:20px 0 14px;display:grid;gap:14px}
+.find{position:relative}
+.find input{width:100%;height:44px;border:0;border-radius:12px;background:var(--grey);padding:0 44px 0 40px;outline:none;-webkit-appearance:none;appearance:none}
+.find input::placeholder{color:#6E6E73}
+.find input::-webkit-search-cancel-button{display:none}
+.find input:focus{box-shadow:inset 0 0 0 1px var(--ink)}
+.find svg{fill:none;stroke:#6E6E73;stroke-width:1.8;stroke-linecap:round}
+.find>svg{position:absolute;left:12px;top:12px;width:20px;height:20px;pointer-events:none}
+.find-x{position:absolute;right:0;top:0;width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.find-x svg{width:20px;height:20px}
+.sheet h3{font:600 15px/1.3 var(--font);color:var(--soft);margin:14px 0 10px}
+.sheet section:first-child h3{margin-top:4px}
+.sheet section+section h3{margin-top:28px}
+.none{font-size:16px;line-height:1.5;color:var(--soft);padding:10px 0 6px}
+.help-foot{display:flex;justify-content:space-between;gap:16px;margin-top:24px;font-size:15px}
+.help-foot .textbtn{margin:0}
+.credit{font-size:14px;line-height:1.45;color:#6E6E73}
+.credit a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;padding:13px 4px;margin:0 -4px}
+.sheet .credit{margin:0 0 20px}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sheet-head h2{font:700 24px/1.2 var(--font);letter-spacing:-.02em}
+.qa{background:white;border-radius:16px;padding:0 18px}
+.qa details+details{border-top:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;padding:16px 26px 16px 0;font:600 17px/1.3 var(--font);position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";position:absolute;right:4px;top:50%;width:8px;height:8px;border:solid var(--mute);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg)}
+.qa details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.ans{padding:0 0 16px;display:grid;gap:10px;font-size:16px;line-height:1.5;color:var(--soft)}
+.ans ol{padding-left:22px;display:grid;gap:6px}
+@media (min-width:700px){#sheet-wrap{align-items:center}.sheet{border-radius:22px;height:min(760px,86vh)}}
+
+/* ---------- tablet and phone: one column, designed for the phone ---------- */
+@media (max-width:980px){
+ .top{padding:calc(18px + max(16px, var(--top, env(safe-area-inset-top)))) 24px 14px}   /* never right under the top edge or the clock */
+ #app{padding:6px 24px 80px}
+ .start{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:20px}
+ .work{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:8px}
+ .side{position:static}
+ .steps{margin-top:44px}
+ .result-box{height:240px}
+ /* one column: the color buttons sit under the finished picture, True color and Turn side by side and equally wide */
+ .result .tone{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:440px;margin:4px auto 0}
+ .result .tone .chip{width:100%;padding:0 10px}
+ .result .tone .light,.result .tone .tone-msg{grid-column:1/-1}
+ .result .tone .light{padding:0 2px}
+ .tone-msg,.tone-msg button{min-height:44px}
+ .tone-msg br{display:inline}
+ /* Save sits in the same card, right under the picture and its buttons, in the same two columns. Nothing is fixed to the bottom of the screen */
+ .result .savef{width:100%;max-width:440px;margin:4px auto 0;gap:8px}
+ .result .save .btn{padding:0 4px}
+ .result .save .btn:not(.go){font-weight:500}
+ .result .save .btn:only-child{grid-column:1/-1;justify-self:center;width:auto;min-width:calc(50% - 5px);padding:0 18px}   /* one button: as wide as the others in the card, in the middle */
+ .result .savef .msg{font-size:13px;line-height:1.35;text-align:center;text-wrap:balance;min-height:18px}
+}
+/* one column, while a size is typed: room below, so the size boxes can come up right under the header */
+@media (max-width:980px){
+ #app.typing:has(.work){padding-bottom:78vh}
+}
+@media (max-width:600px){
+ .top{padding-left:20px;padding-right:20px}
+ #app{padding:4px 20px 72px}
+ .big{font-size:32px}
+ .sub{font-size:17px}
+ .tip{font-size:16px;margin-top:12px}
+ .start-act{max-width:none;margin-top:26px}
+ .drop{padding:18px;border-radius:24px}
+ .steps{display:none}   /* on a phone the first screen ends with the two pictures */
+ .stage-panel{padding:12px;border-radius:22px;min-height:240px}
+ .result-box{height:220px}
+ .hint{min-height:46px}
+}
+/* a short window on a computer: everything a little tighter, so Save stays in view */
+@media (min-width:981px) and (max-height:780px){.work{padding-top:4px}.side{gap:12px}.result-box{height:110px}}
+@media (prefers-reduced-motion:no-preference){.btn,.chip,.round,.switch{transition:background .15s}.switch::after{transition:transform .15s}}
+/* narrow phones: logo, language and Help still fit on one line */
+@media (max-width:389px){.logo{height:30px}.result .tone .chip{padding:0 6px;gap:7px}.switch{width:34px;height:20px}.switch::after{width:16px;height:16px}[aria-checked="true"]>.switch::after{transform:translateX(14px)}.top-buttons{gap:8px}.lang-sw button{padding:8px 10px;font-size:12px}}
+
+/* ======================= On View's own parts ======================= */
+.logo{height:30px}   /* ON VIEW is all capitals and wider than Squared's logo */
+
+/* first screen: one room with a painting in it, true to size */
+.hero{background:white;border-radius:28px;padding:22px;display:grid;gap:14px}
+.hero img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.hero figcaption{font:500 15px/1.3 var(--font);color:var(--soft);text-align:center}
+
+/* the size screen: the painting on a grey panel, the size beside it */
+.paint-panel{background:var(--grey);border-radius:28px;padding:40px;display:flex;align-items:center;justify-content:center;min-height:420px}
+.paint-panel img{display:block;max-width:100%;max-height:340px;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.size-card{background:white;border-radius:20px;padding:20px 20px 22px;display:grid;gap:16px}
+.size-card h2{font:600 19px/1.3 var(--font);letter-spacing:-.01em}
+.size label{align-content:start}
+.size .field{background-color:var(--bg)}   /* the colour only: a select keeps its arrow */
+.thick{display:grid;gap:8px}
+.thick-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.thick-row .chip{width:100%;padding:0 6px}
+.unit-box{position:relative;display:block}
+.unit-box i{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-style:normal;color:var(--mute);pointer-events:none}
+.unit-box .field{padding-right:40px}
+.size-card .seg{background:var(--grey)}
+
+/* on a computer the room stays in view while the rooms are scrolled */
+@media (min-width:981px){.stage-col{position:sticky;top:84px}.side{position:static}}
+
+/* the room with the painting in it */
+.room-pic{position:relative;border-radius:20px;overflow:hidden;background:var(--grey);line-height:0}
+.room-pic img{display:block;width:100%;height:auto}
+.savebar{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.savebar .btn{width:auto;min-width:240px;min-height:50px}
+.savebar .small{flex:1 1 200px}
+
+/* your painting, small, with its size */
+.mine{background:white;border-radius:20px;padding:16px 18px 18px;display:grid;gap:14px}
+.mine-row{display:flex;align-items:center;gap:16px;min-width:0}
+.mine-row img{flex:none;height:54px;width:auto;box-shadow:0 4px 12px rgba(0,0,0,.16)}
+.mine-row span{display:block;font-size:15px;line-height:1.35;color:var(--soft)}
+.mine-row b{display:block;font:600 17px/1.3 var(--font);margin-top:2px}
+.mine .tools .chip{width:100%}
+
+/* the rooms, each already showing the painting */
+.rooms{display:grid;gap:10px}
+.rooms-head{display:grid;gap:4px;margin-bottom:4px}
+.rooms-head h2{font:600 19px/1.3 var(--font);letter-spacing:-.01em}
+.rooms h3{font:500 15px/1.3 var(--font);color:var(--soft);margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}
+.rm{display:grid;gap:7px;text-align:left;min-width:0;align-content:start}   /* every name sits right under its picture, also next to a two-line one */
+.rm img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.rm span{font:500 14px/1.25 var(--font);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rm[aria-current="true"] img{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}   /* the chosen room: a fine black ring, two pixels from the picture */
+.rm[aria-current="true"] span{color:var(--ink);font-weight:600}
+
+@media (max-width:980px){
+ .paint-panel{min-height:300px;padding:28px}
+ .paint-panel img{max-height:240px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:600px){
+ .logo{height:24px}
+ .hero{padding:16px;border-radius:24px}
+ .paint-panel{min-height:0;padding:28px 20px;border-radius:22px}
+ .paint-panel img{max-height:180px}
+ .room-pic{border-radius:16px}
+ .savebar{display:grid;gap:10px}
+ .savebar .btn{width:100%;min-width:0}
+ .savebar .small{text-align:center}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:389px){.logo{height:22px}}
+
+/* ======================= the working app (added to the approved screens) ======================= */
+.paint-panel canvas{display:block;max-width:100%;max-height:340px;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.mine-row img{border-radius:0}
+
+/* the room, big: the picture, a fine line when the painting is centred, the painting to drag and its four corners */
+.room-pic canvas{display:block;width:100%;height:auto}
+.room-pic .guide{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.room-pic .grab{position:absolute;display:block;padding:0;border-radius:2px;cursor:grab;touch-action:pinch-zoom;-webkit-user-select:none;user-select:none}   /* a finger moves the painting; two fingers still zoom the page */
+.room-pic .grab.on{cursor:grabbing}
+.room-pic .grab:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.room-pic .dot.corner{width:32px;height:32px;margin:-16px 0 0 -16px;cursor:nwse-resize}
+.room-pic .dot.corner[data-c="1"],.room-pic .dot.corner[data-c="3"]{cursor:nesw-resize}
+.room-pic .dot.corner::after{width:10px;height:10px;box-shadow:0 0 0 1.5px var(--ink),0 1px 4px rgba(0,0,0,.3)}
+.room-pic .dot.corner.on::after,.room-pic .dot.corner:focus-visible::after{box-shadow:0 0 0 3px var(--accent),0 2px 6px rgba(0,0,0,.35)}
+.room-pic.wait canvas{filter:none}
+.savebar .msg{flex:1 0 100%}
+.own-line{font-size:15px;line-height:1.45;color:var(--soft)}
+
+/* the rooms: each drawn small with the painting in it; your own wall comes first */
+.rm canvas{display:block;width:100%;aspect-ratio:4/3;border-radius:12px;background:var(--grey)}
+.rm .ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/3;border-radius:12px;background:var(--grey);font:400 28px/1 var(--font);color:var(--ink)}
+.rm[aria-current="true"] canvas,.rm[aria-current="true"] .ph{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+.rm .too{font:500 13px/1.2 var(--font);color:var(--soft);margin-top:-4px}
+
+/* your own wall: the photo with two dots to measure it */
+.measure .stage-panel{min-height:0}
+.measure .stage canvas.photo{border-radius:4px}
+.len{display:grid;gap:7px}
+.len>span{font:500 14px/1.3 var(--font);color:var(--soft)}
+.size-card .tools .chip{width:100%}
+#sizemsg:empty{display:none}   /* nothing to say: no empty space above Pick a room */
+#sizemsg .swap{margin-top:8px}
+.size-card .field{background-color:var(--bg)}   /* every box in a white card is grey, the length box too */
+.rm span{white-space:normal;text-wrap:balance}  /* a long room name goes onto a second line, never cut off */
+.hero img{height:auto}   /* the picture keeps its 4 by 3 shape: its width and height in the page are only there so nothing jumps while it loads */
+#wallmsg:empty{display:none}
+/* the corner dots: there when wanted (the mouse over the room, the painting tapped or reached with the keyboard), never in the way otherwise */
+.room-pic .dot.corner{visibility:hidden}
+.room-pic.sel .dot.corner,.room-pic .dot.corner.on,.room-pic .dot.corner:focus-visible,.room-pic:has(.grab:focus-visible) .dot.corner,.room-pic:has(.dot.corner:focus-visible) .dot.corner{visibility:visible}
+@media (hover:hover){.room-pic:hover .dot.corner{visibility:visible}}
+@media (pointer:coarse){.room-pic .dot.corner{width:44px;height:44px;margin:-22px 0 0 -22px}}   /* a finger needs 44 px */
+.home::after{inset:-10px 0}   /* the smaller On View logo still gets a finger's 44 px */
+.msg .textbtn,.small .textbtn{position:relative}
+.msg .textbtn::after,.small .textbtn::after{content:"";position:absolute;inset:0 -6px}   /* a short word like Undo is still easy to tap */
+.room-pic .grab[hidden]{display:none}
+/* round 2 */
+.savebar.hold{visibility:hidden}   /* until the room is known */
+#savebar .small{text-align:left}   /* in line with the text above it, also on phones */
+.textbtn,.msg .textbtn{padding:12px 0;margin:-12px 0}
+.help-foot .textbtn{padding:12px 0;margin:0}
+@media (max-width:389px){.home::after{inset:-11px 0}}
+.rm{position:relative}
+.rm.toobig canvas{opacity:.55}
+.rm .too{position:absolute;left:8px;top:8px;margin:0;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--ink);font:600 12px/1.2 var(--font);white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.14)}
+/* on a touch screen the 44 px a finger needs sit outside the corner, so the painting itself stays free to drag */
+@media (pointer:coarse){
+ .room-pic .dot.corner[data-c="0"]{margin:-32px 0 0 -32px}.room-pic .dot.corner[data-c="0"]::after{transform:translate(10px,10px)}
+ .room-pic .dot.corner[data-c="1"]{margin:-32px 0 0 -12px}.room-pic .dot.corner[data-c="1"]::after{transform:translate(-10px,10px)}
+ .room-pic .dot.corner[data-c="2"]{margin:-12px 0 0 -12px}.room-pic .dot.corner[data-c="2"]::after{transform:translate(-10px,-10px)}
+ .room-pic .dot.corner[data-c="3"]{margin:-12px 0 0 -32px}.room-pic .dot.corner[data-c="3"]::after{transform:translate(10px,-10px)}
+}
+/* the grid's headings, and the shapes a room comes in */
+.rm-head{grid-column:1/-1;margin:18px 0 0;font:600 15px/1.3 var(--font);color:var(--ink)}
+.rm-head:first-child{margin-top:4px}
+.shape-row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;width:max-content;max-width:100%;margin:14px 0 0}   /* buttons side by side, all the same size */
+.shape-row .chip{min-width:96px}
+.shape-row .sh{display:inline-block;border:1.5px solid currentColor;border-radius:2px;flex:0 0 auto}
+@media (max-width:600px){.shape-row{width:100%}.shape-row .chip{min-width:0;padding:0 6px}}   /* on a phone the shapes share one row */
+/* the rooms: one row per heading that you swipe sideways (arrows next to the heading on a computer), so the page never gets long */
+.rooms,.shelves,.shelf{grid-template-columns:minmax(0,1fr);min-width:0}   /* a long row never widens the page */
+.shelves{display:grid;gap:22px}
+.shelf{display:grid;gap:10px}
+.shelf-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:32px}
+.shelf-head .rm-head{margin:0}
+.shelf-btns{display:none;gap:8px}
+@media (hover:hover) and (pointer:fine){.shelf-btns{display:flex}.shelf-head.fits .shelf-btns{display:none}}
+.round.step{width:32px;height:32px}
+.step svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.round.step:disabled{opacity:.3;cursor:default}
+@media (hover:hover){.round.step:disabled:hover{background:var(--grey)}}
+.shelf-row{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px) / 2.6);gap:12px;align-items:start;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:none;margin:-4px;padding:4px;scroll-padding-inline:4px}   /* the 4 px keep the chosen room's ring from being cut */
+.shelf-row::-webkit-scrollbar{display:none}
+.shelf-row .rm{scroll-snap-align:start}
+@media (max-width:980px){.shelf-row{margin:-4px -24px;padding:4px 24px;scroll-padding-inline:24px;grid-auto-columns:calc((100% - 36px) / 4.3)}}   /* from edge to edge of the screen, the next room peeking in */
+@media (max-width:600px){.shelf-row{margin:-4px -20px;padding:4px 20px;scroll-padding-inline:20px;grid-auto-columns:calc((100% - 12px) / 2.3)}}
+/* the two rows under the room, each with a short grey line that says what it is for: the size (every room) and the shape of the picture (some rooms) */
+.ctl{display:grid;gap:8px;justify-items:start}
+.ctl[hidden]{display:none}
+.ctl.hold{visibility:hidden}
+.ctl-label{font:500 15px/1.3 var(--font);color:var(--soft)}
+.ctl .shape-row{margin:0}
+.size-row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;width:max-content;max-width:100%}
+.size-row .chip{min-width:132px}
+.size-row .pm{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+@media (max-width:600px){.ctl{justify-items:stretch}.size-row{width:100%}.size-row .chip{min-width:0;padding:0 8px;gap:7px}}
+@media (max-width:389px){.size-row .chip{padding:0 6px;gap:6px;font-size:14px}}
+/* the rooms, blind testers round 1: your own wall as a card of its own, the kinds of room in plain words, one row of the chosen kind */
+.rooms{gap:14px}
+#shelf{min-width:0}
+.rm.own-card{display:flex;align-items:center;gap:14px;background:white;border-radius:18px;padding:12px;text-align:left;width:100%}
+.rm.own-card canvas,.rm.own-card .ph{flex:none;width:112px;border-radius:10px}
+.own-card .own-words{display:grid;gap:3px;min-width:0}
+.own-card .own-words b{font:600 16px/1.3 var(--font);color:var(--ink)}
+.rm.own-card .own-words span,.rm.own-card[aria-current="true"] .own-words span{font:400 14px/1.35 var(--font);color:var(--soft);white-space:normal}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.cats .chip{padding:0 10px;min-width:0}
+.shelf-head{min-height:28px}
+.shelf-count{font:500 15px/1.3 var(--font);color:var(--soft)}
+.shelf-hint{display:none;align-items:center;gap:6px;font:500 14px/1.3 var(--font);color:var(--soft)}
+.shelf-hint svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (hover:none),(pointer:coarse){.shelf-hint{display:inline-flex}.shelf-head.fits .shelf-hint{display:none}}
+@media (pointer:coarse){.stage .dot{width:60px;height:60px;margin:-30px 0 0 -30px}.stage .dot::after{width:28px;height:28px}}   /* the measuring dots: easy to see and to grab with a finger */
+/* blind testers round 2: a short grey line under the size buttons; an arrow with nowhere to go is not shown; on a phone the rooms come before Your painting */
+.ctl-note{font-size:14px;line-height:1.4;color:var(--soft);text-wrap:pretty}
+.round.step.gone{visibility:hidden}
+@media (max-width:980px){.side .mine{order:2}}
+#line:empty{display:none}   /* the line under the room only shows when there is something to say */
+/* the label on the painting's top edge that says it can be moved, until it is first moved; no blur */
+.room-pic .movehint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:7px;padding:9px 15px 9px 12px;border-radius:999px;background:rgba(11,11,15,.8);box-shadow:0 0 0 1px rgba(255,255,255,.28);color:#fff;font:600 15px/1 var(--font);white-space:nowrap;cursor:grab;touch-action:pinch-zoom;-webkit-user-select:none;user-select:none;z-index:2}
+.room-pic .movehint svg{width:18px;height:18px;flex:none;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.room-pic .movehint[hidden]{display:none}
+@media (prefers-reduced-motion:no-preference){.room-pic .movehint.pulse{animation:ovhint 1.4s ease-in-out .3s 2}}
+@keyframes ovhint{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.09)}}
+@media (max-width:600px){.room-pic .movehint{font-size:13px;padding:7px 11px 7px 9px;gap:5px}.room-pic .movehint svg{width:15px;height:15px}}
+.room-pic .dot{z-index:3}   /* the corner dots stay above the label, so every corner can be pulled */
