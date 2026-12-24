@@ -416,3 +416,29 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 /* True color on the size screen: while On View asks for something white, the painting is the thing to tap */
 .paint-panel.picking canvas{cursor:crosshair}
 .tone-msg .textbtn{display:inline}
+/* the frame (23 Dec 2026): one plain question under the room; the tray works like the rooms: the kinds as buttons, small pictures to tap, a fine black ring round the chosen one */
+.frame-ask{display:flex}
+.frame-ask .chip .new{font:600 11px/1 var(--font);letter-spacing:.04em;text-transform:uppercase;color:#9F1D35;margin-left:2px}
+.tray{background:white;border-radius:20px;padding:18px 18px 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
+.tray-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.tray-head h2{font:600 19px/1.3 var(--font);letter-spacing:-.01em}
+.tray-head .chip{min-width:88px}
+.fkinds{display:flex;flex-wrap:wrap;gap:8px}
+.fkinds .chip{flex:1 1 auto;padding:0 14px}
+#fsay{margin-top:-6px}
+.frame-box{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px 10px;align-items:start}
+.fr{display:grid;gap:7px;text-align:left;min-width:0;align-content:start}
+.fr canvas{display:block;width:100%;aspect-ratio:4/3;border-radius:12px;background:#E6E3DD}
+.fr span{font:500 14px/1.25 var(--font);color:var(--soft);text-wrap:balance}
+.fr[aria-current="true"] canvas{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
+.fr[aria-current="true"] span{color:var(--ink);font-weight:600}
+.fr:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:12px}
+.fwide{display:grid;gap:8px}.fwidths{display:flex;gap:8px}.fwidths .chip{flex:1 1 0;min-width:0;padding:0 6px;white-space:nowrap}
+.stage-col.framing .msg:empty{display:none}
+.stage-col.framing .movehint{display:none}   /* while a frame is picked nothing lies over the painting */
+.busy .tray .chip,.busy .fr,.busy #framectl .chip{opacity:.45;pointer-events:none}
+@media (min-width:601px) and (max-width:980px){.frame-box{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:600px){.tray{padding:14px 14px 16px;gap:13px;border-radius:16px}.fkinds .chip{flex:1 1 30%;padding:0 8px}.frame-box{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 10px}
+ #framectl .frame-ask .chip{width:100%}}
+@media (max-width:980px){.stage-col.framing .room-pic{position:sticky;top:var(--hdr,88px);z-index:5;box-shadow:0 0 0 12px var(--bg)}}   /* on a phone the room stays in view while the frames are scrolled */
+@media (min-width:981px){.side .frame-box{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}.side .fkinds .chip{flex:1 1 30%;padding:0 8px}.rooms[hidden]{display:none}}   /* on a computer the tray stands beside the room, where the rooms are picked, and the room keeps its size */

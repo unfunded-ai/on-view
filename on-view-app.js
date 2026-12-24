@@ -2,7 +2,7 @@
  * at its real size; the picture is saved. Everything happens on this device. No photo, no size and no name is ever sent anywhere. */
 (function () {
 	'use strict';
-	var SQ = window.Squared, OV = window.OV;
+	var SQ = window.Squared, OV = window.OV, OVF = window.OVF;
 	var app = document.getElementById('app'), pick = document.getElementById('pick'), pickWall = document.getElementById('pickwall');
 	var sheetWrap = document.getElementById('sheet-wrap'), sheet = document.getElementById('sheet');
 	var UA = navigator.userAgent || '';
@@ -13,7 +13,7 @@
 	function narrow() { return window.matchMedia ? window.matchMedia('(max-width:980px)').matches : window.innerWidth <= 980; }
 
 	/* ---------- words (English here; Spanish in on-view-es.js, keyed by the English text) ---------- */
-	/* What On View remembers between visits: the language and inches or centimeters. Never a photo, a size or a name. */
+	/* What On View remembers between visits: the language, inches or centimeters, and the frame last chosen. Never a photo, a size or a name. */
 	var KEY = 'unfunded-on-view', kept = {};
 	if (!DEMO) try { kept = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { kept = {}; }
 	function keep(k, v) { kept[k] = v; if (!DEMO) try { localStorage.setItem(KEY, JSON.stringify(kept)); } catch (e) {} }
@@ -49,8 +49,11 @@
 		line: null, undo: null,        // the line under the room ({ text, undo }) and what its Undo puts back
 		home: null,                    // what the Undo on the first screen brings back after the logo was pressed
 		pick: {},                      // for a room that comes in several shapes: the shape last chosen
+		frame: null,                   // the frame round the painting: { id, step } (step = which of the frame's widths), or null. It stays from room to room
+		framing: false, fkind: '', fsteps: {},   // the frame tray is open; the kind of frame it shows; the width last tapped for each kind
 		busy: false, pending: null, lastDone: 0, saveNote: '', saveBad: false, startNote: '', startBad: false, ver: 1
 	};
+	if (kept.frame && OVF && OVF.get(kept.frame.id) && OVF.get(kept.frame.id).widths[kept.frame.step] != null) S.frame = { id: kept.frame.id, step: kept.frame.step };
 	var ROOMS = [], R = {};             // the rooms in the order of rooms.json; R[id] holds what has been loaded of a room
 	var V = null, M = null, io = null;  // the big room (V), the measuring stage (M), the watcher that draws the small rooms as they come into view
 	var roomsReady = fetch('rooms/rooms.json').then(function (r) { if (!r.ok) throw new Error('rooms'); return r.json(); }).then(function (j) {
@@ -154,8 +157,18 @@
 		if (S.thick === 'other' && num(S.other)) return toM(num(S.other));
 		return S.unit === 'cm' ? (S.thick === 'thin' ? 0.02 : 0.04) : (S.thick === 'thin' ? 0.75 : 1.5) * IN;
 	}
-	function realSize() { return { w: toM(num(S.w)), h: toM(num(S.h)), d: depthM() }; }
-	function sizeOf(id) { var k = at(id).k, s = realSize(); return { w: s.w * k, h: s.h * k, d: s.d * k }; }
+	function realSize() { return { w: toM(num(S.w)), h: toM(num(S.h)), d: depthM() }; }                 // the painting itself
+	function frameSpec() { return (S.frame && OVF && OVF.get(S.frame.id)) || null; }
+	function hung() { var s = realSize(), f = frameSpec(); return f ? OVF.outer(s, f, S.frame.step) : s; }   // what hangs on the wall: the painting, with its frame when it has one
+	function sizeOf(id) { var k = at(id).k, s = hung(); return { w: s.w * k, h: s.h * k, d: s.d * k }; }
+	function bareOf(id) { var k = at(id).k, s = realSize(); return { w: s.w * k, h: s.h * k, d: s.d * k }; }   // the painting alone, as shown in this room
+	function frameSig() { return S.frame ? S.frame.id + '/' + S.frame.step : ''; }
+	/* what the renderer needs to draw the frame in this room: how far in the painting sits, the frame's sides, and its picture */
+	function frameArg(id) {
+		var f = frameSpec(); if (!f) return undefined;
+		var k = at(id).k, st = S.frame.step, wIn = toM(num(S.w)) / IN, hIn = toM(num(S.h)) / IN;
+		return { m: OVF.margin(f, st) * IN * k, side: OVF.side(f), picture: function (pxPerM) { return OVF.picture(f, st, wIn, hIn, pxPerM * IN * k); } };
+	}
 	function sizeKey() { return num(S.h) + 'x' + num(S.w) + 'x' + depthM().toFixed(4) + S.unit; }
 
 	/* ---------- where the painting hangs ---------- */
@@ -176,11 +189,14 @@
 		var gs = ROOMS.filter(function (x) { return x.kind === 'gallery'; }).map(function (x) { return R[x.id]; });
 		return gs.some(function (g) { return g.json && fits(g, sizeOf(g.id)); });
 	}
+	function frameTooBig(r) { return !!(S.frame && r && r.json && tooBig(r) && fits(r, bareOf(r.id))); }   // the painting fits, the frame round it does not
 	function tooBigText(r) {
+		if (frameTooBig(r)) return T('Too big for this wall with this frame.');
 		if (r.id === 'own') return T('This painting is bigger than your photo of the wall. Step back and take a photo that shows more wall.');
 		return r.json.kind !== 'gallery' && galleryFits() ? T('This painting is bigger than this wall. Try a gallery.') : T('This painting is bigger than this wall.');
 	}
 	function tooBigHTML(r) {
+		if (frameTooBig(r)) return esc(T('Too big for this wall with this frame.')) + (S.frame.step > 0 ? ' <button type="button" class="textbtn" data-act="fthin">' + T('Frame thinner') + '</button>' : '') + ' <button type="button" class="textbtn" data-act="fnone">' + T('Remove frame') + '</button>';
 		if (r.id !== 'own' && r.json.kind !== 'gallery' && galleryFits()) return esc(T('This painting is bigger than this wall.')) + ' <button type="button" class="textbtn" data-act="gallery">' + T('Try a gallery') + '</button>';
 		return esc(tooBigText(r));
 	}
@@ -305,7 +321,7 @@
 		S.busy = true; note(T('Opening the photo…'), false);
 		prepare(file).then(function (art) {
 			art.thumb = thumbOf(art.canvas);
-			S.busy = false; S.art = art; S.at = {}; S.ver++; S.line = null; S.undo = null; S.pending = null; S.saveNote = ''; S.home = null; S.tried = false;
+			S.busy = false; S.art = art; S.at = {}; S.ver++; S.framing = false; S.line = null; S.undo = null; S.pending = null; S.saveNote = ''; S.home = null; S.tried = false;
 			if (example) {                                                                     // a made-up painting of 30 × 60 × 1½ in
 				art.example = true;
 				if (S.unit === 'cm') { S.h = '76.2'; S.w = '152.4'; } else { S.h = '30'; S.w = '60'; }
@@ -337,8 +353,10 @@
 	}
 
 	/* ---------- the screens ---------- */
+	function hdr() { var tp = document.querySelector('.top'); if (tp) document.documentElement.style.setProperty('--hdr', tp.offsetHeight + 'px'); }   // how tall the top bar is: on a phone the room stays right under it while a frame is picked
 	function render() {
 		V = null; M = null; if (io) { io.disconnect(); io = null; }
+		hdr();
 		if (S.screen !== 'size') { S.pickTint = false; S.pickMsg = ''; S.pickWhy = ''; }
 		app.innerHTML = S.screen === 'size' && S.art ? sizeScreen() : S.screen === 'room' && S.art ? roomScreen() : S.screen === 'wall' && S.wall ? wallScreen() : startScreen();
 		app.classList.toggle('busy', !!S.busy);
@@ -431,16 +449,18 @@
 
 	/* the painting in a room */
 	function roomScreen() {
-		return '<section class="work"><div class="stage-col" id="stagecol">' + stageColHTML() + '</div>' +
+		return '<section class="work"><div class="stage-col' + (S.framing ? ' framing' : '') + '" id="stagecol">' + stageColHTML() + '</div>' +
 		'<div class="side">' +
 			'<div class="mine"><div class="mine-row"><img src="' + S.art.thumb + '" alt=""><div><span>' + T('Your painting') + '</span><b>' + esc(sizeText()) + '</b></div></div>' +
 				'<div class="tools"><button type="button" class="chip" data-act="size">' + T('Change size') + '</button><button type="button" class="chip" data-act="add">' + T('Change painting') + '</button></div></div>' +
-			'<div class="rooms"><div class="rooms-head"><h2>' + T('Pick a room') + '</h2><p class="small">' + T('Each room already shows your painting. Choose one to see it big.') + '</p></div>' +
+			(S.framing && !narrow() ? trayHTML() : '') +
+			'<div class="rooms"' + (S.framing && !narrow() ? ' hidden' : '') + '><div class="rooms-head"><h2>' + T('Pick a room') + '</h2><p class="small">' + T('Each room already shows your painting. Choose one to see it big.') + '</p></div>' +
 				ownHTML() + catsHTML() + '<div id="shelf">' + shelfHTML() + '</div></div>' +
 		'</div></section>';
 	}
 	function stageColHTML() {
-		return '<div class="room-pic wait" id="view"></div>' + sizeHTML() + shapesHTML() +
+		if (S.framing) return '<div class="room-pic wait" id="view"></div><p class="msg" id="line">' + lineHTML() + '</p>' + (narrow() ? trayHTML() : '');   // picking a frame: the room stays in view; the tray is under it on a phone and beside it on a computer
+		return '<div class="room-pic wait" id="view"></div>' + sizeHTML() + shapesHTML() + frameCtlHTML() +
 			'<p class="msg" id="line">' + lineHTML() + '</p>' +
 			'<div class="savebar' + (holdSave() ? ' hold' : '') + '" id="savebar">' + saveHTML() + '</div>' +
 			(S.room === 'own' ? '<p class="own-line">' + (S.own && S.own.byEye ? T('Your own wall, sized by eye.') + ' <button type="button" class="textbtn" data-act="measure">' + T('Measure it for the exact size') + '</button>'
@@ -464,9 +484,9 @@
 		return btn + '<p class="small" id="savenote">' + words + '</p>';
 	}
 	function holdSave() { var r = curRoom(); return !!(r && r.id !== 'own' && !r.json); }
-	function refreshSave() { var b = document.getElementById('savebar'); if (b) { b.innerHTML = saveHTML(); b.classList.toggle('hold', holdSave()); } var sc = document.getElementById('sizectl'), rr = curRoom(); if (sc) { sc.classList.toggle('hold', holdSave()); sc.hidden = !!(rr && rr.json && tooBig(rr)); } app.classList.toggle('busy', !!S.busy); }
+	function refreshSave() { var b = document.getElementById('savebar'); if (b) { b.innerHTML = saveHTML(); b.classList.toggle('hold', holdSave()); } var sc = document.getElementById('sizectl'), rr = curRoom(); if (sc) { sc.classList.toggle('hold', holdSave()); sc.hidden = !!(rr && rr.json && tooBig(rr)); } var fc = document.getElementById('framectl'); if (fc) fc.classList.toggle('hold', holdSave()); app.classList.toggle('busy', !!S.busy); }
 	var OK_MARK = '<svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-	function picSig() { var a = S.at[S.room] || {}; return [S.ver, S.room, a.k, JSON.stringify(a.pos), S.h, S.w, S.unit].join('|'); }   // what the saved picture shows
+	function picSig() { var a = S.at[S.room] || {}; return [S.ver, S.room, a.k, JSON.stringify(a.pos), S.h, S.w, S.unit, frameSig()].join('|'); }   // what the saved picture shows
 	function savedFlash() {                                                     // the Save button itself says it is saved, for a moment: where the finger and the eyes are
 		S.flash = true; S.flashSig = picSig(); refreshSave(); say(T('Saved'));
 		clearTimeout(savedFlash.t); savedFlash.t = setTimeout(endFlash, 2500);
@@ -527,9 +547,105 @@
 			'<button type="button" class="chip" data-size="1"><svg class="pm" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8 3v10"/></svg>' + T('Painting bigger') + '</button></div>' +
 			'<p class="ctl-note">' + esc(T('Only the picture changes. Your painting stays {1}.', sizeText().replace(/ /g, '\u00A0'))) + '</p></div>';
 	}
+	/* ---------- the frame ---------- */
+	var FKIND = { floater: 'Floater', classic: 'Classic', metal: 'Metal', gold: 'Gold and silver', period: 'Period' }, FWIDE = { floater: 8, classic: 10, metal: 8, gold: 12, period: 13 };   // how many inches of wall a sample shows
+	var FRAC = { '0.125': '1/8', '0.25': '1/4', '0.375': '3/8', '0.4375': '7/16', '0.75': '3/4', '1.25': '1 1/4', '1.5': '1 1/2', '2': '2', '2.25': '2 1/4', '2.75': '2 3/4', '3': '3', '3.5': '3 1/2' };
+	function widthText(inches) { return S.unit === 'cm' ? String(Math.round(inches * 25.4) / 10) + ' cm' : (FRAC[String(inches)] || fmt(inches)) + ' ' + T('in'); }
+	var PM = function (plus) { return '<svg class="pm" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10' + (plus ? 'M8 3v10' : '') + '"/></svg>'; };
+	var FSAY = { floater: 'The painting sits inside the frame, with a small gap round it. Galleries use these most.', classic: 'A plain flat frame that sits on the edge of the painting.', metal: 'A slim metal frame.', gold: 'Wide frames with a raised edge, in gold or silver leaf. Thin gold and silver frames are under Floater, Classic and Metal.', period: 'Frames from art history, for older paintings.' };   // one plain line under the kinds: what the chosen kind is
+	function frameLine() { var f = frameSpec(); return f ? T('Frame: {1}', [T(FKIND[f.kind]), T(f.name), T('{1} wide', widthText(f.widths[S.frame.step]))].join(' · ')) : ''; }
+	/* under the size buttons: one plain question, or what is on with Change and Remove */
+	function frameCtlHTML() {
+		var r = curRoom(); if (!r || !OVF) return '';
+		var hold = holdSave() ? ' hold' : '';
+		if (!frameSpec() && tooBig(r)) return '';                                  // this wall cannot hold the painting, so there is nothing here to frame
+		if (!frameSpec()) return '<div class="ctl' + hold + '" id="framectl"><div class="frame-ask"><button type="button" class="chip" data-act="frame">' + T('Frame your painting?') + (kept.framed ? '' : '<span class="new">' + T('New') + '</span>') + '</button></div></div>';
+		return '<div class="ctl' + hold + '" id="framectl"><p class="ctl-label" id="framelbl">' + esc(frameLine()) + '</p><div class="size-row" role="group" aria-labelledby="framelbl">' +
+			'<button type="button" class="chip" data-act="frame">' + T('Change frame') + '</button><button type="button" class="chip" data-act="fnone">' + T('Remove frame') + '</button></div></div>';
+	}
+	function trayStep(kind) {                                                    // the width the tray shows for a kind: the one on the painting, else the one last tapped, else the kind's usual one
+		var on = frameSpec(); if (on && on.kind === kind) return S.frame.step;
+		return S.fsteps[kind] != null ? S.fsteps[kind] : OVF.home(OVF.list(kind)[0]);
+	}
+	function trayWideHTML(kind) {                                                // every frame of a kind comes in the same widths
+		var st = trayStep(kind);
+		return '<div class="fwide" id="fwide"><p class="ctl-label" id="fwidelbl">' + T('How wide') + '</p><div class="fwidths" role="group" aria-labelledby="fwidelbl">' + OVF.list(kind)[0].widths.map(function (w, i) {
+			return '<button type="button" class="chip" data-fstep="' + i + '" aria-pressed="' + (i === st) + '">' + esc(widthText(w)) + '</button>'; }).join('') + '</div></div>';
+	}
+	function refreshWide() { var el = document.getElementById('fwide'); if (el) el.outerHTML = trayWideHTML(S.fkind || 'floater'); }
+	/* the tray works like picking a room: the kinds as buttons, then small pictures to tap, each a corner of this painting in that frame */
+	function trayHTML() {
+		var kind = S.fkind || 'floater', cur = S.frame ? S.frame.id : '';
+		return '<div class="tray" id="tray"><div class="tray-head"><h2>' + T('Frame your painting') + '</h2><button type="button" class="chip" data-act="fdone">' + T('Done') + '</button></div>' +
+			'<div class="cats fkinds" role="group" aria-label="' + esc(T('Kind of frame')) + '">' + OVF.kinds.map(function (k) { return '<button type="button" class="chip" data-fkind="' + k + '" aria-pressed="' + (k === kind) + '">' + T(FKIND[k]) + '</button>'; }).join('') + '</div>' +
+			'<p class="ctl-note" id="fsay">' + esc(T(FSAY[kind])) + '</p>' + trayWideHTML(kind) +
+			'<div class="frame-box" id="framebox">' + [{ id: '', name: 'No frame' }].concat(OVF.list(kind)).map(function (f) {
+				return '<button type="button" class="fr" data-frame="' + f.id + '" aria-current="' + (!!f.id && f.id === cur) + '"><canvas aria-hidden="true"></canvas><span>' + esc(T(f.name)) + '</span></button>';
+			}).join('') + '</div></div>';
+	}
+	function drawSamples() {                                                     // each sample: the upper left corner of this painting in that frame, all at the same closeness
+		var box = document.getElementById('framebox'); if (!box || !S.art) return;
+		var kind = S.fkind || 'floater', dpr = Math.min(window.devicePixelRatio || 1, 2), wIn = toM(num(S.w)) / IN, hIn = toM(num(S.h)) / IN, on = frameSpec();
+		Array.prototype.forEach.call(box.querySelectorAll('.fr'), function (b) {
+			var c = b.querySelector('canvas'), f = OVF.get(b.dataset.frame), w = Math.max(40, Math.round((c.clientWidth || 100) * dpr)), h = Math.round(w * 3 / 4);
+			var step = f ? trayStep(kind) : 0;                                       // the samples are drawn at the width chosen above them
+			var sm = OVF.sample(S.art, wIn, hIn, f, step, w, h, FWIDE[kind]); c.width = w; c.height = h; c.getContext('2d').drawImage(sm, 0, 0);
+		});
+	}
+	function rebuildCol() {                                                      // what is under the room changed: the column is laid out again and the room drawn to fit
+		var col = document.getElementById('stagecol'); if (!col) return;
+		hdr(); col.classList.toggle('framing', !!S.framing); col.innerHTML = stageColHTML();
+		var side = app.querySelector('.side'), old = document.getElementById('tray'), rooms = app.querySelector('.rooms'), wide = S.framing && !narrow();
+		if (old && old.parentNode === side) old.remove();
+		if (wide && side && rooms) rooms.insertAdjacentHTML('beforebegin', trayHTML());          // beside the room, in the place of the rooms, which come back with Done
+		if (rooms) rooms.hidden = wide;
+		buildView();
+		if (rooms && !wide) { fitShelf(); showCurrent(false); }
+	}
+	/* A frame goes on, changes or comes off. The painting stays where the person put it; a painting nobody moved finds its own place
+	   again with the frame's edge counted in. Taking the frame off puts it back exactly where it was. */
+	function setFrame(f) {
+		S.frame = f; keep('frame', f); S.pending = null; S.saveNote = '';
+		Object.keys(S.at).forEach(function (id) {
+			var a = S.at[id], r = id === 'own' ? S.own : R[id]; if (!a || !a.pos || !r || !r.json) return;
+			a.full = false; a.cap = null;
+			if (!a.own && a.k === 1) { a.pos = null; a.bare = null; a.before = null; return; }
+			var base = a.bare || a.pos;
+			if (!f) { a.pos = base; a.bare = null; } else { a.bare = { x: base.x, z: base.z }; a.pos = clampPos(r, sizeOf(id), base); }
+		});
+		S.undo = null; S.line = null;                                               // an Undo from before (a move, a pull) no longer fits the painting as it hangs now
+		var ln = document.getElementById('line'); if (ln) { ln.innerHTML = lineHTML(); ln.classList.remove('bad'); }
+		if (V) full();
+		refreshSave();
+		Array.prototype.forEach.call(app.querySelectorAll('.rm[data-room] canvas'), function (c) { if (c.dataset.key) drawTile(c.parentNode.dataset.room); });   // the small rooms already drawn; the others are drawn as they come into view
+		if (S.own) drawTile('own');
+		say(f ? frameLine() : T('No frame'));
+	}
+	function pickFrame(id) {
+		var f = OVF.get(id), was = frameSpec(), before = S.frame ? { id: S.frame.id, step: S.frame.step } : null;
+		setFrame(f ? { id: id, step: trayStep(f.kind) } : null);
+		if (!f && before) { S.undo = { kind: 'frame', frame: before }; setLine(T('The frame is off.'), true); }   // Undo puts it back
+
+		var box = document.getElementById('framebox'); if (box) Array.prototype.forEach.call(box.querySelectorAll('.fr'), function (b) { b.setAttribute('aria-current', String(!!id && b.dataset.frame === id)); });
+		if (!S.framing) rebuildCol();
+	}
+	function stepFrame(d) {
+		var f = frameSpec(); if (!f) return;
+		var st = clamp(S.frame.step + d, 0, f.widths.length - 1); if (st === S.frame.step) return;
+		setFrame({ id: S.frame.id, step: st });
+		if (S.framing) { refreshWide(); drawSamples(); }
+		else rebuildCol();
+	}
+	function pickWide(i) {                                                       // a width tapped in the tray: the pictures show it, and a frame of this kind that is on takes it
+		var kind = S.fkind || 'floater', on = frameSpec();
+		if (trayStep(kind) === i) return;
+		S.fsteps[kind] = i;
+		if (on && on.kind === kind) setFrame({ id: S.frame.id, step: i });
+		refreshWide(); drawSamples(); refocus('[data-fstep="' + i + '"]');
+	}
 	function sizeStep(d) {                                                        // one tap: 5 % smaller or bigger, from its middle, never another shape (2 % could not be seen on a phone)
 		var r = curRoom(); if (!r || !r.json || !V || V.r !== r || S.busy || tooBig(r)) return;
-		var real = realSize(), a = at(r.id), p = posOf(r), lim = pullLimits(r, real), want = Math.round((a.k + d * (r.byEye ? 0.1 : 0.05)) * 100) / 100;
+		var real = hung(), a = at(r.id), p = posOf(r), lim = pullLimits(r, real), want = Math.round((a.k + d * (r.byEye ? 0.1 : 0.05)) * 100) / 100;
 		a.full = false; a.cap = null;
 		if (d > 0 && want > lim.max + 1e-9) { if (lim.max < 1.2) a.full = true; else a.cap = 'max'; }
 		if (d < 0 && want < lim.min - 1e-9) a.cap = 'min';
@@ -547,6 +663,7 @@
 	/* ---------- the room, big ---------- */
 	function buildView() {
 		var el = document.getElementById('view'), r = curRoom(); if (!el || !r) return;
+		drawSamples();
 		var job = r.id === 'own' ? Promise.resolve(r) : bits(r.id);
 		job.then(function () {
 			if (curRoom() !== r || !document.body.contains(el)) return;
@@ -605,11 +722,11 @@
 		V.bg.drawImage(src, 0, 0, V.base.width, V.base.height);
 		V.el.classList.toggle('wait', !V.r.big);
 	}
-	function full() { V.g.drawImage(V.base, 0, 0); V.touched = tooBig(V.r) ? null : OV.render(V.g, V.r, S.art, sizeOf(V.r.id), posOf(V.r), V.scale, null, V.base); placeHandles(); }
+	function full() { V.g.drawImage(V.base, 0, 0); V.touched = tooBig(V.r) ? null : OV.render(V.g, V.r, S.art, sizeOf(V.r.id), posOf(V.r), V.scale, null, V.base, frameArg(V.r.id)); placeHandles(); }
 	function redraw() {
 		if (S.flash && !flashOn()) endFlash();
 		if (!V || V.raf) return;
-		V.raf = requestAnimationFrame(function () { if (!V) return; V.raf = 0; if (tooBig(V.r)) { full(); return; } V.touched = OV.render(V.g, V.r, S.art, sizeOf(V.r.id), posOf(V.r), V.scale, V.touched, V.base); placeHandles(); });
+		V.raf = requestAnimationFrame(function () { if (!V) return; V.raf = 0; if (tooBig(V.r)) { full(); return; } V.touched = OV.render(V.g, V.r, S.art, sizeOf(V.r.id), posOf(V.r), V.scale, V.touched, V.base, frameArg(V.r.id)); placeHandles(); });
 	}
 	function placeHandles() {
 		if (!V) return;
@@ -659,7 +776,7 @@
 			if (!moved) { S.moved = true; if (V.hint) V.hint.hidden = true; }       // they found it: the label on the painting goes for good
 			moved = true;
 			var w = r.cam.onWall(c0[0] + (ev.clientX - sx) / V.k, c0[1] + (ev.clientY - sy) / V.k), s = snapX(r, size, clampPos(r, size, { x: w[0], z: w[1] }));
-			at(r.id).pos = s.p; V.snap = s.snap;
+			at(r.id).pos = s.p; at(r.id).own = true; at(r.id).bare = null; V.snap = s.snap;
 			if (s.snap !== wasSnap) wasSnap = s.snap;
 			want = w;                                                            // where the finger is, even where the painting cannot follow
 			redraw();
@@ -697,7 +814,7 @@
 		if (Math.abs(np.x - p.x) < 1e-9 && Math.abs(np.z - p.z) < 1e-9) return;
 		if (!S.undo || S.undo.kind !== 'move' || S.undo.room !== r.id || !keyMove.on) S.undo = { kind: 'move', room: r.id, pos: { x: p.x, z: p.z } };
 		at(r.id).full = false; at(r.id).cap = null;
-		at(r.id).pos = np; at(r.id).before = null;
+		at(r.id).pos = np; at(r.id).before = null; at(r.id).own = true; at(r.id).bare = null;
 		S.moved = true; if (V.hint) V.hint.hidden = true;
 		keyMove.on = true; clearTimeout(keyMove.t); keyMove.t = setTimeout(function () { keyMove.on = false; drawTile(r.id); }, 900);
 		setLine(T('Moved.'), true); redraw();
@@ -708,7 +825,7 @@
 		return { min: low, max: Math.max(low, kmax) };      // by eye there is no real size to stay near
 	}
 	function setK(r, k, F, sx, sz) {
-		var real = realSize(), a = at(r.id);
+		var real = hung(), a = at(r.id);
 		if (Math.abs(k - 1) < 0.008) k = 1;                                       // close to the real size: the real size
 		if (k === 1 && a.before) { a.k = 1; a.pos = { x: a.before.x, z: a.before.z }; a.before = null; return 1; }   // back at its real size: back on its own spot
 		if (a.k === 1 && k !== 1 && !a.before) a.before = { x: a.pos.x, z: a.pos.z };   // where it was at its real size, for Back to real size
@@ -719,7 +836,7 @@
 	function startPull(e, i) {
 		if (S.busy || !V) return;
 		e.preventDefault(); e.stopPropagation();
-		var r = V.r, a = at(r.id), real = realSize(), k0 = a.k, p0 = posOf(r), cs = corner(i), id = e.pointerId, dot = V.dots[i], view = V;
+		var r = V.r, a = at(r.id), real = hung(), k0 = a.k, p0 = posOf(r), cs = corner(i), id = e.pointerId, dot = V.dots[i], view = V;
 		var F = { x: p0.x - cs.sx * real.w * k0 / 2, z: p0.z - cs.sz * real.h * k0 / 2 }, lim = pullLimits(r, real);
 		var q = OV.place(r.cam, sizeOf(r.id), p0)[i], box = V.el.getBoundingClientRect();
 		var offX = e.clientX - (box.left + (q[0] + 0.5) * V.k), offY = e.clientY - (box.top + (q[1] + 0.5) * V.k), moved = false, sx0 = e.clientX, sy0 = e.clientY;
@@ -748,7 +865,7 @@
 		var d = e.key === 'ArrowUp' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowDown' || e.key === 'ArrowLeft' ? -1 : 0;
 		if (!d || !V || S.busy) return;
 		e.preventDefault();
-		var r = V.r, real = realSize(), a = at(r.id), p = posOf(r), cs = corner(i), F = { x: p.x - cs.sx * real.w * a.k / 2, z: p.z - cs.sz * real.h * a.k / 2 }, lim = pullLimits(r, real);
+		var r = V.r, real = hung(), a = at(r.id), p = posOf(r), cs = corner(i), F = { x: p.x - cs.sx * real.w * a.k / 2, z: p.z - cs.sz * real.h * a.k / 2 }, lim = pullLimits(r, real);
 		var want = Math.round((a.k + d * 0.01) * 100) / 100;
 		setK(r, clamp(want, lim.min, lim.max), F, cs.sx, cs.sz); a.full = want > lim.max + 1e-9 && lim.max < 1.2; a.cap = null;
 		setLine(a.full && a.k === 1 ? T('This wall has no room to make it bigger.') : null); redraw(); clearTimeout(keyPull.t); keyPull.t = setTimeout(function () { drawTile(r.id); }, 900);
@@ -756,6 +873,13 @@
 	function lineUndo() {
 		var r = curRoom(); if (!r || !r.json) return;
 		var u = S.undo, a = at(r.id);
+		if (u && u.kind === 'frame') {                                             // the frame that was taken off goes back on
+			S.undo = null; S.line = null; setFrame(u.frame);
+			var bx = document.getElementById('framebox');
+			if (S.framing && bx) { Array.prototype.forEach.call(bx.querySelectorAll('.fr'), function (b) { b.setAttribute('aria-current', String(b.dataset.frame === u.frame.id)); }); refreshWide(); drawSamples(); }
+			else rebuildCol();
+			return;
+		}
 		if (u && u.room === r.id && u.kind === 'move') a.pos = u.pos;
 		else if (a.k !== 1) { var c = a.before || posOf(r); a.k = 1; a.pos = clampPos(r, sizeOf(r.id), { x: c.x, z: c.z }); }      // back to the real size, where it was before the pull
 		a.before = null; a.full = false; a.cap = null;
@@ -818,7 +942,7 @@
 	}
 	function drawTile(id) {
 		var btn = app.querySelector('.rm[data-room="' + id + '"]'), c = btn && btn.querySelector('canvas'); if (!c || !S.art) return;
-		var a = at(id), key = S.ver + ':' + S.art.id + ':' + a.k + ':' + (a.pos ? a.pos.x.toFixed(4) + ',' + a.pos.z.toFixed(4) : '-');
+		var a = at(id), key = S.ver + ':' + S.art.id + ':' + a.k + ':' + (a.pos ? a.pos.x.toFixed(4) + ',' + a.pos.z.toFixed(4) : '-') + ':' + frameSig();
 		if (c.dataset.key === key) return;
 		c.dataset.key = key;
 		var job = id === 'own' ? Promise.resolve(S.own) : bits(id);
@@ -827,7 +951,7 @@
 			var sm = r.small, W = sm.width, H = sm.height, full = canvasOf(W, H), g = full.getContext('2d', { willReadFrequently: true });
 			g.drawImage(sm, 0, 0, W, H);
 			var scale = W / r.cam.W, size = sizeOf(id), pos = posOf(r), big = tooBig(r);
-			if (!big) OV.render(g, r, S.art, size, pos, scale, null, full);
+			if (!big) OV.render(g, r, S.art, size, pos, scale, null, full, frameArg(id));
 			// a window of 4 by 3 round the painting, so a wide room never cuts it off
 			var q = OV.place(r.cam, size, pos), cx = big ? W / 2 : ((q[0][0] + q[2][0]) / 2 + 0.5) * scale, cy = big ? H / 2 : ((q[0][1] + q[2][1]) / 2 + 0.5) * scale;
 			var tw = Math.min(W, H * 4 / 3), th = tw * 3 / 4, x = clamp(cx - tw / 2, 0, W - tw), y = clamp(cy - th / 2, 0, H - th);
@@ -845,7 +969,7 @@
 	function fileName(r) {
 		var n = String(S.art.name || '').replace(/\.[A-Za-z0-9]{2,5}$/, '');
 		if (!n || /^(img|dsc|dscn|dscf|pxl|mvimg|photo|image|imagen|foto|screenshot|captura|scene|p\d|pic)[\s_-]*[\d_ -]*(\(\d+\))?$/i.test(n.trim()) || /^\d[\d_ -]*$/.test(n.trim())) n = T('Painting');
-		return SQ.fileName(n, r.id === 'own' ? T('on your wall') : T('in {1}', roomName(r)));
+		return SQ.fileName(n, (r.id === 'own' ? T('on your wall') : T('in {1}', roomName(r))) + (S.frame ? ', ' + T('framed') : ''));
 	}
 	function save() {
 		var r = curRoom();
@@ -854,7 +978,7 @@
 		(r.id === 'own' ? Promise.resolve(r) : big(r.id)).then(tick).then(function () {
 			var W = r.cam.W, H = r.cam.H, c = canvasOf(W, H), g = c.getContext('2d', { willReadFrequently: true });
 			g.drawImage(r.big, 0, 0, W, H);
-			OV.render(g, r, S.art, sizeOf(r.id), posOf(r), 1, null, c);
+			OV.render(g, r, S.art, sizeOf(r.id), posOf(r), 1, null, c, frameArg(r.id));
 			return toBlob(c, 0.92).then(function (b) { c.width = c.height = 1; if (!b) throw new Error('blob'); return bytes(b); });
 		}).then(function (u8) {
 			S.busy = false; S.lastDone = Date.now(); S.saveNote = ''; refreshSave();
@@ -1082,7 +1206,7 @@
 	function toFirst() {
 		if (S.screen === 'start') { window.scrollTo(0, 0); return; }
 		S.home = { art: S.art, h: S.h, w: S.w, unit: S.unit, thick: S.thick, other: S.other, room: S.room, at: S.at, own: S.own, screen: S.screen === 'wall' ? 'room' : S.screen, sizeKey: S.sizeKey };
-		S.art = null; S.wall = null; S.screen = 'start'; S.line = null; S.undo = null; S.pending = null; S.saveNote = '';
+		S.art = null; S.wall = null; S.screen = 'start'; S.framing = false; S.line = null; S.undo = null; S.pending = null; S.saveNote = '';
 		S.startNote = S.home.art && S.home.art.example ? T('The example was taken out.') : T('Your painting was taken out.'); S.startBad = false;
 		render(); window.scrollTo(0, 0); say(S.startNote + ' ' + T('Undo brings it back.'));
 		clearTimeout(homeT); homeT = setTimeout(function () { S.home = null; if (S.screen === 'start') { S.startNote = ''; var n = document.getElementById('startnote'); if (n) n.innerHTML = ''; } }, 20000);
@@ -1163,13 +1287,16 @@
 	function refocus(sel) { var el = sel && app.querySelector(sel); if (el) try { el.focus({ preventScroll: true }); } catch (e) {} }
 	document.addEventListener('click', function (e) {
 		if (S.pickTint && S.screen === 'size' && S.art && !S.busy) { var pc = e.target.closest('#paint canvas'); if (pc) { pickAt(pc, e); return; } }
-		var t = e.target.closest('[data-act],[data-room],[data-unit],[data-thick],[data-wunit],[data-shape],[data-size],[data-cat]'); if (!t || t.disabled || t.getAttribute('aria-disabled') === 'true') return;
+		var t = e.target.closest('[data-act],[data-room],[data-unit],[data-thick],[data-wunit],[data-shape],[data-size],[data-cat],[data-frame],[data-fkind],[data-fstep]'); if (!t || t.disabled || t.getAttribute('aria-disabled') === 'true') return;
 		if (t.dataset.cat) {
 			if (S.cat !== t.dataset.cat) { S.cat = t.dataset.cat; refreshShelf(); }
 			if (!narrow() && !S.busy && S.room !== 'own' && catOf(S.room) !== S.cat) { var first = app.querySelector('.shelf-box .rm[data-room]'); if (first) openRoom(first.dataset.room); }
 			return;
 		}
 		if (t.dataset.size) { sizeStep(+t.dataset.size); return; }
+		if (t.dataset.fstep != null) { if (!S.busy) pickWide(+t.dataset.fstep); return; }
+		if (t.dataset.fkind) { if (!S.busy && S.fkind !== t.dataset.fkind) { S.fkind = t.dataset.fkind; rebuildCol(); refocus('[data-fkind="' + S.fkind + '"]'); } return; }
+		if (t.dataset.frame != null) { if (!S.busy) pickFrame(t.dataset.frame); return; }
 		if (t.dataset.shape != null) { if (!S.busy && t.dataset.shape !== S.room) { var keepY = window.scrollY; openRoom(t.dataset.shape); if (!narrow()) window.scrollTo(0, keepY); } return; }
 		if (t.dataset.room != null) { if (!S.busy) openRoom(t.dataset.room); return; }
 		if (t.dataset.unit) { S.unit = t.dataset.unit; keep('unit', S.unit); render(); refocus('[data-unit="' + S.unit + '"]'); return; }
@@ -1217,8 +1344,12 @@
 				var c = sizeCheck();
 				if (c.stop) { S.tried = true; sizeMsg(); refocus('[data-f="' + c.at + '"]'); break; }
 				syncTone(S.art); toRooms(); break;
-			case 'size': S.screen = 'size'; S.tried = false; render(); window.scrollTo(0, 0); break;
+			case 'size': S.screen = 'size'; S.tried = false; S.framing = false; render(); window.scrollTo(0, 0); break;
 			case 'save': save(); break;
+			case 'frame': if (!S.busy && OVF) { var fs = frameSpec(); S.framing = true; S.fkind = fs ? fs.kind : (S.fkind || 'floater'); keep('framed', 1); rebuildCol(); refocus('[data-fkind="' + S.fkind + '"]'); } break;
+			case 'fdone': S.framing = false; rebuildCol(); refocus('[data-act="frame"]'); break;
+			case 'fnone': if (!S.busy) pickFrame(''); break;
+			case 'fthin': if (!S.busy) stepFrame(-1); break;
 			case 'hand': hand(); break;
 			case 'lineundo': lineUndo(); break;
 			case 'gallery': openGallery(); break;
@@ -1279,7 +1410,8 @@
 		clearTimeout(rs); rs = setTimeout(function () {
 			if (window.innerWidth === lastW) return;                       // a phone's address bar coming and going changes only the height
 			lastW = window.innerWidth;
-			if (S.screen === 'room' && V) buildView();
+			if (S.screen === 'room' && S.framing) rebuildCol();              // the tray moves between under the room (phone) and beside it (computer)
+			else if (S.screen === 'room' && V) buildView();
 			if (S.screen === 'room') fitShelf();
 			if (S.screen === 'wall') buildMeasure();
 		}, 150);

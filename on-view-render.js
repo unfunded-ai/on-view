@@ -11,6 +11,10 @@
        size     { w, h, d } in metres;  pos { x, z }: the middle of the painting on the wall, in metres
        region   optional [x0, y0, x1, y1] in target pixels: only that part is drawn again (dragging)
        base     optional canvas the size of the target that holds the room alone: the clean room is read from it
+       frame    optional, a frame round the painting: { m, side, picture(pxPerMetre) }. size is then the size of painting and frame
+                together; m is how far the painting's edge is inside the outer edge (metres); side is the colour of the frame's
+                sides; picture gives the frame alone with a see-through middle ({ canvas, cache }), which is laid over the painting.
+                Without a frame nothing here is different from before.
        Returns the part of the target the painting, its sides and its shadow touched: [x0, y0, x1, y1].          */
 (function (root) {
 	'use strict';
@@ -117,6 +121,7 @@
 		else { c.width = w; c.height = n; g.translate(0, n); g.scale(1, -1); g.drawImage(src, 0, side === 'T' ? 0 : h - n, w, n, 0, 0, w, n); }
 		return c;
 	}
+	function plain(colour) { var c = document.createElement('canvas'), g = c.getContext('2d'); c.width = c.height = 4; g.fillStyle = colour; g.fillRect(0, 0, 4, 4); return c; }   // a frame's side: its own finish
 	/* draw an image onto four corners. Two triangles, each exact (a canvas can only shear, not bend). For the front of the
 	   painting one triangle pair is the same as one transform here: the rooms are straight on. */
 	function quad(g, img, q, whole) {
@@ -143,7 +148,7 @@
 	}
 
 	/* ---------- one picture ---------- */
-	OV.render = function (target, room, art, size, pos, scale, region, base) {
+	OV.render = function (target, room, art, size, pos, scale, region, base, frame) {
 		var j = room.json, cam = room.cam || (room.cam = OV.camera(j.camera));
 		var W = Math.round(cam.W * scale), H = Math.round(cam.H * scale);
 		var light = j.light_side || 'none', d = size.d;
@@ -190,7 +195,12 @@
 		var g = pc.getContext('2d'); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
 		g.translate(-x0, -y0);
 		var sq = q.map(function (pt) { return [(pt[0] + 0.5) * scale, (pt[1] + 0.5) * scale]; });   // pixel centres to canvas units
-		var frontW = Math.hypot(sq[1][0] - sq[0][0], sq[1][1] - sq[0][1]), img = shrunk(art, frontW), C = cam.C;
+		var frontW = Math.hypot(sq[1][0] - sq[0][0], sq[1][1] - sq[0][1]), C = cam.C, pq = sq, fimg = null;
+		if (frame) {                                                             // the painting sits inside the frame; the frame's own picture goes over it
+			pq = OV.place(cam, { w: size.w - 2 * frame.m, h: size.h - 2 * frame.m, d: size.d }, pos).map(function (pt) { return [(pt[0] + 0.5) * scale, (pt[1] + 0.5) * scale]; });
+			fimg = shrunk(frame.picture(frontW / size.w), frontW);
+		}
+		var img = shrunk(art, frame ? Math.hypot(pq[1][0] - pq[0][0], pq[1][1] - pq[0][1]) : frontW);
 		var L = pos.x - size.w / 2, R = pos.x + size.w / 2, T = pos.z + size.h / 2, B = pos.z - size.h / 2;
 		var sides = [], ah = img.height, aw = img.width;
 		var nx = Math.max(2, Math.round(aw * d / size.w)), nz = Math.max(2, Math.round(ah * d / size.h));
@@ -203,11 +213,12 @@
 		}
 		var shade = new Float32Array(rw * rh), layer = [];
 		sides.forEach(function (s) {
-			var st = strip(img, s[0], s[0] === 'L' || s[0] === 'R' ? nx : nz);
+			var st = frame ? plain(frame.side) : strip(img, s[0], s[0] === 'L' || s[0] === 'R' ? nx : nz);
 			var dq = s[1].map(function (P) { var r = cam.project(P[0], P[1], P[2]); return [(r[0] + 0.5) * scale, (r[1] + 0.5) * scale]; });
 			layer.push({ img: st, q: dq, shade: s[2] });
 		});
-		layer.push({ img: img, q: sq, shade: 1, whole: true });
+		layer.push({ img: img, q: pq, shade: 1, whole: true });
+		if (fimg) layer.push({ img: fimg, q: sq, shade: 1, whole: true });
 		var lightCache = new Float32Array(rw * rh * 4), lightDone = new Uint8Array(rw * rh), wl = [0, 0, 0];
 		layer.forEach(function (Ly) {
 			g.clearRect(x0, y0, rw, rh); quad(g, Ly.img, Ly.q, Ly.whole);

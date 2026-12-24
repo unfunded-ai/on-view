@@ -10,20 +10,22 @@
 
 A collector wants to know how big the painting really is, and how it would look in a room. Putting a painting into a photo of a room by hand takes long, and the size is easy to get wrong.
 
-**Add a photo of your painting and type its size.** On View hangs it at its real size in one of 64 rooms, or on a photo of your own wall. Save the picture and send it.
+**Add a photo of your painting and type its size.** On View hangs it at its real size in one of 112 rooms, or on a photo of your own wall. Save the picture and send it.
 
 Your photos never leave your device. No account, no watermark.
 
 ## What it does
 
 - **Real size.** Every room was measured, so the painting is as big next to the sofa, the chairs and the doors as it will be in real life.
-- **64 rooms.** Living rooms, bedrooms, dining rooms, home offices, cafés, galleries and art studios.
+- **112 rooms.** Living rooms, bedrooms, dining rooms, home offices, cafés, galleries, art studios and walls seen up close.
 - **Your own wall.** Take a photo of a wall and the painting goes on it at once, sized by eye. For the exact size, mark two points on it and type how far apart they are.
+- **Frames.** Show a buyer how the painting looks framed. Each frame is drawn at its real width, and it is in the picture you save.
+- **True color.** One press takes a lamp’s yellow out of the photo.
 - **Straight by itself.** A crooked photo of the painting is made straight and square first, with the engine from Squared.
 - **The room's light.** The painting takes on the light of the room and casts a soft shadow. Things in front of the wall, like a chair, stay in front of the painting.
 - **Move it.** Drag the painting with a finger or the mouse, or use the arrow keys.
 - **Change its size by hand.** If it looks off, Painting bigger and Painting smaller change it 5% a tap, up to 20%, or pull a corner. Back to real size is one tap. On your own wall sized by eye, 10% a tap.
-- **English or Spanish,** with 24 answers you can search.
+- **English or Spanish,** with 25 answers you can search.
 
 ## Use it
 
@@ -36,9 +38,10 @@ Or from this folder: download it (green **Code** button, then **Download ZIP**) 
 Plain JavaScript. No framework, no build step, no AI service, no outside code at all.
 
 - `on-view-render.js` puts the painting on the wall. Each room has a camera worked out from its measurements, which says where the painting's corners land, so it is shown at its real size. It also brings in the room's light, the shadow and whatever stands in front of the wall.
+- `on-view-frames.js` draws the frames.
 - `squared.js` is the engine from [Squared](https://github.com/unfunded-ai/squared): it finds the painting in your photo and makes it straight and square.
 - `on-view-app.js` is the screens. `on-view-es.js` is the Spanish. `on-view-help.js` is the help. `on-view.css` is the look. `sw.js` keeps the app's own files for offline use, and a room's files the first time the room is used. Photos are never stored.
-- `rooms/` holds the 64 rooms, listed in `rooms.json`. Each room has its picture, a small copy for the list, its light (a small, soft picture of how bright the wall is) and a file with its name in English and Spanish and its camera. Some also have what stands in front of the wall, cut out.
+- `rooms/` holds the 112 rooms, listed in `rooms.json`. Each room has its picture, a small copy for the list, its light (a small, soft picture of how bright the wall is) and a file with its name in English and Spanish and its camera. Some also have what stands in front of the wall, cut out.
 - On unfunded.ai itself, Cloudflare counts page views, without cookies, and opening On View or saving a picture asks for one empty address (`/opened/on-view`, `/count/on-view-picture`), so both can be counted. Nothing about you or the photos is in it. A copy anywhere else does neither. How unfunded.ai counts: [Privacy](https://unfunded.ai/license/#privacy).
 
 The rooms were made with AI, by ChatGPT and Gemini, then measured one by one. The example painting shows a made-up artist and was made with AI.
