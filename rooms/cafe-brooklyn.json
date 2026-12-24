@@ -39,7 +39,7 @@
   ]
  },
  "light_side": "left",
- "wall_white": 0.25,
+ "wall_white": 0.12,
  "hang": {
   "x_m": -0.0023,
   "bottom_m": 0.8561,
