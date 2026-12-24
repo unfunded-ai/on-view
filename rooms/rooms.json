@@ -1186,7 +1186,7 @@
     "en": "Retro brick loft",
     "es": "Loft retro de ladrillo"
    },
-   "kind": "studio",
+   "kind": "study",
    "w": 2896,
    "h": 2172
   },
@@ -1196,7 +1196,7 @@
     "en": "Brick loft",
     "es": "Loft de ladrillo"
    },
-   "kind": "studio",
+   "kind": "study",
    "w": 2896,
    "h": 2172
   },
@@ -1206,7 +1206,7 @@
     "en": "Warehouse studio",
     "es": "Estudio en bodega"
    },
-   "kind": "studio",
+   "kind": "study",
    "w": 2172,
    "h": 2896
   },
