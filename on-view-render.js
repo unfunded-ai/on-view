@@ -51,7 +51,10 @@
 		return [cam.project(L, y, T), cam.project(R, y, T), cam.project(R, y, B), cam.project(L, y, B)];
 	};
 
-	/* ---------- the shadow: three soft rectangles on the wall, as hang.py, worked out exactly ----------
+	/* ---------- the shadow: one rule for every room ----------
+	   The light comes from straight above, so the shadow falls straight down, with a slight shadow down both sides. The canvas hangs ON
+	   the wall: its shadow starts at its bottom edge, is as deep as the canvas is thick, and has a firm edge. A long or a blurred shadow is what a thing hanging in front
+	   of the wall throws: never draw one, and never make the shadow stronger by making it wider.
 	   A rectangle blurred with a Gaussian is the product of two differences of the normal distribution. */
 	function erf(x) {                                   // Abramowitz and Stegun 7.1.26, good to 1.5e-7
 		var s = x < 0 ? -1 : 1; x = Math.abs(x);
@@ -59,13 +62,14 @@
 		return s * y;
 	}
 	function band(a, lo, hi, sigma) { var k = 1 / (sigma * Math.SQRT2); return 0.5 * (erf((a - lo) * k) - erf((a - hi) * k)); }
-	function shadowParts(size, pos, light) {
-		var w = size.w, h = size.h, d = size.d, sgn = light === 'left' ? 1 : light === 'right' ? -1 : 0, min = 0.6 / 360;
+	function shadowParts(size, pos) {
+		var w = size.w, h = size.h, d = size.d, min = 0.6 / 360;
 		var L = pos.x - w / 2, R = pos.x + w / 2, T = pos.z + h / 2, B = pos.z - h / 2;
-		// soft(dx, dz, blur, k): moved dx to the right and dz down, blurred, times k (hang.py)
-		return [[0, d * 0.12, d * 0.42, 0.42], [sgn * d * 1.15, d * 0.62, d * 0.85, 0.34], [sgn * d * 2.1, d * 1.0, d * 2.0, 0.16]].map(function (p) {
-			return { x0: L + p[0], x1: R + p[0], z0: B - p[1], z1: T - p[1], s: Math.max(min, p[2]), k: p[3] };
-		});
+		var side = d * 0.32, soft = Math.max(min, d * 0.13);
+		return [{ x0: L, x1: R, z0: B - d * 0.1, z1: T - d * 0.1, s: Math.max(min, d * 0.12), k: 0.3 },     // the fine dark line where canvas meets wall
+		        { x0: L, x1: R, z0: B - d, z1: T - d, s: Math.max(min, d * 0.15), k: 0.5 },                // the shadow itself: straight down, as deep as the canvas is thick
+		        { x0: L - side, x1: L, z0: B - d * 0.9, z1: T - d * 0.3, s: soft, k: 0.34 },                // a slight shadow down the left side
+		        { x0: R, x1: R + side, z0: B - d * 0.9, z1: T - d * 0.3, s: soft, k: 0.34 }];               // and down the right side
 	}
 	OV.shadowReach = function (size) { return size.d * 2.1 + size.d * 2.0 * 3 + 0.01; };   // how far round the painting the shadow can still be seen
 
@@ -171,13 +175,13 @@
 		for (k = 0; k < n; k++) { out[k * 3] = TO_LIN[bd[k * 4]]; out[k * 3 + 1] = TO_LIN[bd[k * 4 + 1]]; out[k * 3 + 2] = TO_LIN[bd[k * 4 + 2]]; }
 
 		// 1 · the shadow, in linear light: the room darkened by 1 - s
-		var parts = shadowParts(size, pos, light), xs = new Float32Array(rw * 3), zs = new Float32Array(rh * 3), u, v, p;
+		var parts = shadowParts(size, pos), np = parts.length, xs = new Float32Array(rw * np), zs = new Float32Array(rh * np), u, v, p;
 		var wallOf = function (uu, vv) { return cam.onWall(uu, vv); };
-		for (u = 0; u < rw; u++) { var wx = wallOf((x0 + u + 0.5) / scale - 0.5, (y0 + rh / 2) / scale)[0]; for (p = 0; p < 3; p++) xs[u * 3 + p] = band(wx, parts[p].x0, parts[p].x1, parts[p].s); }
-		for (v = 0; v < rh; v++) { var wz = wallOf((x0 + rw / 2) / scale, (y0 + v + 0.5) / scale - 0.5)[1]; for (p = 0; p < 3; p++) zs[v * 3 + p] = band(wz, parts[p].z0, parts[p].z1, parts[p].s); }
+		for (u = 0; u < rw; u++) { var wx = wallOf((x0 + u + 0.5) / scale - 0.5, (y0 + rh / 2) / scale)[0]; for (p = 0; p < np; p++) xs[u * np + p] = band(wx, parts[p].x0, parts[p].x1, parts[p].s); }
+		for (v = 0; v < rh; v++) { var wz = wallOf((x0 + rw / 2) / scale, (y0 + v + 0.5) / scale - 0.5)[1]; for (p = 0; p < np; p++) zs[v * np + p] = band(wz, parts[p].z0, parts[p].z1, parts[p].s); }
 		for (v = 0; v < rh; v++) for (u = 0; u < rw; u++) {
 			var keep = 1;
-			for (p = 0; p < 3; p++) keep *= 1 - parts[p].k * xs[u * 3 + p] * zs[v * 3 + p];
+			for (p = 0; p < np; p++) keep *= 1 - parts[p].k * xs[u * np + p] * zs[v * np + p];
 			k = (v * rw + u) * 3; out[k] *= keep; out[k + 1] *= keep; out[k + 2] *= keep;
 		}
 

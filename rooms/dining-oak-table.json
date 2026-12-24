@@ -1,0 +1,221 @@
+{
+ "id": "dining-oak-table",
+ "name": {
+  "en": "Oak table",
+  "es": "Mesa de roble"
+ },
+ "kind": "dining",
+ "picture": "dining-oak-table.jpg",
+ "small": "dining-oak-table-small.jpg",
+ "light": "dining-oak-table-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1213.842657119866,
+  "cv": 795.9195530503684,
+  "R": [
+   [
+    0.999999997,
+    0.0,
+    7.4329e-05
+   ],
+   [
+    7.4329e-05,
+    0.0,
+    -0.999999997
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.812535,
+   1.06439
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.069,
+  "bottom_m": 0.9437,
+  "furniture_m": 0.7437
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.262,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.64,
+     "points": 321
+    }
+   ],
+   "depth": [
+    {
+     "name": "table left edge",
+     "rms_px": 0.15,
+     "points": 53
+    },
+    {
+     "name": "table right edge",
+     "rms_px": 0.14,
+     "points": 60
+    },
+    {
+     "name": "right wall floor",
+     "rms_px": 0.34,
+     "points": 26
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1213.8,
+    795.9
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.009,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1213.84,
+   795.92
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00022,
+  "ruler": [
+   "table, front left leg",
+   "table, front right leg",
+   "left Eames side chair, top",
+   "right Eames side chair, top"
+  ],
+  "refs": [
+   {
+    "what": "table, front left leg",
+    "m": 0.75,
+    "front_m": 0.587,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.7417,
+    "off_pct": -1.1
+   },
+   {
+    "what": "table, front right leg",
+    "m": 0.75,
+    "front_m": 0.587,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.7418,
+    "off_pct": -1.09
+   },
+   {
+    "what": "table, back right leg",
+    "m": 0.75,
+    "front_m": 0.061,
+    "lean_deg": -0.0,
+    "check_only": true,
+    "implied_m": 0.7508,
+    "off_pct": 0.1
+   },
+   {
+    "what": "left Eames side chair, top",
+    "m": 0.81,
+    "front_m": 0.304,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.8203,
+    "off_pct": 1.27
+   },
+   {
+    "what": "right Eames side chair, top",
+    "m": 0.81,
+    "front_m": 0.304,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.819,
+    "off_pct": 1.12
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0644,
+    "off_pct": -29.97
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1213.842657119866,
+   "cv": 795.9195530503684,
+   "R": [
+    [
+     0.999999997,
+     0.0,
+     7.4329e-05
+    ],
+    [
+     7.4329e-05,
+     0.0,
+     -0.999999997
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.812535,
+    1.06439
+   ]
+  },
+  "camera_height_m": 1.0644,
+  "camera_distance_m": 2.8125,
+  "ppi_at_center_eye": [
+   16.877,
+   16.877
+  ],
+  "light": "right",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.069
+  }
+ },
+ "front": {
+  "picture": "dining-oak-table-front.png",
+  "box": [
+   1443,
+   786,
+   68,
+   191
+  ]
+ },
+ "wall": {
+  "x_from": -1.787,
+  "x_to": 1.565,
+  "z_from": 0.95,
+  "z_to": 2.182
+ }
+}

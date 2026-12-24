@@ -11,6 +11,116 @@
    "h": 1512
   },
   {
+   "id": "living-white-sofa",
+   "name": {
+    "en": "White sofa",
+    "es": "Sof\u00e1 blanco"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-pale-grey-sofa",
+   "name": {
+    "en": "Pale grey sofa",
+    "es": "Sof\u00e1 gris claro"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-white-sideboard",
+   "name": {
+    "en": "White sideboard",
+    "es": "Aparador blanco"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-walnut-console",
+   "name": {
+    "en": "Walnut console",
+    "es": "Consola de nogal"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-daybed",
+   "name": {
+    "en": "Black daybed",
+    "es": "Div\u00e1n negro"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-slat-bench",
+   "name": {
+    "en": "Slat bench",
+    "es": "Banco de listones"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-blue-wall",
+   "name": {
+    "en": "Blue wall",
+    "es": "Pared azul"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-concrete",
+   "name": {
+    "en": "Concrete wall",
+    "es": "Pared de hormig\u00f3n"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-navy-sofa",
+   "name": {
+    "en": "Navy sofa",
+    "es": "Sof\u00e1 azul marino"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-mustard-armchair",
+   "name": {
+    "en": "Mustard armchair",
+    "es": "Sill\u00f3n mostaza"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "living-hallway",
+   "name": {
+    "en": "Hallway console",
+    "es": "Consola de recibidor"
+   },
+   "kind": "living",
+   "w": 2336,
+   "h": 1752
+  },
+  {
    "id": "living-big",
    "name": {
     "en": "Big living room",
@@ -259,6 +369,16 @@
    "h": 2048
   },
   {
+   "id": "office-white-desk",
+   "name": {
+    "en": "White desk",
+    "es": "Escritorio blanco"
+   },
+   "kind": "study",
+   "w": 2336,
+   "h": 1752
+  },
+  {
    "id": "office-coral",
    "name": {
     "en": "Coral office",
@@ -377,6 +497,26 @@
    "kind": "living",
    "w": 2896,
    "h": 2172
+  },
+  {
+   "id": "bedroom-platform",
+   "name": {
+    "en": "Platform bed",
+    "es": "Cama baja"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "bedroom-grey-linen",
+   "name": {
+    "en": "Grey linen bedroom",
+    "es": "Dormitorio de lino gris"
+   },
+   "kind": "bedroom",
+   "w": 2336,
+   "h": 1752
   },
   {
    "id": "bedroom-greek-island",
@@ -522,6 +662,36 @@
    "h": 1728
   },
   {
+   "id": "dining-white-table",
+   "name": {
+    "en": "White table",
+    "es": "Mesa blanca"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "dining-oak-table",
+   "name": {
+    "en": "Oak table",
+    "es": "Mesa de roble"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
+   "id": "dining-rosewood",
+   "name": {
+    "en": "Rosewood sideboard",
+    "es": "Aparador de palisandro"
+   },
+   "kind": "dining",
+   "w": 2336,
+   "h": 1752
+  },
+  {
    "id": "dining-teak",
    "name": {
     "en": "Teak sideboard",
@@ -622,6 +792,16 @@
    "kind": "dining",
    "w": 2688,
    "h": 1512
+  },
+  {
+   "id": "cafe-oak-bench",
+   "name": {
+    "en": "Oak bench caf\u00e9",
+    "es": "Caf\u00e9 con banco de roble"
+   },
+   "kind": "cafe",
+   "w": 2336,
+   "h": 1752
   },
   {
    "id": "cafe-lisbon",
@@ -1039,6 +1219,46 @@
    "kind": "studio",
    "w": 2172,
    "h": 2896
+  },
+  {
+   "id": "close-listening-loft",
+   "name": {
+    "en": "Listening loft",
+    "es": "Rinc\u00f3n de m\u00fasica"
+   },
+   "kind": "close",
+   "w": 1122,
+   "h": 1402
+  },
+  {
+   "id": "close-library",
+   "name": {
+    "en": "Library corner",
+    "es": "Rinc\u00f3n de biblioteca"
+   },
+   "kind": "close",
+   "w": 1254,
+   "h": 1254
+  },
+  {
+   "id": "close-workbench",
+   "name": {
+    "en": "Robot workbench",
+    "es": "Banco de trabajo"
+   },
+   "kind": "close",
+   "w": 1122,
+   "h": 1402
+  },
+  {
+   "id": "close-brick-nook",
+   "name": {
+    "en": "Brick nook",
+    "es": "Rinc\u00f3n de ladrillo"
+   },
+   "kind": "close",
+   "w": 1792,
+   "h": 2240
   }
  ]
 }

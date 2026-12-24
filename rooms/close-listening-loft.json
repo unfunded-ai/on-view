@@ -1,0 +1,205 @@
+{
+ "id": "close-listening-loft",
+ "name": {
+  "en": "Listening loft",
+  "es": "Rinc\u00f3n de m\u00fasica"
+ },
+ "kind": "close",
+ "picture": "close-listening-loft.jpg",
+ "small": "close-listening-loft-small.jpg",
+ "light": "close-listening-loft-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 1122,
+  "H": 1402,
+  "f": 1570.8,
+  "cu": 561.0,
+  "cv": 701.0,
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.114257,
+   0.978917
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.45,
+ "hang": {
+  "x_m": 0.0278,
+  "center_m": 1.437
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.369,
+ "measured": {
+  "view": "front",
+  "flat_wall": true,
+  "f": 1570.8,
+  "principal": [
+   561.0,
+   701.0
+  ],
+  "ruler": "median",
+  "refs": [
+   {
+    "what": "amplifier, width (hi-fi standard 0.435)",
+    "px": [
+     [
+      667,
+      985
+     ],
+     [
+      908,
+      985
+     ]
+    ],
+    "m": 0.435,
+    "front_m": 0.4,
+    "ppm_wall": 485.5,
+    "implied_m": 0.4187,
+    "off_pct": -3.74
+   },
+   {
+    "what": "turntable platter, diameter (0.332)",
+    "px": [
+     [
+      168,
+      945
+     ],
+     [
+      375,
+      945
+     ]
+    ],
+    "m": 0.332,
+    "front_m": 0.25,
+    "ppm_wall": 567.2,
+    "implied_m": 0.3733,
+    "off_pct": 12.45
+   },
+   {
+    "what": "turntable, width (0.453)",
+    "px": [
+     [
+      131,
+      975
+     ],
+     [
+      437,
+      975
+     ]
+    ],
+    "m": 0.453,
+    "front_m": 0.42,
+    "ppm_wall": 572.2,
+    "implied_m": 0.5139,
+    "off_pct": 13.44
+   },
+   {
+    "what": "stack of record sleeves, width (0.315)",
+    "px": [
+     [
+      466,
+      1000
+     ],
+     [
+      645,
+      1000
+     ]
+    ],
+    "m": 0.315,
+    "front_m": 0.35,
+    "ppm_wall": 504.4,
+    "implied_m": 0.315,
+    "off_pct": 0.0
+   },
+   {
+    "what": "records standing in the cabinet, sleeve height (0.315)",
+    "px": [
+     [
+      300,
+      1055
+     ],
+     [
+      300,
+      1215
+     ]
+    ],
+    "m": 0.315,
+    "front_m": 0.4,
+    "ppm_wall": 449.8,
+    "implied_m": 0.2809,
+    "off_pct": -10.83
+   }
+  ],
+  "top": {
+   "px_y": 993,
+   "m": 0.4
+  },
+  "camera": {
+   "W": 1122,
+   "H": 1402,
+   "f": 1570.8,
+   "cu": 561.0,
+   "cv": 701.0,
+   "R": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.114257,
+    0.978917
+   ]
+  },
+  "camera_height_m": 0.9789,
+  "camera_distance_m": 3.1143,
+  "ppi_at_center_eye": [
+   12.812,
+   12.812
+  ],
+  "light": "right",
+  "wall_white": 0.45,
+  "hang": {
+   "x_m": 0.002
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -0.993,
+  "x_to": 1.048,
+  "z_from": 0.634,
+  "z_to": 2.289
+ }
+}

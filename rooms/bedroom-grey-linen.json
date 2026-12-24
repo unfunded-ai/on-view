@@ -1,0 +1,182 @@
+{
+ "id": "bedroom-grey-linen",
+ "name": {
+  "en": "Grey linen bedroom",
+  "es": "Dormitorio de lino gris"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-grey-linen.jpg",
+ "small": "bedroom-grey-linen-small.jpg",
+ "light": "bedroom-grey-linen-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1184.9332935692057,
+  "cv": 834.8786783912175,
+  "R": [
+   [
+    0.999999951,
+    0.0,
+    -0.00031304
+   ],
+   [
+    -0.00031304,
+    0.0,
+    -0.999999951
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.074291,
+   1.166298
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.75,
+ "hang": {
+  "x_m": -0.0246,
+  "bottom_m": 1.1095,
+  "furniture_m": 0.9095
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.54,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.82,
+     "points": 188
+    }
+   ],
+   "depth": [
+    {
+     "name": "left wall floor",
+     "rms_px": 0.33,
+     "points": 28
+    },
+    {
+     "name": "nightstand left edge",
+     "rms_px": 0.09,
+     "points": 64
+    },
+    {
+     "name": "nightstand right edge",
+     "rms_px": 0.08,
+     "points": 48
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1184.9,
+    834.9
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.036,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1184.93,
+   834.88
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.001,
+  "ruler": [
+   "headboard, top at the wall"
+  ],
+  "refs": [
+   {
+    "what": "headboard, top at the wall",
+    "m": 0.91,
+    "front_m": 0.005,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.91,
+    "off_pct": 0.0
+   },
+   {
+    "what": "cube nightstand, height at its front face",
+    "m": 0.46,
+    "front_m": 0.475,
+    "lean_deg": 0.02,
+    "check_only": true,
+    "implied_m": 0.4026,
+    "off_pct": -12.48
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1663,
+    "off_pct": -23.27
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1184.9332935692057,
+   "cv": 834.8786783912175,
+   "R": [
+    [
+     0.999999951,
+     0.0,
+     -0.00031304
+    ],
+    [
+     -0.00031304,
+     0.0,
+     -0.999999951
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.074291,
+    1.166298
+   ]
+  },
+  "camera_height_m": 1.1663,
+  "camera_distance_m": 3.0743,
+  "ppi_at_center_eye": [
+   15.44,
+   15.44
+  ],
+  "light": "left",
+  "wall_white": 0.75,
+  "hang": {
+   "x_m": -0.0246
+  }
+ },
+ "wall": {
+  "x_from": -1.909,
+  "x_to": 0.919,
+  "z_from": 1.115,
+  "z_to": 2.46
+ }
+}

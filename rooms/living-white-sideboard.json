@@ -1,0 +1,208 @@
+{
+ "id": "living-white-sideboard",
+ "name": {
+  "en": "White sideboard",
+  "es": "Aparador blanco"
+ },
+ "kind": "living",
+ "picture": "living-white-sideboard.jpg",
+ "small": "living-white-sideboard-small.jpg",
+ "light": "living-white-sideboard-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1201.5527321172365,
+  "cv": 787.3595933531194,
+  "R": [
+   [
+    0.999999483,
+    0.0,
+    -0.001016718
+   ],
+   [
+    -0.001016718,
+    0.0,
+    -0.999999483
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.911754,
+   1.058741
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.1898,
+  "bottom_m": 0.8715,
+  "furniture_m": 0.6715
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 2.286,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.18,
+     "points": 132
+    }
+   ],
+   "depth": [
+    {
+     "name": "s1",
+     "rms_px": 0.09,
+     "points": 120
+    },
+    {
+     "name": "s2",
+     "rms_px": 0.1,
+     "points": 119
+    },
+    {
+     "name": "s3",
+     "rms_px": 0.12,
+     "points": 88
+    },
+    {
+     "name": "s4",
+     "rms_px": 0.15,
+     "points": 98
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1201.6,
+    787.4
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.117,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1201.55,
+   787.36
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00084,
+  "ruler": [
+   "Thonet, top of back over rear feet",
+   "Thonet, seat height at front left leg",
+   "sideboard top, at right front corner",
+   "sideboard top, at middle front"
+  ],
+  "refs": [
+   {
+    "what": "Thonet, top of back over rear feet",
+    "m": 0.84,
+    "front_m": 0.085,
+    "lean_deg": 0.06,
+    "check_only": false,
+    "implied_m": 0.8981,
+    "off_pct": 6.92
+   },
+   {
+    "what": "Thonet, seat height at front left leg",
+    "m": 0.46,
+    "front_m": 0.375,
+    "lean_deg": 0.06,
+    "check_only": false,
+    "implied_m": 0.4813,
+    "off_pct": 4.62
+   },
+   {
+    "what": "sideboard top, at right front corner",
+    "m": 0.71,
+    "front_m": 0.354,
+    "lean_deg": 0.06,
+    "check_only": false,
+    "implied_m": 0.68,
+    "off_pct": -4.23
+   },
+   {
+    "what": "sideboard top, at middle front",
+    "m": 0.71,
+    "front_m": 0.352,
+    "lean_deg": 0.06,
+    "check_only": false,
+    "implied_m": 0.678,
+    "off_pct": -4.5
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0587,
+    "off_pct": -30.35
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1201.5527321172365,
+   "cv": 787.3595933531194,
+   "R": [
+    [
+     0.999999483,
+     0.0,
+     -0.001016718
+    ],
+    [
+     -0.001016718,
+     0.0,
+     -0.999999483
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.911754,
+    1.058741
+   ]
+  },
+  "camera_height_m": 1.0587,
+  "camera_distance_m": 2.9118,
+  "ppi_at_center_eye": [
+   16.302,
+   16.302
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.1898
+  }
+ },
+ "wall": {
+  "x_from": -1.245,
+  "x_to": 0.961,
+  "z_from": 0.875,
+  "z_to": 2.206
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "id": "living-navy-sofa",
+ "name": {
+  "en": "Navy sofa",
+  "es": "Sof\u00e1 azul marino"
+ },
+ "kind": "living",
+ "picture": "living-navy-sofa.jpg",
+ "small": "living-navy-sofa-small.jpg",
+ "light": "living-navy-sofa-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.99999991,
+    0.0,
+    -0.000424295
+   ],
+   [
+    -0.000424295,
+    0.0,
+    -0.99999991
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.946505,
+   0.935477
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.85,
+ "hang": {
+  "x_m": -0.0048,
+  "bottom_m": 1.0267,
+  "furniture_m": 0.8267
+ },
+ "over": {
+  "en": "the sofa",
+  "es": "el sof\u00e1"
+ },
+ "ceiling_m": 2.317,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.18,
+     "points": 147
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.049,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00164,
+  "ruler": [
+   "brass side table 0.56, rim top over the middle of its base",
+   "sofa, seat 0.43 above front left leg",
+   "sofa, back top 0.82 at the wall",
+   "wishbone chair, top 0.73 over the rear feet",
+   "wishbone chair, seat 0.45 at front left leg"
+  ],
+  "refs": [
+   {
+    "what": "brass side table 0.56, rim top over the middle of its base",
+    "m": 0.56,
+    "front_m": 0.355,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.5356,
+    "off_pct": -4.35
+   },
+   {
+    "what": "sofa, seat 0.43 above front left leg",
+    "m": 0.43,
+    "front_m": 0.664,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.43,
+    "off_pct": 0.0
+   },
+   {
+    "what": "sofa, back top 0.82 at the wall",
+    "m": 0.82,
+    "front_m": 0.075,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.8341,
+    "off_pct": 1.72
+   },
+   {
+    "what": "wishbone chair, top 0.73 over the rear feet",
+    "m": 0.73,
+    "front_m": 0.166,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.7432,
+    "off_pct": 1.81
+   },
+   {
+    "what": "wishbone chair, seat 0.45 at front left leg",
+    "m": 0.45,
+    "front_m": 0.555,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.4294,
+    "off_pct": -4.58
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9355,
+    "off_pct": -38.46
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.99999991,
+     0.0,
+     -0.000424295
+    ],
+    [
+     -0.000424295,
+     0.0,
+     -0.99999991
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.946505,
+    0.935477
+   ]
+  },
+  "camera_height_m": 0.9355,
+  "camera_distance_m": 2.9465,
+  "ppi_at_center_eye": [
+   16.11,
+   16.11
+  ],
+  "light": "right",
+  "wall_white": 0.85,
+  "hang": {
+   "x_m": -0.0048
+  }
+ },
+ "wall": {
+  "x_from": -1.801,
+  "x_to": 1.802,
+  "z_from": 1.034,
+  "z_to": 2.237
+ }
+}

@@ -224,6 +224,7 @@
 		var q = scaleQ(det.corners, p.w / s.w); q = SQ.refine(pd, q, Math.max(8, p.w * 0.01)).corners;
 		var fr = SQ.frame(pd, q); if (!fr) { var ar = SQ.around(pd, q); if (ar) fr = { outer: ar.outer, inner: q }; }   // a frame is left out: the size typed is the painting's
 		art.framed = !!fr;
+		try { art.wall = SQ.wallTint(pd, fr ? [fr.inner, fr.outer] : [q]); } catch (e) { art.wall = null; }   // the wall round the painting, for True color: read once, while it is still in the photo
 		var corners = SQ.tuck(scaleQ(fr ? fr.inner : q, W / p.w), Math.max(1.5, Math.max(W, H) / 650));      // a hair inside the corners, so no thread of wall is left
 		var out = SQ.outSize(corners, SQ.aspect(corners, W, H), 9e6, KEEP), Hm = SQ.homography(corners, out.width, out.height);
 		if (!Hm) return;
@@ -231,6 +232,58 @@
 		SQ.warpRows(data.data, W, H, Hm, o.data, out.width, 0, out.height, 'linear');
 		g.putImageData(o, 0, 0);
 		art.str = c; art.canvas = c; art.straight = true;
+	}
+	/* ---------- True color, the same as in Squared: the tint of the room's light taken out of the painting, and darker or lighter.
+	   art.tone = { g: [red, green, blue] while True color is on, or null, light: -1..1 from the slider }, art.lastG: what True color did last.
+	   The photo is never changed: art.photo and art.str stay as they came; art.canvas is what the rooms and the saved picture show. ---------- */
+	var SUN = function (r, cls) { var a = '', i; for (i = 0; i < 8; i++) { var t = i * Math.PI / 4; a += 'M' + (12 + Math.cos(t) * (r + 2.6)).toFixed(1) + ' ' + (12 + Math.sin(t) * (r + 2.6)).toFixed(1) + 'L' + (12 + Math.cos(t) * (r + 5)).toFixed(1) + ' ' + (12 + Math.sin(t) * (r + 5)).toFixed(1); } return '<svg class="sun ' + cls + '" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="' + r + '"/><path d="' + a + '"/></svg>'; };
+	var WHY = { colour: 'The wall in your photo has a color of its own.', nowall: 'Your photo shows too little wall.', dark: 'The wall in your photo is too dark to read.', bright: 'The wall in your photo is burnt out white.', mixed: 'On View cannot read the wall in your photo.' };
+	function baseOf(a) { return a.straight && a.str ? a.str : a.photo; }
+	function toned(a) { return !!(a && a.tone && (a.tone.g || a.tone.light)); }
+	function colorOn(a) { return !!(a && a.tone && a.tone.g); }
+	function tablesOf(a) { return toned(a) ? SQ.toneTables(a.tone.g, a.tone.light) : null; }
+	function toneKey(a) { return (a.straight ? 's' : 'p') + '|' + (toned(a) ? (a.tone.g ? a.tone.g.join(',') : '') + '|' + a.tone.light : ''); }
+	/* what the rooms show follows the switch and the slider; made once per change, at the painting's full size */
+	function syncTone(a, force) {
+		if (!a) return;
+		if (a.tone && !a.tone.g && !a.tone.light) a.tone = null;
+		var key = toneKey(a); if (!force && (a.toneKey === key || (a.toneKey === undefined && !toned(a)))) { a.toneKey = key; return; }
+		a.toneKey = key;
+		var b = baseOf(a), tb = tablesOf(a);
+		if (!tb) a.canvas = b;
+		else { var c = canvasOf(b.width, b.height), g = c.getContext('2d'); g.drawImage(b, 0, 0); var d = g.getImageData(0, 0, c.width, c.height); SQ.applyTone(d.data, tb); g.putImageData(d, 0, 0); a.canvas = c; }
+		a.cache = {}; a.thumb = thumbOf(a.canvas); S.ver++;
+	}
+	function pickLine() {
+		var lead = S.pickMsg ? S.pickMsg + ' ' + T('Tap another one.') : (S.pickWhy && WHY[S.pickWhy] ? T(WHY[S.pickWhy]) + ' ' : '') + T('Tap a spot in the painting that should be white.');
+		return esc(lead) + ' <button type="button" class="textbtn" data-act="tintcancel">' + T('Cancel') + '</button>';
+	}
+	/* True color is a switch, and looks like one. The line under it is always there: what the switch is for while it is off, and the other way while it is on */
+	function toneHTML() {
+		var a = S.art, on = colorOn(a);
+		return '<button type="button" class="chip" data-act="tint" role="switch" aria-describedby="tonemsg" aria-checked="' + (!!S.pickTint || on) + '">' + T('True color') + '<i class="switch" aria-hidden="true"></i></button>' +
+			'<label class="light"><span class="vh">' + T('Darker or lighter') + '</span>' + SUN(2.6, 'dim') + '<input type="range" data-f="light" min="-100" max="100" step="5" value="' + Math.round(((a.tone && a.tone.light) || 0) * 100) + '">' + SUN(4.2, '') + '</label>' +
+			'<p class="tone-msg" id="tonemsg">' + (S.pickTint ? pickLine() :
+				on ? '<button type="button" data-act="tintpick">' + T('True color is on. Colors still wrong?') + ' <br><u>' + T('Tap something white in the painting') + '</u></button>' :
+				T('Too yellow or too blue?') + ' <br>' + T('True color fixes it.')) + '</p>';
+	}
+	function toneChanged(keepRow) {
+		var a = S.art; if (!a) return;
+		if (a.tone && !a.tone.g && !a.tone.light) a.tone = null;
+		drawPaint();
+		var row = document.getElementById('tone'); if (row && !keepRow) row.innerHTML = toneHTML();
+	}
+	function endPick(words) { S.pickTint = false; S.pickMsg = ''; S.pickWhy = ''; toneChanged(); if (words) say(words); refocus('[data-act="tint"]'); }
+	function pickAt(cv, e) {                                      // a tap on the painting while On View asks for something white
+		var a = S.art, r = cv.getBoundingClientRect(); if (!a || !r.width || !r.height) return;
+		var b = baseOf(a), f = fit(b.width, b.height, 900), pd = scaled(b, b.width, b.height, f.w, f.h).getContext('2d').getImageData(0, 0, f.w, f.h);
+		var res = SQ.tintOf(pd, (e.clientX - r.left) / r.width * f.w, (e.clientY - r.top) / r.height * f.h, Math.max(2, Math.min(f.w, f.h) * 0.008));
+		if (res.why) {
+			S.pickMsg = res.why === 'dark' ? T('That spot is too dark to read.') : res.why === 'bright' ? T('That spot is burnt out white in the photo.') : T('That spot has a strong color of its own.');
+			toneChanged(); say(S.pickMsg); return;
+		}
+		if (!a.tone) a.tone = { g: null, light: 0 };
+		a.tone.g = a.lastG = res.gains; S.pickTint = false; S.pickMsg = ''; S.pickWhy = ''; toneChanged(); syncTone(a); say(T('The tint is out of the picture.')); refocus('[data-act="tint"]');
 	}
 	function thumbOf(c) { var f = fit(c.width, c.height, 240); return scaled(c, c.width, c.height, f.w, f.h).toDataURL('image/jpeg', 0.85); }
 	function isPhoto(f) { return f && (/^image\//.test(f.type) || /\.(jpe?g|png|webp|heic|heif|avif|gif|bmp|tiff?)$/i.test(f.name || '')); }
@@ -286,6 +339,7 @@
 	/* ---------- the screens ---------- */
 	function render() {
 		V = null; M = null; if (io) { io.disconnect(); io = null; }
+		if (S.screen !== 'size') { S.pickTint = false; S.pickMsg = ''; S.pickWhy = ''; }
 		app.innerHTML = S.screen === 'size' && S.art ? sizeScreen() : S.screen === 'room' && S.art ? roomScreen() : S.screen === 'wall' && S.wall ? wallScreen() : startScreen();
 		app.classList.toggle('busy', !!S.busy);
 		if (S.screen === 'size' && S.art) { drawPaint(); sizeMsg(); }
@@ -321,6 +375,7 @@
 		function chip(v, label) { return '<button type="button" class="chip" data-thick="' + v + '" aria-pressed="' + (S.thick === v) + '">' + label + '</button>'; }
 		return '<section class="work"><div class="stage-col">' +
 			'<div class="paint-panel" id="paint"></div>' +
+			(S.art.example ? '' : '<div class="tone" id="tone" role="group" aria-label="' + esc(T('Color')) + '">' + toneHTML() + '</div>') +
 			'<p class="msg" id="artnote">' + artNoteHTML() + '</p>' +
 		'</div><div class="side"><div class="size-card fields">' +
 			'<h2>' + T('How big is the painting?') + '</h2>' +
@@ -346,7 +401,9 @@
 	}
 	function drawPaint() {
 		var box = document.getElementById('paint'); if (!box || !S.art) return;
-		var c = S.art.canvas, f = fit(c.width, c.height, 900), p = scaled(c, c.width, c.height, f.w, f.h);
+		var c = baseOf(S.art), f = fit(c.width, c.height, 900), p = scaled(c, c.width, c.height, f.w, f.h), tb = tablesOf(S.art);
+		if (tb) { var pg = p.getContext('2d'), pdt = pg.getImageData(0, 0, f.w, f.h); SQ.applyTone(pdt.data, tb); pg.putImageData(pdt, 0, 0); }   // the colour as it is set, while the slider moves too
+		box.classList.toggle('picking', !!S.pickTint);
 		p.setAttribute('role', 'img'); p.setAttribute('aria-label', T('Your painting')); box.innerHTML = ''; box.appendChild(p);
 	}
 	/* the line above Pick a room: what is missing, a number that is not one, or a shape that does not match the photo */
@@ -420,7 +477,7 @@
 	function sceneOf(id) { return id === 'own' ? 'own' : R[id] ? R[id].scene : id; }
 	function variants(sc) { return ROOMS.filter(function (r) { return R[r.id].scene === sc; }).map(function (r) { return r.id; }); }
 	function tileRoom(sc) { var p = S.pick[sc]; return p && R[p] ? p : variants(sc)[0]; }
-	var CATS = [['living', 'Living rooms'], ['bedroom', 'Bedrooms'], ['dining', 'Dining rooms'], ['office', 'Home offices'], ['cafe', 'Cafés'], ['gallery', 'Galleries'], ['studio', 'Art studios']];
+	var CATS = [['living', 'Living rooms'], ['bedroom', 'Bedrooms'], ['dining', 'Dining rooms'], ['office', 'Home offices'], ['cafe', 'Cafés'], ['gallery', 'Galleries'], ['studio', 'Art studios'], ['close', 'Up close']];
 	var OFFICE = { study: 1, 'walnut-study': 1, 'home-office': 1, 'reading-nook': 1 };
 	function catOf(id) { var r = R[id]; if (!r) return 'living'; r = R[variants(r.scene)[0]] || r; return OFFICE[r.scene] || r.kind === 'study' ? 'office' : r.kind === 'living' || !r.kind ? 'living' : r.kind; }   // one kind per scene: its first room's
 	function curCat() { if (!S.cat) S.cat = S.room && S.room !== 'own' ? catOf(S.room) : 'living'; return S.cat; }
@@ -440,7 +497,7 @@
 		return '<section class="shelf" aria-label="' + esc(T((CATS.filter(function (c) { return c[0] === cat; })[0] || CATS[0])[1])) + '"><div class="shelf-head"><span class="shelf-count">' + (list.length === 1 ? T('1 room') : T('{1} rooms', list.length)) + '</span></div>' +
 			'<div class="shelf-box">' + list.map(function (sc) {
 				var id = tileRoom(sc);
-				return '<button type="button" class="rm" data-room="' + id + '" data-scene="' + esc(sc) + '" aria-current="' + (cur === sc) + '"><canvas aria-hidden="true"></canvas><span>' + esc(roomName(R[id])) + '</span></button>';
+				return '<button type="button" class="rm" data-room="' + id + '" data-scene="' + esc(sc) + '" aria-current="' + (cur === sc) + '"><canvas aria-hidden="true"' + (R[id].kind === 'close' ? ' style="aspect-ratio:' + R[id].pw + '/' + R[id].ph + '"' : '') + '></canvas><span>' + esc(roomName(R[id])) + '</span></button>';
 			}).join('') + '</div></section>';
 	}
 	function refreshShelf() {                                                     // another kind of room: only the box of rooms changes, from its top
@@ -774,6 +831,7 @@
 			// a window of 4 by 3 round the painting, so a wide room never cuts it off
 			var q = OV.place(r.cam, size, pos), cx = big ? W / 2 : ((q[0][0] + q[2][0]) / 2 + 0.5) * scale, cy = big ? H / 2 : ((q[0][1] + q[2][1]) / 2 + 0.5) * scale;
 			var tw = Math.min(W, H * 4 / 3), th = tw * 3 / 4, x = clamp(cx - tw / 2, 0, W - tw), y = clamp(cy - th / 2, 0, H - th);
+			if (R[id] && R[id].kind === 'close') { tw = W; th = H; x = 0; y = 0; }        // an up-close room is a tall picture: the whole of it is shown, in its own shape, so the room can be judged
 			c.width = Math.round(tw); c.height = Math.round(th);
 			var cg = c.getContext('2d'); cg.imageSmoothingEnabled = true; cg.imageSmoothingQuality = 'high'; cg.drawImage(full, x, y, tw, th, 0, 0, c.width, c.height);
 			var tb = btn.querySelector('.too');
@@ -1104,6 +1162,7 @@
 	/* ---------- taps ---------- */
 	function refocus(sel) { var el = sel && app.querySelector(sel); if (el) try { el.focus({ preventScroll: true }); } catch (e) {} }
 	document.addEventListener('click', function (e) {
+		if (S.pickTint && S.screen === 'size' && S.art && !S.busy) { var pc = e.target.closest('#paint canvas'); if (pc) { pickAt(pc, e); return; } }
 		var t = e.target.closest('[data-act],[data-room],[data-unit],[data-thick],[data-wunit],[data-shape],[data-size],[data-cat]'); if (!t || t.disabled || t.getAttribute('aria-disabled') === 'true') return;
 		if (t.dataset.cat) {
 			if (S.cat !== t.dataset.cat) { S.cat = t.dataset.cat; refreshShelf(); }
@@ -1138,13 +1197,26 @@
 				render(); break;
 			case 'home': toFirst(); break;
 			case 'homeundo': homeUndo(); break;
-			case 'unstraight': if (S.art && S.art.str) { S.art.canvas = S.art.photo; S.art.straight = false; S.art.cache = {}; S.art.thumb = thumbOf(S.art.canvas); S.ver++; render(); say(T('Your photo is used as it is.')); refocus('[data-act="restraight"]'); } break;
-			case 'restraight': if (S.art && S.art.str) { S.art.canvas = S.art.str; S.art.straight = true; S.art.cache = {}; S.art.thumb = thumbOf(S.art.canvas); S.ver++; render(); say(S.art.framed ? T('On View cut your painting out of the photo, without the wall and the frame, and made it straight.') : T('On View cut your painting out of the photo and made it straight.')); refocus('[data-act="unstraight"]'); } break;
+			case 'unstraight': if (S.art && S.art.str) { S.art.straight = false; syncTone(S.art, true); render(); say(T('Your photo is used as it is.')); refocus('[data-act="restraight"]'); } break;
+			case 'restraight': if (S.art && S.art.str) { S.art.straight = true; syncTone(S.art, true); render(); say(S.art.framed ? T('On View cut your painting out of the photo, without the wall and the frame, and made it straight.') : T('On View cut your painting out of the photo and made it straight.')); refocus('[data-act="unstraight"]'); } break;
 			case 'swap': var y = S.h; S.h = S.w; S.w = y; render(); refocus('[data-f="h"]'); break;
+			case 'tint': if (S.art && S.screen === 'size' && !S.busy) {     // on, off, on. The first time the wall round the painting is taken as white; when it cannot be read, On View asks for something white
+				var ta = S.art;
+				if (S.pickTint) endPick(T('No spot was picked.'));
+				else if (colorOn(ta)) { ta.tone.g = null; toneChanged(); syncTone(ta); say(T('True color is off. The color is as it was.')); refocus('[data-act="tint"]'); }
+				else {
+					var wl = ta.lastG ? { gains: ta.lastG } : ta.wall || { why: '' };
+					if (wl.gains) { if (!ta.tone) ta.tone = { g: null, light: 0 }; ta.tone.g = ta.lastG = wl.gains; toneChanged(); syncTone(ta); say(T('True color is on. The tint is out of the picture. Press again to go back.')); }
+					else { S.pickTint = true; S.pickMsg = ''; S.pickWhy = wl.why || ''; toneChanged(); say((WHY[S.pickWhy] ? T(WHY[S.pickWhy]) + ' ' : '') + T('Tap a spot in the painting that should be white.')); }
+					refocus('[data-act="tint"]');
+				}
+			} break;
+			case 'tintpick': if (S.art && S.screen === 'size' && !S.busy) { S.pickTint = true; S.pickMsg = ''; S.pickWhy = ''; toneChanged(); say(T('Tap a spot in the painting that should be white.')); refocus('[data-act="tint"]'); } break;
+			case 'tintcancel': endPick(T('No spot was picked.')); break;
 			case 'rooms':
 				var c = sizeCheck();
 				if (c.stop) { S.tried = true; sizeMsg(); refocus('[data-f="' + c.at + '"]'); break; }
-				toRooms(); break;
+				syncTone(S.art); toRooms(); break;
 			case 'size': S.screen = 'size'; S.tried = false; render(); window.scrollTo(0, 0); break;
 			case 'save': save(); break;
 			case 'hand': hand(); break;
@@ -1159,6 +1231,7 @@
 	sheetWrap.addEventListener('click', function (e) { if (e.target === sheetWrap) closeSheet(); });
 	document.addEventListener('keydown', function (e) {
 		if (e.key === 'Escape' && !sheetWrap.hidden) { closeSheet(); return; }
+		if (e.key === 'Escape' && S.pickTint) { endPick(T('No spot was picked.')); return; }
 		if (e.key === 'Tab' && !sheetWrap.hidden) {                       // Tab goes round inside an open sheet
 			var f = Array.prototype.filter.call(sheet.querySelectorAll('button,summary,[href],input,select'), function (x) { return !x.hidden; }), first = f[0], last = f[f.length - 1];
 			if (!sheet.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
@@ -1178,8 +1251,21 @@
 	app.addEventListener('input', function (e) {
 		var f = e.target.dataset && e.target.dataset.f; if (!f) return;
 		if (f === 'len') { if (S.wall) { S.wall.len = e.target.value; wallMsg(); } return; }
+		if (f === 'light') {                                        // darker or lighter: the painting follows the slider; the rooms get it when the slider is let go
+			var la = S.art; if (!la || S.busy) return;
+			if (!la.tone) la.tone = { g: null, light: 0 };
+			if (lightDown && Math.abs(+e.target.value) < 10) e.target.value = 0;      // near the middle a finger or a mouse catches the middle: the light as it was
+			la.tone.light = Math.max(-1, Math.min(1, (+e.target.value || 0) / 100));
+			if (S.pickTint) { S.pickTint = false; S.pickMsg = ''; S.pickWhy = ''; }
+			if (!toneRaf) toneRaf = requestAnimationFrame(function () { toneRaf = 0; if (S.art && S.screen === 'size') drawPaint(); });
+			return;
+		}
 		S[f] = e.target.value; sizeMsg();
 	});
+	var toneRaf = 0, lightDown = false;
+	app.addEventListener('pointerdown', function (e) { if (e.target.dataset && e.target.dataset.f === 'light') lightDown = true; }, true);
+	['pointerup', 'pointercancel'].forEach(function (n) { document.addEventListener(n, function () { lightDown = false; }, true); });
+	app.addEventListener('change', function (e) { if (e.target.dataset && e.target.dataset.f === 'light' && S.art) { syncTone(S.art); if (S.screen === 'size') toneChanged(); refocus('[data-f="light"]'); } });
 	pick.addEventListener('change', function () { var f = pick.files && pick.files[0]; if (f) addPainting(f); });
 	pickWall.addEventListener('change', function () { var f = pickWall.files && pickWall.files[0]; if (f) startWall(f); });
 	// a photo dropped anywhere on the page (computers): the painting, or the wall while a wall is being measured

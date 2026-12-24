@@ -1,0 +1,172 @@
+{
+ "id": "living-slat-bench",
+ "name": {
+  "en": "Slat bench",
+  "es": "Banco de listones"
+ },
+ "kind": "living",
+ "picture": "living-slat-bench.jpg",
+ "small": "living-slat-bench-small.jpg",
+ "light": "living-slat-bench-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999998,
+    0.0,
+    5.9954e-05
+   ],
+   [
+    5.9954e-05,
+    0.0,
+    -0.999999998
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.85342,
+   0.955613
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the bench",
+  "es": "el banco"
+ },
+ "ceiling_m": 2.293,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.47,
+     "points": 774
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.007,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00022,
+  "ruler": [
+   "Nelson bench top over front left leg",
+   "Nelson bench top over front right leg"
+  ],
+  "refs": [
+   {
+    "what": "Nelson bench top over front left leg",
+    "m": 0.356,
+    "front_m": 0.427,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.3557,
+    "off_pct": -0.07
+   },
+   {
+    "what": "Nelson bench top over front right leg",
+    "m": 0.356,
+    "front_m": 0.423,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.3563,
+    "off_pct": 0.07
+   },
+   {
+    "what": "bench length 1.22 as asked",
+    "m": 1.22,
+    "front_m": 0.611,
+    "skew_m": 0.0,
+    "check_only": true,
+    "implied_m": 1.5298,
+    "off_pct": 25.39
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9556,
+    "off_pct": -37.13
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999998,
+     0.0,
+     5.9954e-05
+    ],
+    [
+     5.9954e-05,
+     0.0,
+     -0.999999998
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.85342,
+    0.955613
+   ]
+  },
+  "camera_height_m": 0.9556,
+  "camera_distance_m": 2.8534,
+  "ppi_at_center_eye": [
+   16.635,
+   16.635
+  ],
+  "light": "right",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0
+  }
+ },
+ "wall": {
+  "x_from": -1.66,
+  "x_to": 0.81,
+  "z_from": 0.79,
+  "z_to": 2.213
+ }
+}

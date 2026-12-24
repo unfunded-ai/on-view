@@ -1,0 +1,242 @@
+{
+ "id": "close-brick-nook",
+ "name": {
+  "en": "Brick nook",
+  "es": "Rinc\u00f3n de ladrillo"
+ },
+ "kind": "close",
+ "picture": "close-brick-nook.jpg",
+ "small": "close-brick-nook-small.jpg",
+ "light": "close-brick-nook-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 1792,
+  "H": 2240,
+  "f": 3584.0,
+  "cu": 896.0,
+  "cv": 1120.0,
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -1.936013,
+   1.172423
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.27,
+ "hang": {
+  "x_m": -0.0059,
+  "center_m": 1.438
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 1.777,
+ "measured": {
+  "view": "front",
+  "flat_wall": true,
+  "f": 3584.0,
+  "principal": [
+   896.0,
+   1120.0
+  ],
+  "ruler": "median",
+  "refs": [
+   {
+    "what": "mug, height (0.095)",
+    "px": [
+     [
+      930,
+      1861
+     ],
+     [
+      930,
+      2087
+     ]
+    ],
+    "m": 0.095,
+    "front_m": 0.45,
+    "ppm_wall": 1831.8,
+    "implied_m": 0.094,
+    "off_pct": -1.05
+   },
+   {
+    "what": "mug, width (0.085)",
+    "px": [
+     [
+      826,
+      1960
+     ],
+     [
+      1043,
+      1960
+     ]
+    ],
+    "m": 0.085,
+    "front_m": 0.45,
+    "ppm_wall": 1933.3,
+    "implied_m": 0.0888,
+    "off_pct": 4.43
+   },
+   {
+    "what": "green book, length (0.21)",
+    "px": [
+     [
+      580,
+      1690
+     ],
+     [
+      979,
+      1690
+     ]
+    ],
+    "m": 0.21,
+    "front_m": 0.12,
+    "ppm_wall": 1786.4,
+    "implied_m": 0.2026,
+    "off_pct": -3.5
+   },
+   {
+    "what": "red book, length (0.23)",
+    "px": [
+     [
+      527,
+      1790
+     ],
+     [
+      986,
+      1790
+     ]
+    ],
+    "m": 0.23,
+    "front_m": 0.12,
+    "ppm_wall": 1870.7,
+    "implied_m": 0.2324,
+    "off_pct": 1.05
+   },
+   {
+    "what": "blue book, length (0.25)",
+    "px": [
+     [
+      506,
+      1900
+     ],
+     [
+      1011,
+      1900
+     ]
+    ],
+    "m": 0.25,
+    "front_m": 0.12,
+    "ppm_wall": 1892.0,
+    "implied_m": 0.2555,
+    "off_pct": 2.2
+   },
+   {
+    "what": "lantern, height without the handle (0.28)",
+    "px": [
+     [
+      310,
+      1415
+     ],
+     [
+      310,
+      1959
+     ]
+    ],
+    "m": 0.28,
+    "front_m": 0.15,
+    "ppm_wall": 1796.8,
+    "implied_m": 0.2718,
+    "off_pct": -2.94
+   },
+   {
+    "what": "one brick with its joint, length (0.203; bricks are only a check)",
+    "px": [
+     [
+      1245,
+      700
+     ],
+     [
+      1593,
+      700
+     ]
+    ],
+    "m": 0.203,
+    "front_m": 0.0,
+    "check_only": true,
+    "ppm_wall": 1714.3,
+    "implied_m": 0.188,
+    "off_pct": -7.4
+   }
+  ],
+  "top": {
+   "px_y": 1902,
+   "m": 0.75
+  },
+  "camera": {
+   "W": 1792,
+   "H": 2240,
+   "f": 3584.0,
+   "cu": 896.0,
+   "cv": 1120.0,
+   "R": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -1.936013,
+    1.172423
+   ]
+  },
+  "camera_height_m": 1.1724,
+  "camera_distance_m": 1.936,
+  "ppi_at_center_eye": [
+   47.021,
+   47.021
+  ],
+  "light": "left",
+  "wall_white": 0.35,
+  "hang": {
+   "x_m": 0.0
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -0.298,
+  "x_to": 0.286,
+  "z_from": 1.089,
+  "z_to": 1.697
+ }
+}

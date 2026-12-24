@@ -1,0 +1,222 @@
+{
+ "id": "cafe-oak-bench",
+ "name": {
+  "en": "Oak bench caf\u00e9",
+  "es": "Caf\u00e9 con banco de roble"
+ },
+ "kind": "cafe",
+ "picture": "cafe-oak-bench.jpg",
+ "small": "cafe-oak-bench-small.jpg",
+ "light": "cafe-oak-bench-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1171.007209915207,
+  "cv": 825.6334335391141,
+  "R": [
+   [
+    0.999999996,
+    0.0,
+    -8.7361e-05
+   ],
+   [
+    -8.7361e-05,
+    0.0,
+    -0.999999996
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -3.630762,
+   1.124394
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.0059,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the bench",
+  "es": "el banco"
+ },
+ "ceiling_m": 2.728,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.36,
+     "points": 424
+    }
+   ],
+   "depth": [
+    {
+     "name": "left tile joint",
+     "rms_px": 0.17,
+     "points": 148
+    },
+    {
+     "name": "middle tile joint",
+     "rms_px": 0.19,
+     "points": 148
+    },
+    {
+     "name": "right tile joint",
+     "rms_px": 0.19,
+     "points": 144
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1171.0,
+    825.6
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.01,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1171.01,
+   825.63
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00019,
+  "ruler": [
+   "bench, top at the left middle leg",
+   "bench, top at the right middle leg",
+   "left Thonet chair, top of the back over the rear (near) feet",
+   "right Thonet chair, top of the back over the rear (near) feet",
+   "left cafe table, top (centre of disc to centre of top)",
+   "right cafe table, top"
+  ],
+  "refs": [
+   {
+    "what": "bench, top at the left middle leg",
+    "m": 0.45,
+    "front_m": 0.378,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4523,
+    "off_pct": 0.51
+   },
+   {
+    "what": "bench, top at the right middle leg",
+    "m": 0.45,
+    "front_m": 0.382,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.4533,
+    "off_pct": 0.73
+   },
+   {
+    "what": "left Thonet chair, top of the back over the rear (near) feet",
+    "m": 0.84,
+    "front_m": 1.192,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.8394,
+    "off_pct": -0.07
+   },
+   {
+    "what": "right Thonet chair, top of the back over the rear (near) feet",
+    "m": 0.84,
+    "front_m": 1.191,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.8406,
+    "off_pct": 0.07
+   },
+   {
+    "what": "left cafe table, top (centre of disc to centre of top)",
+    "m": 0.74,
+    "front_m": 0.691,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.702,
+    "off_pct": -5.13
+   },
+   {
+    "what": "right cafe table, top",
+    "m": 0.74,
+    "front_m": 0.692,
+    "lean_deg": 0.01,
+    "check_only": false,
+    "implied_m": 0.7019,
+    "off_pct": -5.15
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.1244,
+    "off_pct": -26.03
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1171.007209915207,
+   "cv": 825.6334335391141,
+   "R": [
+    [
+     0.999999996,
+     0.0,
+     -8.7361e-05
+    ],
+    [
+     -8.7361e-05,
+     0.0,
+     -0.999999996
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -3.630762,
+    1.124394
+   ]
+  },
+  "camera_height_m": 1.1244,
+  "camera_distance_m": 3.6308,
+  "ppi_at_center_eye": [
+   13.074,
+   13.074
+  ],
+  "light": "right",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.0059
+  }
+ },
+ "wall": {
+  "x_from": -1.155,
+  "x_to": 0.941,
+  "z_from": 0.528,
+  "z_to": 2.648
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "id": "close-library",
+ "name": {
+  "en": "Library corner",
+  "es": "Rinc\u00f3n de biblioteca"
+ },
+ "kind": "close",
+ "picture": "close-library.jpg",
+ "small": "close-library-small.jpg",
+ "light": "close-library-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 1254,
+  "H": 1254,
+  "f": 2508.0,
+  "cu": 627.0,
+  "cv": 627.0,
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.734418,
+   1.199979
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.72,
+ "hang": {
+  "x_m": 0.1123,
+  "center_m": 1.447
+ },
+ "over": {
+  "en": "the cabinet",
+  "es": "el mueble"
+ },
+ "ceiling_m": 1.884,
+ "measured": {
+  "view": "front",
+  "flat_wall": true,
+  "f": 2508.0,
+  "principal": [
+   627.0,
+   627.0
+  ],
+  "ruler": "median",
+  "refs": [
+   {
+    "what": "reading glasses, width (0.14)",
+    "px": [
+     [
+      957,
+      773
+     ],
+     [
+      1082,
+      773
+     ]
+    ],
+    "m": 0.14,
+    "front_m": 0.15,
+    "ppm_wall": 847.6,
+    "implied_m": 0.1294,
+    "off_pct": -7.59
+   },
+   {
+    "what": "fountain pen, length (0.14)",
+    "px": [
+     [
+      614,
+      942
+     ],
+     [
+      748,
+      950
+     ]
+    ],
+    "m": 0.14,
+    "front_m": 0.25,
+    "ppm_wall": 875.2,
+    "implied_m": 0.1336,
+    "off_pct": -4.58
+   },
+   {
+    "what": "open notebook, width (0.33)",
+    "px": [
+     [
+      445,
+      975
+     ],
+     [
+      795,
+      975
+     ]
+    ],
+    "m": 0.33,
+    "front_m": 0.25,
+    "ppm_wall": 959.2,
+    "implied_m": 0.3451,
+    "off_pct": 4.58
+   },
+   {
+    "what": "largest book of the stack, length (0.26)",
+    "px": [
+     [
+      858,
+      960
+     ],
+     [
+      1151,
+      960
+     ]
+    ],
+    "m": 0.26,
+    "front_m": 0.15,
+    "ppm_wall": 1055.8,
+    "implied_m": 0.2993,
+    "off_pct": 15.11
+   }
+  ],
+  "top": {
+   "px_y": 948,
+   "m": 0.85
+  },
+  "camera": {
+   "W": 1254,
+   "H": 1254,
+   "f": 2508.0,
+   "cu": 627.0,
+   "cv": 627.0,
+   "R": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.734418,
+    1.199979
+   ]
+  },
+  "camera_height_m": 1.2,
+  "camera_distance_m": 2.7344,
+  "ppi_at_center_eye": [
+   23.297,
+   23.297
+  ],
+  "light": "right",
+  "wall_white": 0.72,
+  "hang": {
+   "x_m": 0.0
+  }
+ },
+ "wall": {
+  "x_from": -0.393,
+  "x_to": 0.617,
+  "z_from": 1.096,
+  "z_to": 1.804
+ }
+}

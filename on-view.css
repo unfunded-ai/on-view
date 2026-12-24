@@ -413,3 +413,6 @@ select.field{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w
 @keyframes ovhint{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.09)}}
 @media (max-width:600px){.room-pic .movehint{font-size:13px;padding:7px 11px 7px 9px;gap:5px}.room-pic .movehint svg{width:15px;height:15px}}
 .room-pic .dot{z-index:3}   /* the corner dots stay above the label, so every corner can be pulled */
+/* True color on the size screen: while On View asks for something white, the painting is the thing to tap */
+.paint-panel.picking canvas{cursor:crosshair}
+.tone-msg .textbtn{display:inline}

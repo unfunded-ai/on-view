@@ -17,14 +17,14 @@
   "cv": 876.0,
   "R": [
    [
-    0.999999985,
+    0.999999986,
     0.0,
-    -0.000175255
+    0.000168365
    ],
    [
-    -0.000175255,
+    0.000168365,
     0.0,
-    -0.999999985
+    -0.999999986
    ],
    [
     0.0,
@@ -34,25 +34,25 @@
   ],
   "C": [
    0.0,
-   -4.006155,
-   1.137899
+   -3.064002,
+   1.037067
   ]
  },
  "light_side": "left",
- "wall_white": 0.3,
+ "wall_white": 0.25,
  "hang": {
-  "x_m": 0.0001,
+  "x_m": -0.0,
   "center_m": 1.45
  },
  "over": null,
- "ceiling_m": 3.02,
+ "ceiling_m": 2.47,
  "measured": {
   "lines": {
    "wall": [
     {
      "name": "floor",
-     "rms_px": 0.48,
-     "points": 528
+     "rms_px": 3.15,
+     "points": 375
     }
    ],
    "depth": [],
@@ -65,7 +65,7 @@
   },
   "square_deg": {
    "wall_room": 0.0,
-   "wall_up": 0.02,
+   "wall_up": 0.019,
    "room_up": 0.0
   },
   "view": "front",
@@ -77,57 +77,75 @@
   ],
   "turn_deg": 0.0,
   "tilt_deg": -0.0,
-  "floor_level_spread": 0.00076,
+  "floor_level_spread": 0.00061,
   "ruler": [
-   "bench, seat height at the front left leg (18 in)",
-   "bench, seat height at the front right leg",
-   "bench, seat height at the back left leg",
-   "bench, length (72 in)"
+   "bench seat 0.46, front left leg",
+   "bench length 1.52 (60 in asked)",
+   "Thonet chair, top of back over rear feet",
+   "Thonet chair, seat over front right leg"
   ],
   "refs": [
    {
-    "what": "bench, seat height at the front left leg (18 in)",
-    "m": 0.457,
-    "front_m": 1.14,
-    "lean_deg": 0.01,
+    "what": "bench seat 0.46, front left leg",
+    "m": 0.46,
+    "front_m": 0.448,
+    "lean_deg": -0.01,
     "check_only": false,
-    "implied_m": 0.4571,
-    "off_pct": 0.01
+    "implied_m": 0.4315,
+    "off_pct": -6.2
    },
    {
-    "what": "bench, seat height at the front right leg",
-    "m": 0.457,
-    "front_m": 1.141,
-    "lean_deg": 0.01,
-    "check_only": false,
-    "implied_m": 0.4569,
-    "off_pct": -0.01
+    "what": "bench seat 0.46, front right leg",
+    "m": 0.46,
+    "front_m": 0.447,
+    "lean_deg": -0.01,
+    "check_only": true,
+    "implied_m": 0.4316,
+    "off_pct": -6.18
    },
    {
-    "what": "bench, seat height at the back left leg",
-    "m": 0.457,
-    "front_m": 0.793,
-    "lean_deg": 0.01,
-    "check_only": false,
-    "implied_m": 0.4709,
-    "off_pct": 3.05
+    "what": "bench seat 0.46, rear left leg",
+    "m": 0.46,
+    "front_m": 0.073,
+    "lean_deg": -0.01,
+    "check_only": true,
+    "implied_m": 0.4476,
+    "off_pct": -2.7
    },
    {
-    "what": "bench, length (72 in)",
-    "m": 1.829,
-    "front_m": 1.138,
-    "skew_m": -0.001,
+    "what": "bench length 1.52 (60 in asked)",
+    "m": 1.52,
+    "front_m": 0.621,
+    "skew_m": 0.001,
     "check_only": false,
-    "implied_m": 1.8229,
-    "off_pct": -0.33
+    "implied_m": 1.6044,
+    "off_pct": 5.55
+   },
+   {
+    "what": "Thonet chair, top of back over rear feet",
+    "m": 0.84,
+    "front_m": 0.116,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.8635,
+    "off_pct": 2.8
+   },
+   {
+    "what": "Thonet chair, seat over front right leg",
+    "m": 0.46,
+    "front_m": 0.436,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.4478,
+    "off_pct": -2.65
    },
    {
     "what": "eye level",
     "m": 1.52,
     "front_m": 0.0,
     "level_spread": 0.0,
-    "implied_m": 1.1379,
-    "off_pct": -25.14
+    "implied_m": 1.0371,
+    "off_pct": -31.77
    }
   ],
   "camera": {
@@ -138,14 +156,14 @@
    "cv": 876.0,
    "R": [
     [
-     0.999999985,
+     0.999999986,
      0.0,
-     -0.000175255
+     0.000168365
     ],
     [
-     -0.000175255,
+     0.000168365,
      0.0,
-     -0.999999985
+     -0.999999986
     ],
     [
      0.0,
@@ -155,27 +173,27 @@
    ],
    "C": [
     0.0,
-    -4.006155,
-    1.137899
+    -3.064002,
+    1.037067
    ]
   },
-  "camera_height_m": 1.1379,
-  "camera_distance_m": 4.0062,
+  "camera_height_m": 1.0371,
+  "camera_distance_m": 3.064,
   "ppi_at_center_eye": [
-   11.849,
-   11.849
+   15.492,
+   15.492
   ],
   "light": "left",
-  "wall_white": 0.3,
+  "wall_white": 0.25,
   "hang": {
-   "x_m": 0.0001
+   "x_m": -0.0
   }
  },
  "tint": false,
  "wall": {
-  "x_from": -2.464,
-  "x_to": 2.464,
-  "z_from": 0.353,
-  "z_to": 2.94
+  "x_from": -1.049,
+  "x_to": 1.875,
+  "z_from": 0.516,
+  "z_to": 2.39
  }
 }

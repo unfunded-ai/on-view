@@ -1,0 +1,184 @@
+{
+ "id": "living-blue-wall",
+ "name": {
+  "en": "Blue wall",
+  "es": "Pared azul"
+ },
+ "kind": "living",
+ "picture": "living-blue-wall.jpg",
+ "small": "living-blue-wall-small.jpg",
+ "light": "living-blue-wall-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999967,
+    0.0,
+    0.000256738
+   ],
+   [
+    0.000256738,
+    0.0,
+    -0.999999967
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.524318,
+   0.933141
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.45,
+ "hang": {
+  "x_m": -0.004,
+  "bottom_m": 1.0224,
+  "furniture_m": 0.8224
+ },
+ "over": {
+  "en": "the chest of drawers",
+  "es": "la c\u00f3moda"
+ },
+ "ceiling_m": 2.116,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.22,
+     "points": 347
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.029,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.0007,
+  "ruler": [
+   "chest 0.81, front left foot",
+   "chest 0.81, front right foot",
+   "Eames side chair, top 0.81 over the rear feet"
+  ],
+  "refs": [
+   {
+    "what": "chest 0.81, front left foot",
+    "m": 0.81,
+    "front_m": 0.331,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.8098,
+    "off_pct": -0.03
+   },
+   {
+    "what": "chest 0.81, front right foot",
+    "m": 0.81,
+    "front_m": 0.331,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.81,
+    "off_pct": 0.0
+   },
+   {
+    "what": "Eames side chair, top 0.81 over the rear feet",
+    "m": 0.81,
+    "front_m": 0.096,
+    "lean_deg": -0.01,
+    "check_only": false,
+    "implied_m": 0.8309,
+    "off_pct": 2.58
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9331,
+    "off_pct": -38.61
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999967,
+     0.0,
+     0.000256738
+    ],
+    [
+     0.000256738,
+     0.0,
+     -0.999999967
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.524318,
+    0.933141
+   ]
+  },
+  "camera_height_m": 0.9331,
+  "camera_distance_m": 2.5243,
+  "ppi_at_center_eye": [
+   18.804,
+   18.804
+  ],
+  "light": "left",
+  "wall_white": 0.45,
+  "hang": {
+   "x_m": -0.004
+  }
+ },
+ "tint": false,
+ "front": {
+  "picture": "living-blue-wall-front.png",
+  "box": [
+   1386,
+   716,
+   70,
+   240
+  ]
+ },
+ "wall": {
+  "x_from": -0.511,
+  "x_to": 1.538,
+  "z_from": 1.028,
+  "z_to": 2.036
+ }
+}

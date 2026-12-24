@@ -1,0 +1,193 @@
+{
+ "id": "living-concrete",
+ "name": {
+  "en": "Concrete wall",
+  "es": "Pared de hormig\u00f3n"
+ },
+ "kind": "living",
+ "picture": "living-concrete.jpg",
+ "small": "living-concrete-small.jpg",
+ "light": "living-concrete-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.0,
+  "cv": 876.0,
+  "R": [
+   [
+    0.999999857,
+    0.0,
+    0.000534969
+   ],
+   [
+    0.000534969,
+    0.0,
+    -0.999999857
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.846451,
+   0.977183
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.55,
+ "hang": {
+  "x_m": 0.0,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the bench",
+  "es": "el banco"
+ },
+ "ceiling_m": 2.311,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.67,
+     "points": 541
+    }
+   ],
+   "depth": [],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": null,
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.061,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.0,
+   876.0
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00188,
+  "ruler": [
+   "bench 0.45, front left foot",
+   "bench 0.45, front right foot",
+   "Thonet chair, top 0.84 over the rear feet",
+   "Thonet chair, seat 0.46 at front left leg"
+  ],
+  "refs": [
+   {
+    "what": "bench 0.45, front left foot",
+    "m": 0.45,
+    "front_m": 0.293,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.4446,
+    "off_pct": -1.19
+   },
+   {
+    "what": "bench 0.45, front right foot",
+    "m": 0.45,
+    "front_m": 0.291,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.445,
+    "off_pct": -1.12
+   },
+   {
+    "what": "Thonet chair, top 0.84 over the rear feet",
+    "m": 0.84,
+    "front_m": 0.054,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.8853,
+    "off_pct": 5.39
+   },
+   {
+    "what": "Thonet chair, seat 0.46 at front left leg",
+    "m": 0.46,
+    "front_m": 0.322,
+    "lean_deg": -0.03,
+    "check_only": false,
+    "implied_m": 0.4653,
+    "off_pct": 1.15
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 0.9772,
+    "off_pct": -35.71
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.0,
+   "cv": 876.0,
+   "R": [
+    [
+     0.999999857,
+     0.0,
+     0.000534969
+    ],
+    [
+     0.000534969,
+     0.0,
+     -0.999999857
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.846451,
+    0.977183
+   ]
+  },
+  "camera_height_m": 0.9772,
+  "camera_distance_m": 2.8465,
+  "ppi_at_center_eye": [
+   16.676,
+   16.676
+  ],
+  "light": "left",
+  "wall_white": 0.55,
+  "hang": {
+   "x_m": 0.0
+  }
+ },
+ "tint": false,
+ "front": {
+  "picture": "living-concrete-front.png",
+  "box": [
+   1414,
+   1025,
+   262,
+   201
+  ]
+ },
+ "wall": {
+  "x_from": -0.99,
+  "x_to": 0.99,
+  "z_from": 0.53,
+  "z_to": 2.231
+ }
+}

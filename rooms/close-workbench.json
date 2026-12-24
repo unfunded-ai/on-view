@@ -1,0 +1,220 @@
+{
+ "id": "close-workbench",
+ "name": {
+  "en": "Robot workbench",
+  "es": "Banco de trabajo"
+ },
+ "kind": "close",
+ "picture": "close-workbench.jpg",
+ "small": "close-workbench-small.jpg",
+ "light": "close-workbench-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 1122,
+  "H": 1402,
+  "f": 2244.0,
+  "cu": 561.0,
+  "cv": 701.0,
+  "R": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.156436,
+   1.326675
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.42,
+ "hang": {
+  "x_m": -0.0538,
+  "center_m": 1.549
+ },
+ "over": null,
+ "ceiling_m": 2.0,
+ "measured": {
+  "view": "front",
+  "flat_wall": true,
+  "f": 2244.0,
+  "principal": [
+   561.0,
+   701.0
+  ],
+  "ruler": "median",
+  "refs": [
+   {
+    "what": "fluorescent tube on the wall, length (2 ft tube, 0.59)",
+    "px": [
+     [
+      38,
+      170
+     ],
+     [
+      38,
+      860
+     ]
+    ],
+    "m": 0.59,
+    "front_m": 0.05,
+    "ppm_wall": 1139.8,
+    "implied_m": 0.6462,
+    "off_pct": 9.53
+   },
+   {
+    "what": "robot hand, wrist to fingertip (a human hand, 0.19)",
+    "px": [
+     [
+      960,
+      776
+     ],
+     [
+      960,
+      1041
+     ]
+    ],
+    "m": 0.19,
+    "front_m": 0.2,
+    "ppm_wall": 1240.5,
+    "implied_m": 0.2265,
+    "off_pct": 19.21
+   },
+   {
+    "what": "open notebook, width (A5 pages, 0.296)",
+    "px": [
+     [
+      305,
+      1180
+     ],
+     [
+      696,
+      1180
+     ]
+    ],
+    "m": 0.296,
+    "front_m": 0.4,
+    "ppm_wall": 1069.2,
+    "implied_m": 0.3041,
+    "off_pct": 2.75
+   },
+   {
+    "what": "tweezers, length (0.12)",
+    "px": [
+     [
+      437,
+      1273
+     ],
+     [
+      585,
+      1293
+     ]
+    ],
+    "m": 0.12,
+    "front_m": 0.55,
+    "ppm_wall": 953.6,
+    "implied_m": 0.11,
+    "off_pct": -8.36
+   },
+   {
+    "what": "pencil, length (0.14)",
+    "px": [
+     [
+      350,
+      1165
+     ],
+     [
+      485,
+      1205
+     ]
+    ],
+    "m": 0.14,
+    "front_m": 0.35,
+    "ppm_wall": 869.4,
+    "implied_m": 0.117,
+    "off_pct": -16.46
+   },
+   {
+    "what": "oscilloscope, front height (0.15)",
+    "px": [
+     [
+      100,
+      964
+     ],
+     [
+      100,
+      1160
+     ]
+    ],
+    "m": 0.15,
+    "front_m": 0.5,
+    "ppm_wall": 1012.0,
+    "implied_m": 0.1459,
+    "off_pct": -2.75
+   }
+  ],
+  "top": {
+   "px_y": 1145,
+   "m": 0.9
+  },
+  "camera": {
+   "W": 1122,
+   "H": 1402,
+   "f": 2244.0,
+   "cu": 561.0,
+   "cv": 701.0,
+   "R": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.156436,
+    1.326675
+   ]
+  },
+  "camera_height_m": 1.3267,
+  "camera_distance_m": 2.1564,
+  "ppi_at_center_eye": [
+   26.431,
+   26.431
+  ],
+  "light": "right",
+  "wall_white": 0.5,
+  "hang": {
+   "x_m": -0.0394
+  }
+ },
+ "tint": false,
+ "wall": {
+  "x_from": -0.393,
+  "x_to": 0.286,
+  "z_from": 1.127,
+  "z_to": 1.92
+ }
+}

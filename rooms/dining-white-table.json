@@ -1,0 +1,215 @@
+{
+ "id": "dining-white-table",
+ "name": {
+  "en": "White table",
+  "es": "Mesa blanca"
+ },
+ "kind": "dining",
+ "picture": "dining-white-table.jpg",
+ "small": "dining-white-table-small.jpg",
+ "light": "dining-white-table-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1168.3073771178897,
+  "cv": 775.5396923360897,
+  "R": [
+   [
+    0.999999999,
+    0.0,
+    4.0117e-05
+   ],
+   [
+    4.0117e-05,
+    0.0,
+    -0.999999999
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.700337,
+   1.05079
+  ]
+ },
+ "light_side": "left",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": -0.0019,
+  "bottom_m": 0.951,
+  "furniture_m": 0.751
+ },
+ "over": {
+  "en": "the table",
+  "es": "la mesa"
+ },
+ "ceiling_m": 2.171,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.36,
+     "points": 540
+    }
+   ],
+   "depth": [
+    {
+     "name": "table left edge",
+     "rms_px": 0.12,
+     "points": 44
+    },
+    {
+     "name": "table right edge",
+     "rms_px": 0.1,
+     "points": 51
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1168.3,
+    775.5
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.005,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1168.31,
+   775.54
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00013,
+  "ruler": [
+   "table, height at front left leg",
+   "left Thonet chair, top of the back over the middle of its rear feet",
+   "left Thonet chair, seat height over the middle of its feet"
+  ],
+  "refs": [
+   {
+    "what": "table, height at front left leg",
+    "m": 0.75,
+    "front_m": 0.534,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.75,
+    "off_pct": 0.0
+   },
+   {
+    "what": "left Thonet chair, top of the back over the middle of its rear feet",
+    "m": 0.84,
+    "front_m": 0.25,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.8925,
+    "off_pct": 6.25
+   },
+   {
+    "what": "left Thonet chair, seat height over the middle of its feet",
+    "m": 0.46,
+    "front_m": 0.291,
+    "lean_deg": -0.0,
+    "check_only": false,
+    "implied_m": 0.458,
+    "off_pct": -0.44
+   },
+   {
+    "what": "right Thonet chair, top of the back",
+    "m": 0.84,
+    "front_m": 0.25,
+    "lean_deg": -0.0,
+    "check_only": true,
+    "implied_m": 0.8926,
+    "off_pct": 6.26
+   },
+   {
+    "what": "table, width 1.19 (asked)",
+    "m": 1.19,
+    "front_m": 0.6,
+    "skew_m": 0.0,
+    "check_only": true,
+    "implied_m": 1.2043,
+    "off_pct": 1.2
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.0508,
+    "off_pct": -30.87
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1168.3073771178897,
+   "cv": 775.5396923360897,
+   "R": [
+    [
+     0.999999999,
+     0.0,
+     4.0117e-05
+    ],
+    [
+     4.0117e-05,
+     0.0,
+     -0.999999999
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.700337,
+    1.05079
+   ]
+  },
+  "camera_height_m": 1.0508,
+  "camera_distance_m": 2.7003,
+  "ppi_at_center_eye": [
+   17.578,
+   17.578
+  ],
+  "light": "left",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": -0.0019
+  }
+ },
+ "front": {
+  "picture": "dining-white-table-front.png",
+  "box": [
+   819,
+   745,
+   69,
+   242
+  ]
+ },
+ "wall": {
+  "x_from": -1.648,
+  "x_to": 1.647,
+  "z_from": 0.959,
+  "z_to": 2.091
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "bedroom-platform",
+ "name": {
+  "en": "Platform bed",
+  "es": "Cama baja"
+ },
+ "kind": "bedroom",
+ "picture": "bedroom-platform.jpg",
+ "small": "bedroom-platform-small.jpg",
+ "light": "bedroom-platform-light.png",
+ "light_scale": 16,
+ "camera": {
+  "W": 2336,
+  "H": 1752,
+  "f": 1868.8000000000002,
+  "cu": 1159.1993376172152,
+  "cv": 757.2394702114325,
+  "R": [
+   [
+    0.999999938,
+    0.0,
+    -0.000350814
+   ],
+   [
+    -0.000350814,
+    0.0,
+    -0.999999938
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "C": [
+   0.0,
+   -2.868857,
+   1.101013
+  ]
+ },
+ "light_side": "right",
+ "wall_white": 0.86,
+ "hang": {
+  "x_m": 0.0087,
+  "center_m": 1.45
+ },
+ "over": {
+  "en": "the bed",
+  "es": "la cama"
+ },
+ "ceiling_m": 2.263,
+ "measured": {
+  "lines": {
+   "wall": [
+    {
+     "name": "floor",
+     "rms_px": 0.4,
+     "points": 224
+    }
+   ],
+   "depth": [
+    {
+     "name": "bed left edge",
+     "rms_px": 0.15,
+     "points": 101
+    },
+    {
+     "name": "bed right edge",
+     "rms_px": 0.11,
+     "points": 127
+    },
+    {
+     "name": "right wall floor",
+     "rms_px": 0.12,
+     "points": 29
+    },
+    {
+     "name": "right wall skirting top",
+     "rms_px": 0.11,
+     "points": 27
+    }
+   ],
+   "up": []
+  },
+  "vp": {
+   "along_wall": null,
+   "into_room": [
+    1159.2,
+    757.2
+   ],
+   "up": null
+  },
+  "square_deg": {
+   "wall_room": 0.0,
+   "wall_up": 0.04,
+   "room_up": 0.0
+  },
+  "view": "front",
+  "f": 1868.8,
+  "f_share": 0.8,
+  "principal": [
+   1159.2,
+   757.24
+  ],
+  "turn_deg": 0.0,
+  "tilt_deg": -0.0,
+  "floor_level_spread": 0.00107,
+  "ruler": [
+   "Wishbone chair, top of the back over the rear foot",
+   "Wishbone chair, seat height at front right leg",
+   "Aalto stool, seat top over its middle"
+  ],
+  "refs": [
+   {
+    "what": "Wishbone chair, top of the back over the rear foot",
+    "m": 0.73,
+    "front_m": 0.085,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.73,
+    "off_pct": 0.0
+   },
+   {
+    "what": "Wishbone chair, seat height at front right leg",
+    "m": 0.45,
+    "front_m": 0.445,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.4653,
+    "off_pct": 3.41
+   },
+   {
+    "what": "Aalto stool, seat top over its middle",
+    "m": 0.44,
+    "front_m": 0.247,
+    "lean_deg": 0.02,
+    "check_only": false,
+    "implied_m": 0.4314,
+    "off_pct": -1.95
+   },
+   {
+    "what": "eye level",
+    "m": 1.52,
+    "front_m": 0.0,
+    "level_spread": 0.0,
+    "implied_m": 1.101,
+    "off_pct": -27.56
+   }
+  ],
+  "camera": {
+   "W": 2336,
+   "H": 1752,
+   "f": 1868.8000000000002,
+   "cu": 1159.1993376172152,
+   "cv": 757.2394702114325,
+   "R": [
+    [
+     0.999999938,
+     0.0,
+     -0.000350814
+    ],
+    [
+     -0.000350814,
+     0.0,
+     -0.999999938
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "C": [
+    0.0,
+    -2.868857,
+    1.101013
+   ]
+  },
+  "camera_height_m": 1.101,
+  "camera_distance_m": 2.8689,
+  "ppi_at_center_eye": [
+   16.546,
+   16.546
+  ],
+  "light": "right",
+  "wall_white": 0.86,
+  "hang": {
+   "x_m": 0.0087
+  }
+ },
+ "wall": {
+  "x_from": -1.7,
+  "x_to": 1.7,
+  "z_from": 0.83,
+  "z_to": 2.18
+ }
+}
