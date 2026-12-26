@@ -1417,25 +1417,6 @@
 		}, 150);
 	});
 
-	/* The header sits where Paid's does: right under the clock (22 Dec 2026). An installed app that starts BELOW the clock adds no room
-	   at all, whatever the safe area says: on iOS 26.1 and later the app starts below the clock and the safe area still reports the
-	   clock's height (WebKit bug 313800), which put the header twice as low. An app drawn UNDER the clock uses the safe area, or the
-	   clock's height by hand when it reports none (Drove's sums). Worked out at the start and when the phone turns, never when only
-	   the height changes (the keyboard). */
-	var clockW = -1;
-	function clockRoom() {
-		if (window.innerWidth === clockW) return; clockW = window.innerWidth;
-		var root = document.documentElement;
-		var standalone = navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
-		if (!standalone || window.innerWidth > window.innerHeight) { root.style.removeProperty('--top'); return; }
-		if (screen.height - window.innerHeight >= 20) { root.style.setProperty('--top', '0px'); return; }   // starts below the clock
-		var probe = document.createElement('div'); probe.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:env(safe-area-inset-top);visibility:hidden;pointer-events:none';
-		root.appendChild(probe); var safe = probe.offsetHeight; probe.remove();
-		if (safe >= 20) { root.style.removeProperty('--top'); return; }
-		var h = screen.height;
-		root.style.setProperty('--top', (h >= 874 ? 62 : h >= 852 ? 59 : h >= 812 ? 47 : 20) + 'px');
-	}
-	clockRoom(); window.addEventListener('resize', clockRoom); window.addEventListener('orientationchange', function () { clockW = -1; setTimeout(clockRoom, 300); });
 	// iPhones show a pressed button (:active) only when the page listens to touches; it does nothing else
 	document.addEventListener('touchstart', function () {}, { passive: true });
 	try {
